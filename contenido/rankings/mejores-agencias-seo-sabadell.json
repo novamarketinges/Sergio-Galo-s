@@ -1,0 +1,180 @@
+{
+  "servicio": "seo",
+  "ciudad": "Sabadell",
+  "fecha": "2026-12-10",
+  "patrocinador": "nova-marketing",
+  "intro": [
+    "Sabadell tiene un tejido de pymes, comercio e industria que compite cada vez más en Google, y con él ha crecido el número de agencias locales que ofrecen posicionamiento web. Elegir entre ellas no es fácil cuando todas prometen lo mismo.",
+    "Esta lista reúne agencias SEO con oficina en Sabadell, con los servicios que ofrece cada una y los datos que publican en su propia web. Al final tienes los criterios que yo usaría para compararlas."
+  ],
+  "agencias": [
+    {
+      "nombre": "Marketboom",
+      "web": "https://marketboom.es/",
+      "direccion": "Carrer de Joanot Martorell, 52 · 08203 Sabadell",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Link building",
+        "Google Ads",
+        "Social Ads",
+        "Diseño web"
+      ],
+      "descripcion": "Agencia de marketing digital de Sabadell que ofrece SEO, diseño web, publicidad en Google y Meta y automatización de procesos con CRM e inteligencia artificial. En SEO cubre el posicionamiento local, la parte técnica y el link building. Trabaja con pymes de servicios, comercio, salud e industria de Sabadell y el Vallès Occidental, y atiende de forma presencial en su oficina.",
+      "dato": "En Sabadell desde 2014 y con un equipo de 8 personas",
+      "servicios_originales": [
+        "SEO local",
+        "SEO técnico",
+        "Link building",
+        "Diseño web",
+        "Google Ads y Meta Ads"
+      ],
+      "descripcion_ampliada": [
+        "Cristian Ballart fundó la agencia y dirige la estrategia SEO y la arquitectura de contenidos de cada proyecto, mientras un segundo socio se ocupa de las campañas de pago y de su parte creativa. El resto del equipo ejecuta el trabajo diario y cada cliente tiene un único interlocutor. Los servicios no exigen permanencia y los informes mensuales miden llamadas, formularios, reservas y ventas, no solo visitas.",
+        "Cada proyecto arranca con una auditoría de la web, el posicionamiento, las campañas y la competencia, seguida de un plan con objetivos medibles y calendario. En SEO trabaja también la ficha de Google Business Profile, páginas locales por ciudad y sector y la optimización para aparecer en las respuestas de ChatGPT, Gemini y Perplexity. Desarrolla además software a medida, gestiona formación bonificada por FUNDAE y está acreditada como Agente Digitalizador de Red.es."
+      ]
+    },
+    {
+      "nombre": "Online Valles",
+      "web": "https://onlinevalles.com/",
+      "direccion": "Av. de Francesc Macià, Torre Milenium · 08208 Sabadell",
+      "servicios": [
+        "SEO",
+        "SEO técnico",
+        "Contenidos",
+        "Google Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online",
+        "Email marketing",
+        "Branding"
+      ],
+      "descripcion": "Agencia de marketing online con oficina en la Torre Milenium de Sabadell. Ofrece posicionamiento SEO, diseño y programación web, gestión de redes sociales, creación de contenido y campañas de publicidad. Orienta sus servicios a pymes y autónomos que quieren llevar toda su presencia online con un solo proveedor.",
+      "dato": "Indica que es Google Partner",
+      "servicios_originales": [
+        "Posicionamiento SEO",
+        "Diseño y programación web",
+        "Community manager",
+        "Campañas de publicidad"
+      ],
+      "descripcion_ampliada": [
+        "El orden de trabajo empieza por la web. Primero diseña un sitio alineado con los objetivos del cliente y después aplica la estrategia de SEO, SEM y email marketing. El servicio de posicionamiento parte de un análisis del negocio, la web actual y la competencia, sigue con la optimización técnica de velocidad, estructura, imágenes, etiquetas meta y URLs, y continúa con el estudio de palabras clave y una monitorización periódica.",
+        "Los planes SEO incluyen auditoría e informes trimestrales, nuevas landings cada mes, artículos de blog y optimización de directorios. Programa webs en WordPress, WooCommerce, PrestaShop y React, trabaja la identidad de marca y crea contenido en vídeo y pódcast para redes sociales. No pide contratos de permanencia y tramita ayudas del Kit Digital y del Kit Consulting, este último dirigido a empresas de más de diez empleados."
+      ]
+    },
+    {
+      "nombre": "nordic projects",
+      "web": "https://nordicprojects.es/",
+      "direccion": "Carrer Picanyol, 2b · 08208 Sabadell",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Auditoría SEO",
+        "Link building",
+        "Contenidos",
+        "Google Ads",
+        "Diseño web",
+        "Tiendas online"
+      ],
+      "descripcion": "Consultora de marketing digital de Sabadell que trabaja el posicionamiento SEO, el diseño de páginas web y tiendas online y las campañas de Google Ads. También desarrolla estrategias de ecommerce y de captación de clientes. Trabaja con pymes y empresas B2B del Vallès y con proyectos en remoto del resto de España y Europa.",
+      "dato": "En activo desde 2010",
+      "servicios_originales": [
+        "Posicionamiento SEO",
+        "Diseño de páginas web",
+        "Google Ads",
+        "Tiendas online"
+      ],
+      "descripcion_ampliada": [
+        "Al frente está Xavi García Gómez, consultor de marketing digital y fundador del proyecto. El trabajo se organiza en cuatro pasos. Una consultoría revisa el negocio, los datos y la competencia, después se diseña la web o el sistema de captación, luego se promociona con SEO y Google Ads para escalar lo que funciona y, por último, se automatizan con IA tareas como la clasificación de leads o la elaboración de informes.",
+        "El servicio SEO sigue ocho fases que van del briefing y la auditoría técnica y de contenido a la investigación de palabras clave, la optimización técnica y on page y la creación de contenidos. Incluye trabajo con Google Business Profile para aparecer en Google Maps en Sabadell y el Vallès, link building para ganar autoridad y un informe mensual de posiciones, tráfico y conversiones."
+      ]
+    },
+    {
+      "nombre": "UnaWebSeo",
+      "web": "https://www.unawebseo.com/",
+      "direccion": "Calle Buxeda · 08203 Sabadell",
+      "servicios": [
+        "SEO",
+        "Contenidos",
+        "Google Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Branding"
+      ],
+      "descripcion": "Pequeña agencia de Sabadell dedicada al diseño de páginas web pensadas para posicionar y al SEO posterior. Completa su oferta con campañas de Google Ads y gestión de redes sociales. Se dirige a pequeños negocios y emprendedores que necesitan una web y empezar a aparecer en Google.",
+      "dato": "Más de 12 años de experiencia",
+      "servicios_originales": [
+        "Posicionamiento web",
+        "Diseño web",
+        "Google Ads",
+        "Redes sociales"
+      ],
+      "descripcion_ampliada": [
+        "Detrás del proyecto están Tania y Manu, que se formaron en la Escuela Tu Posicionamiento Web y aplican el método #túprimero, basado en un SEO sostenible a largo plazo y sin promesas de resultados inmediatos. Cada trabajo de posicionamiento parte de un análisis de la web del cliente y de su competencia, define una estrategia de palabras clave y entrega cada mes los resultados comparados con el punto de partida.",
+        "En los proyectos web, el cliente aporta sus textos y la agencia los revisa en clave SEO con apoyo de profesionales de la redacción. Si el negocio todavía no tiene identidad de marca, también ayudan a crearla. Construyen las webs con WordPress y Elementor, cuidan que carguen rápido y se adapten a cualquier dispositivo, y el plazo habitual de entrega ronda los dos meses según la carga de trabajo."
+      ]
+    },
+    {
+      "nombre": "King-Com",
+      "web": "https://www.king-com.es/es/",
+      "direccion": "",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Auditoría SEO",
+        "Link building",
+        "Google Ads",
+        "Diseño web",
+        "Analítica web",
+        "Email marketing",
+        "Amazon y marketplaces"
+      ],
+      "descripcion": "Agencia de SEO y diseño web que desarrolla páginas web y estrategias de posicionamiento para empresas del Vallès Occidental, el Vallès Oriental y Barcelona. Ofrece auditorías SEO, SEO local, programación a medida y publicidad en buscadores. También trabaja en remoto con empresas de toda España.",
+      "dato": "Más de 10 años de experiencia",
+      "servicios_originales": [
+        "Posicionamiento SEO",
+        "SEO local",
+        "Auditoría SEO",
+        "Diseño web",
+        "SEM"
+      ],
+      "descripcion_ampliada": [
+        "Su auditoría SEO revisa rastreo, indexación, velocidad de carga, arquitectura de la información y competencia, y se entrega con mejoras rápidas, una hoja de ruta priorizada por impacto y esfuerzo y una lista de acciones. A partir de ahí, el trabajo se planifica por trimestres y combina investigación de palabras clave por intención de búsqueda, clústeres de contenido, limpieza técnica y link building revisado cada mes.",
+        "Para el SEO local optimiza la ficha de Google Business Profile, gestiona reseñas y citas NAP y crea páginas geolocalizadas. Configura Google Analytics 4 y Tag Manager para atribuir cada contacto a páginas y palabras clave, con informes mensuales. Completa la oferta con gestión de marketplaces como Amazon y eBay, mantenimiento de WordPress, email marketing y formación, y tiene propuestas específicas para clínicas, restaurantes, abogados, inmobiliarias y ecommerce."
+      ]
+    },
+    {
+      "nombre": "Garsen",
+      "web": "https://garsen.es/agencia-seo/sabadell/",
+      "direccion": "Sabadell y Terrassa",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "SEO para ecommerce",
+        "Link building",
+        "GEO e IA",
+        "Google Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online"
+      ],
+      "descripcion": "Agencia SEO con presencia en Sabadell y Terrassa. Trabaja el posicionamiento orgánico, el SEO local y el SEO para tiendas online, y ha incorporado la visibilidad en buscadores con IA a sus servicios. También ofrece accesibilidad web.",
+      "dato": "",
+      "servicios_originales": [
+        "SEO",
+        "SEO local",
+        "GEO",
+        "SEO para ecommerce",
+        "Accesibilidad web"
+      ],
+      "descripcion_ampliada": [
+        "La metodología se divide en cinco fases, auditoría, estrategia, ejecución, autoridad y optimización continua, planteadas como un plan a 30, 60 y 90 días. La auditoría inicial incluye análisis técnico, estudio de la competencia, palabras clave, mejoras rápidas y hoja de ruta. Después llegan informes mensuales con datos de Analytics y Search Console sobre posiciones, tráfico, conversiones y contactos. No exige permanencia, aunque recomienda un mínimo de varios meses.",
+        "En la parte técnica trabaja velocidad, indexación, Core Web Vitals y datos estructurados, y el SEO local se apoya en Google Business Profile, reseñas, citaciones NAP y contenido geolocalizado. Para tiendas online tiene experiencia con Shopify, WooCommerce, PrestaShop y Adobe Commerce, con atención a filtros, categorías y duplicidades. Su link building combina guest posting, relaciones públicas digitales y limpieza del perfil de enlaces. Ofrece además diseño web, Google Ads y redes sociales."
+      ]
+    }
+  ]
+}

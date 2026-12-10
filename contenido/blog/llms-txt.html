@@ -1,0 +1,135 @@
+<!--
+{
+  "titulo": "llms.txt: qué es, qué hace hoy y si merece la pena añadirlo",
+  "metaTitulo": "llms.txt. Qué es y si merece la pena | Sergio Galo's",
+  "descripcion": "Qué propone el archivo llms.txt, qué hace y qué no hace a día de hoy, en qué se diferencia de robots.txt y cuándo tiene sentido añadirlo a la web de tu empresa.",
+  "extracto": "Se habla de él como del nuevo robots.txt para la IA. Es una propuesta sin apoyo confirmado de los grandes proveedores. Qué puedes esperar si lo añades.",
+  "tema": "GEO e IA",
+  "fecha": "2026-12-30",
+  "resumen": [
+    "llms.txt es una propuesta de archivo en Markdown que resume una web y enlaza su contenido más importante para los modelos de lenguaje.",
+    "No es un estándar oficial. Los principales proveedores de IA no han confirmado que lo usen para generar sus respuestas.",
+    "No controla el acceso de los rastreadores. Eso sigue siendo trabajo de robots.txt.",
+    "Añadirlo cuesta poco y no perjudica, siempre que no esperes de él un cambio en tu visibilidad."
+  ],
+  "faq": [
+    { "p": "¿llms.txt mejora mi posicionamiento en Google?", "r": "No. Google ha indicado que no hace falta crear archivos de texto para la IA para aparecer en sus resultados ni en sus funciones con IA. El archivo no es un factor de posicionamiento." },
+    { "p": "¿Sirve para impedir que la IA use mi contenido?", "r": "No. llms.txt no da ni quita permisos. Para bloquear o permitir a un rastreador concreto se usa robots.txt, con el nombre del agente de cada proveedor." },
+    { "p": "¿Dónde se coloca el archivo?", "r": "En la raíz del dominio, de forma que se pueda abrir en tudominio.es/llms.txt. Es un archivo de texto plano escrito en Markdown." },
+    { "p": "¿Qué diferencia hay entre llms.txt y llms-full.txt?", "r": "llms.txt es un índice breve con enlaces. Algunas webs publican además un llms-full.txt con el contenido completo en un único archivo. Es una convención que usan sobre todo los sitios de documentación técnica." }
+  ]
+}
+-->
+
+<!-- portada -->
+<svg viewBox="0 0 400 240">
+  <rect class="cv-panel" x="72" y="24" width="256" height="192" rx="14"/>
+  <rect class="cv-ink" x="72" y="24" width="256" height="34" rx="14"/>
+  <rect class="cv-ink" x="72" y="44" width="256" height="14"/>
+  <text class="cv-t-white" x="92" y="45">/llms.txt</text>
+  <text class="cv-t-ink" x="92" y="82"># Nombre de la empresa</text>
+  <text x="92" y="102">> Qué hace y para quién</text>
+  <text class="cv-t-blue" x="92" y="130">## Servicios</text>
+  <rect class="cv-mist" x="92" y="140" width="176" height="8" rx="4"/>
+  <rect class="cv-mist" x="92" y="156" width="148" height="8" rx="4"/>
+  <text class="cv-t-blue" x="92" y="188">## Guías</text>
+  <rect class="cv-line" x="92" y="196" width="160" height="6" rx="3"/>
+</svg>
+
+<!-- contenido -->
+<p>En los últimos meses varios clientes me han preguntado lo mismo. Han leído que su web necesita un archivo llms.txt para que ChatGPT y compañía la tengan en cuenta, o su plugin de SEO les ha ofrecido activarlo con un clic. La respuesta corta es que pueden añadirlo sin miedo y que no deberían esperar gran cosa de él. La larga merece unos minutos, porque alrededor de este archivo circula bastante información exagerada.</p>
+
+<h2>Qué es llms.txt</h2>
+
+<p>Es una propuesta publicada en septiembre de 2024 por Jeremy Howard, cofundador de Answer.AI. La idea es sencilla. Las páginas web están pensadas para personas y llegan cargadas de menús, scripts, banners y maquetación. Un modelo de lenguaje que tiene que leer una web en el momento de responder dispone de un espacio limitado y pierde parte de él con todo ese ruido.</p>
+
+<p>La propuesta consiste en dejar en la raíz del dominio un archivo de texto en formato Markdown que explique en pocas líneas qué es el sitio y enlace a sus páginas más importantes, a ser posible en versiones limpias y fáciles de leer para una máquina.</p>
+
+<p>La palabra clave es propuesta. No la respalda ningún organismo de estandarización ni forma parte de un protocolo que los proveedores de IA se hayan comprometido a respetar. Es una convención que cada cual adopta si quiere.</p>
+
+<h2>Qué aspecto tiene</h2>
+
+<p>El formato está bastante definido. Un título con el nombre del sitio, una cita con un resumen breve y secciones con listas de enlaces, cada uno con una descripción corta. Para una empresa de servicios quedaría más o menos así.</p>
+
+<pre><code># Reformas Ejemplo
+
+> Empresa de reformas integrales en Valencia. Cocinas, baños y viviendas completas para particulares.
+
+## Servicios
+
+- [Reformas de cocina](https://www.ejemplo.es/reformas-cocina/): qué incluye, plazos y forma de trabajo
+- [Reformas de baño](https://www.ejemplo.es/reformas-bano/): opciones y proceso paso a paso
+
+## Guías
+
+- [Cuánto dura una reforma integral](https://www.ejemplo.es/blog/duracion-reforma/): plazos por tipo de vivienda
+
+## Optional
+
+- [Sobre nosotros](https://www.ejemplo.es/empresa/): equipo e historia</code></pre>
+
+<p>La sección "Optional" tiene un significado concreto en la propuesta. Agrupa los enlaces que un sistema puede saltarse si anda corto de espacio.</p>
+
+<h2>Qué hace hoy y qué no hace</h2>
+
+<p>Esta es la parte en la que conviene ser claro. Cuando escribo esto, ninguno de los grandes proveedores de IA ha confirmado que sus sistemas lean llms.txt para decidir qué contenido usar o a quién citar en sus respuestas. Google ha ido más lejos y ha indicado en su documentación que no hace falta crear archivos de texto para la IA ni marcados nuevos para aparecer en sus funciones con IA. Personas de su equipo de búsqueda han comparado el archivo con la antigua etiqueta meta keywords, que cualquiera podía rellenar a su gusto y que por eso dejó de tenerse en cuenta.</p>
+
+<p>Tampoco he visto pruebas sólidas de que añadirlo aumente las menciones o las visitas desde asistentes. Quien analiza los registros de su servidor suele encontrar muy pocas peticiones a ese archivo por parte de los rastreadores de IA.</p>
+
+<table>
+  <thead>
+    <tr><th>Lo que a veces se dice</th><th>Lo que ocurre hoy</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Los asistentes lo leen antes de responder</td><td>Ningún gran proveedor lo ha confirmado</td></tr>
+    <tr><td>Mejora el posicionamiento en Google</td><td>Google ha dicho que no lo necesita</td></tr>
+    <tr><td>Controla qué puede usar la IA de tu web</td><td>No da ni quita permisos. Eso lo hace robots.txt</td></tr>
+    <tr><td>Es un estándar oficial</td><td>Es una propuesta de adopción voluntaria</td></tr>
+    <tr><td>No sirve para nada</td><td>Tiene usos reales en documentación técnica</td></tr>
+  </tbody>
+</table>
+
+<p>La última fila importa. Bastantes empresas de software publican un llms.txt en su documentación, y ahí sí cumple una función. Un programador puede pasar ese archivo a su asistente de código para que trabaje con la documentación correcta y actualizada. En ese caso es la persona quien entrega el archivo al modelo, sin depender de que un rastreador lo descubra por su cuenta.</p>
+
+<h2>En qué se diferencia de robots.txt y del sitemap</h2>
+
+<p>Los tres archivos viven en la raíz del dominio y por eso se confunden. Cumplen funciones distintas.</p>
+
+<ul>
+  <li><strong>robots.txt</strong> indica a cada rastreador qué puede visitar y qué no. Los rastreadores de los principales buscadores y asistentes declaran que lo respetan. Si quieres permitir o bloquear a GPTBot, a PerplexityBot o a cualquier otro, se hace ahí.</li>
+  <li><strong>sitemap.xml</strong> es la lista de URLs que quieres que los buscadores descubran. No explica nada sobre el contenido.</li>
+  <li><strong>llms.txt</strong> es una guía de lectura. Sugiere por dónde empezar y resume de qué va el sitio. No obliga a nadie ni restringe nada.</li>
+</ul>
+
+<div class="callout callout-warn">
+  <span class="callout-title">Un error que veo a menudo</span>
+  Webs que añaden llms.txt con ilusión mientras su robots.txt, su CDN o un plugin de seguridad bloquean a los rastreadores de los asistentes. Revisar ese acceso tiene mucho más efecto que cualquier archivo nuevo.
+</div>
+
+<h2>Cuándo merece la pena añadirlo</h2>
+
+<p>Mi criterio es práctico. Compensa si te cuesta menos de una hora y no te distrae de otras tareas con más impacto.</p>
+
+<p>Tiene bastante sentido si tu web incluye documentación técnica, una API o una base de conocimiento que tus usuarios consultan con ayuda de asistentes. También si usas WordPress con un plugin de SEO que ya lo genera, como Yoast SEO o Rank Math, porque activarlo no te lleva más de un minuto.</p>
+
+<p>Tiene poco sentido pagar por él como servicio aparte o colocarlo por delante de tareas pendientes. Si tu web tiene páginas sin indexar, contenido pobre o nadie habla de tu marca fuera de ella, el archivo no va a compensar nada de eso.</p>
+
+<blockquote>Añadir llms.txt se parece a dejar un plano en la entrada del edificio. Es un detalle amable para quien entre, pero no hace que venga más gente.</blockquote>
+
+<h2>Cómo crearlo sin complicarte</h2>
+
+<ol>
+  <li><strong>Elige entre diez y veinte páginas.</strong> Servicios, páginas de producto o categoría principales, la página sobre la empresa, contacto y tus mejores guías. No es un sitemap y no tiene que estar todo.</li>
+  <li><strong>Escribe el resumen inicial.</strong> Dos frases que digan qué hace la empresa, para quién y dónde. Sin lenguaje comercial.</li>
+  <li><strong>Agrupa los enlaces en secciones.</strong> Añade a cada uno una descripción breve y fiel a lo que hay en la página.</li>
+  <li><strong>Súbelo a la raíz del dominio.</strong> Comprueba que se abre en el navegador como texto plano.</li>
+  <li><strong>Apunta una revisión periódica.</strong> Cada vez que cambies servicios o URLs hay que actualizarlo.</li>
+</ol>
+
+<p>El último punto es el único riesgo real. Un archivo olvidado que enlaza a páginas eliminadas o describe servicios que ya no ofreces transmite información falsa sobre tu negocio a quien lo lea. Si lo genera un plugin de forma automática, revisa al menos una vez qué páginas ha incluido, porque a veces cuela entradas antiguas o páginas que no quieres destacar.</p>
+
+<h2>Qué tiene más efecto hoy</h2>
+
+<p>Si tu objetivo es que los asistentes con IA mencionen tu empresa, el tiempo rinde más en otras tareas. Que tu web posicione y se rastree sin obstáculos. Que el contenido responda de forma directa y aporte datos propios. Que tu marca aparezca en otras webs con criterio. Lo desarrollo en el artículo sobre <a href="/blog/aparecer-en-respuestas-de-ia/">cómo aparecer en las respuestas de la IA</a>.</p>
+
+<p>Todo esto puede cambiar. Si mañana un proveedor importante anuncia que utiliza llms.txt, tenerlo preparado será una ventaja pequeña y habrá que revisar este artículo. Hasta entonces lo trato como lo que es, un archivo barato de añadir y del que no depende ningún resultado. Si quieres revisar qué ven hoy los asistentes de tu web y de tu competencia, lo hago dentro de mi servicio de <a href="/consultor-geo-ia/">consultoría GEO para IA</a>.</p>

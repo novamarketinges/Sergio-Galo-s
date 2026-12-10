@@ -1,0 +1,198 @@
+{
+  "servicio": "seo",
+  "ciudad": "Alicante",
+  "consultor": "alicante",
+  "fecha": "2026-12-12",
+  "intro": [
+    "La provincia de Alicante tiene varios focos, Alicante, Elche, Alcoy y la costa, con agencias muy habituadas a ecommerce, calzado, turismo e inmobiliaria.",
+    "Esta lista reúne agencias SEO con oficina en la provincia de Alicante, con los servicios que ofrece cada una y los datos que publican en su propia web. Al final tienes los criterios que yo usaría para compararlas."
+  ],
+  "agencias": [
+    {
+      "nombre": "Human Level",
+      "web": "https://www.humanlevel.com/",
+      "direccion": "C/ Arcadi Blasco, 20 · 03550 Sant Joan d'Alacant",
+      "servicios": [
+        "SEO",
+        "SEO técnico",
+        "Auditoría SEO",
+        "SEO internacional",
+        "GEO e IA",
+        "Analítica web"
+      ],
+      "descripcion": "Human Level es una consultora especializada en SEO con sede en Sant Joan d'Alacant. Sus servicios abarcan auditorías SEO y GEO, SEO técnico, SEO on page y de contenidos, acompañamiento en webs en desarrollo, migraciones, SEO internacional y local, y analítica web. Suma posicionamiento en plataformas de inteligencia artificial, ASO, SEO en YouTube y Digital PR. Trabaja con comercio electrónico, medios online, banca y seguros, turismo, salud, educación, empresas B2B y energía.",
+      "dato": "Cuenta con certificaciones ISO 9001 e ISO/IEC 27001.",
+      "servicios_originales": [
+        "Auditoría SEO y GEO",
+        "SEO técnico",
+        "SEO internacional",
+        "Migraciones web",
+        "ASO",
+        "Digital PR"
+      ],
+      "descripcion_ampliada": [
+        "Fernando Maciá fundó la consultora a finales de 2001, la constituyó como sociedad limitada en 2005 y en 2006 publicó el libro Posicionamiento en buscadores, al que han seguido otros títulos del equipo como SEO avanzado o SEO Técnico. Hoy reúne a unos treinta consultores de posicionamiento, publicidad online, contenidos y experiencia de usuario que trabajan desde distintas zonas de España, y cada cliente cuenta con un consultor asignado.",
+        "No trabaja en marca blanca, así que el cliente siempre sabe qué empresa gestiona su proyecto, y declina encargos de sectores como el juego online, el contenido para adultos o el tabaco. Junto a las ISO 9001 y 27001 muestra la ISO 22301 y el sello de partner certificado de Link Affinity. Sus consultores presentan estudios propios en congresos, como uno sobre dominios geográficos expuesto en el Search Central Live Deep Dive Europe de Barcelona."
+      ]
+    },
+    {
+      "nombre": "SEOinnova",
+      "web": "https://www.seoinnova.es/",
+      "direccion": "C/ Pintor Lorenzo Casanova, 3 · 03003 Alicante",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Auditoría SEO",
+        "SEO para ecommerce",
+        "Link building",
+        "GEO e IA",
+        "Diseño web",
+        "Analítica web",
+        "CRO"
+      ],
+      "descripcion": "SEOinnova es una agencia SEO con oficinas en Alicante y Mutxamel. Ofrece posicionamiento con apoyo de inteligencia artificial, auditorías, migraciones, recuperación de penalizaciones de Google, SEO para ecommerce y SEO local, además de proyectos nacionales e internacionales. Completa el servicio con diseño y desarrollo web, optimización de la conversión y captación de leads. Trabaja con empresas B2B, tiendas online, negocios locales como clínicas, hoteles, servicios profesionales y proyectos multidioma.",
+      "dato": "Fundada en 2013, con un equipo de 12 profesionales y una segunda oficina en Mutxamel.",
+      "servicios_originales": [
+        "SEO y GEO",
+        "Auditoría SEO",
+        "Migraciones SEO",
+        "SEO para ecommerce",
+        "SEO local",
+        "Diseño web y CRO"
+      ],
+      "descripcion_ampliada": [
+        "Cada proyecto arranca con una reunión inicial para conocer el negocio, la competencia y los objetivos. Siguen una auditoría técnica, el análisis de competidores y una hoja de ruta con acciones ordenadas por impacto y plazos, coordinada por un consultor dedicado. En la fase de ejecución combina optimización técnica, contenidos, linkbuilding y pruebas A/B, y cada mes entrega un informe de posiciones, tráfico orgánico, leads y conversiones, acompañado de reuniones periódicas.",
+        "El equipo es multidisciplinar, con especialistas en SEO técnico, contenidos, analítica, CRO y diseño, y perfiles como account manager, responsable de SEO y CRO o responsable de inteligencia artificial. Trabaja sobre las cuentas de Google Analytics y Search Console del propio cliente, con honorarios mensuales o proyectos cerrados, sin permanencia y sin modelos de pago por resultados. Muestra el distintivo Google Partner y ofrece una bolsa de horas para tareas puntuales."
+      ]
+    },
+    {
+      "nombre": "Grupo Verko",
+      "web": "https://grupoverko.com/",
+      "direccion": "C/ Pitágoras, 3, bajo, Polígono de Torrellano · 03203 Elche",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Auditoría SEO",
+        "SEO para ecommerce",
+        "SEO internacional",
+        "GEO e IA",
+        "Google Ads",
+        "Social Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online",
+        "CRO",
+        "Email marketing",
+        "Amazon y marketplaces",
+        "Branding"
+      ],
+      "descripcion": "Grupo Verko es una agencia SEO con oficina en Elche. Trabaja SEO corporativo, SEO para ecommerce, SEO local, SEO internacional y posicionamiento en inteligencia artificial, además de auditoría y consultoría SEO, migraciones y optimización de la conversión. También diseña webs y tiendas online y gestiona campañas de Google Ads y email marketing. Cuenta con servicios específicos para Shopify, PrestaShop y WordPress, y se dirige a empresas de servicios, negocios B2B, tiendas online y comercios locales.",
+      "dato": "Equipo interno de 7 personas.",
+      "servicios_originales": [
+        "SEO corporativo",
+        "SEO para ecommerce",
+        "SEO local",
+        "Auditoría y consultoría SEO",
+        "Diseño web",
+        "Google Ads"
+      ],
+      "descripcion_ampliada": [
+        "Su método empieza con una reunión para conocer el negocio y una segunda en la que presenta un análisis de mercado y competidores y su propuesta. Antes de elegir páginas y búsquedas estudia cómo vende la empresa, qué preocupa a sus clientes y qué servicios dejan más margen. Mide el trabajo en contactos y ventas, no en visitas ni posiciones, con una auditoría SEO cada seis meses y una videollamada trimestral de seguimiento.",
+        "La plantilla de Torrellano cubre estrategia, gestión de proyectos, SEO técnico, diseño web, Google Ads y email marketing, con una sola persona responsable de cada cliente. Canales como branding, redes sociales, Meta Ads, TikTok Ads o Amazon Ads los asumen colaboradores externos que la agencia coordina y supervisa. Trabaja mes a mes, sin permanencia y con las cuentas a nombre del cliente, y mantiene un podcast y un área de formación llamada Verko Akademy."
+      ]
+    },
+    {
+      "nombre": "Webpositer",
+      "web": "https://www.webpositer.com/",
+      "direccion": "Ctra. de Ocaña, 44, planta 1 · 03006 Alicante",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO para ecommerce",
+        "SEO internacional",
+        "Link building",
+        "Contenidos",
+        "Diseño web",
+        "Tiendas online",
+        "CRO",
+        "Branding"
+      ],
+      "descripcion": "Webpositer Agency es una agencia de estrategia digital y posicionamiento con oficinas en Alicante. Su servicio de SEO cubre proyectos internacionales y locales, migraciones, comercio electrónico, webs de servicios y portales de clasificados, sobre gestores como WordPress, Shopify, PrestaShop o Magento. Trabaja la visibilidad en Google, Bing, ChatGPT, Gemini, YouTube y TikTok, junto con link building y creación de contenidos. Atiende a marcas de ecommerce, turismo, banca, educación, tecnología, servicios jurídicos y clínicas.",
+      "dato": "Equipo de más de 40 profesionales.",
+      "servicios_originales": [
+        "SEO internacional",
+        "SEO local",
+        "SEO para ecommerce",
+        "Migraciones web",
+        "Link building",
+        "Estrategia digital de marca"
+      ],
+      "descripcion_ampliada": [
+        "El punto de partida es su Estrategia Digital de Marca, que conecta producto, marca, marketing y negocio en lugar de vender servicios sueltos. Ordena cada proyecto con una metodología propia en seis fases (producto, adquisición, conversión, progresión, recurrencia y escalabilidad) y sigue indicadores como el coste de adquisición, el ticket medio, el valor de vida del cliente y una métrica principal definida para cada marca.",
+        "Tras el kickoff y el diagnóstico, dedica las primeras semanas a la configuración técnica y a una auditoría global, y entrega la estrategia entre la cuarta y la sexta semana. Un equipo de unos cinco especialistas en SEO, CRO, paid media, redacción y automatización, dirigido por un estratega digital, ejecuta acciones semanales y revisa resultados cada mes. El servicio incluye formación para que el cliente gane autonomía."
+      ]
+    },
+    {
+      "nombre": "Berzerk",
+      "web": "https://www.berzerk.es/",
+      "direccion": "Plaça Glorieta, 1 · 03203 Elx",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Auditoría SEO",
+        "SEO internacional",
+        "Link building",
+        "Tiendas online"
+      ],
+      "descripcion": "Berzerk es una agencia de marketing digital con sede en Elche, especializada en inteligencia artificial, posicionamiento SEO y desarrollo Shopify. En SEO ofrece gestión completa, auditoría, puesta a punto inicial de la web, consultoría periódica, SEO off page, SEO local e internacional y optimización de tiendas Shopify, con soporte y formación. Trabaja con pymes, tiendas online, empresas B2B, pymes industriales, comercios y despachos profesionales, sobre todo en Elche y la provincia de Alicante.",
+      "dato": "",
+      "servicios_originales": [
+        "Gestión SEO",
+        "Auditoría SEO",
+        "SEO local",
+        "SEO internacional",
+        "SEO en Shopify",
+        "Inteligencia artificial"
+      ],
+      "descripcion_ampliada": [
+        "La auditoría busca problemas de indexación, canibalizaciones, páginas débiles y baja conversión, y termina en una hoja de ruta priorizada que indica qué acciones mantener, pausar o reforzar. La puesta a punto inicial revisa arquitectura, titles, canonicals, enlazado interno, velocidad y medición. En SEO off page trabaja menciones y enlaces desde medios, directorios y entidades del sector, y en SEO local se ocupa de Google Business Profile y de vigilar a la competencia cercana.",
+        "Define prioridades y métricas compartidas desde el arranque y deja por escrito cada decisión, entrega y siguiente paso. Trabaja sobre todo en remoto, con reuniones presenciales cuando una fase del proyecto lo pide. Fuera del SEO construye y optimiza tiendas Shopify y Shopify Plus, desarrolla webs a medida con Next.js y forma a equipos de empresa en el uso de la inteligencia artificial, con automatización de flujos de trabajo y un boletín semanal sobre IA."
+      ]
+    },
+    {
+      "nombre": "ORGANIK MARKETING",
+      "web": "https://www.organikmarketing.es/",
+      "direccion": "Espai Coworking, Av. Juan Fuster Zaragoza, 3, 1º B · 03503 Benidorm",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Auditoría SEO",
+        "Link building",
+        "Contenidos",
+        "GEO e IA",
+        "Google Ads",
+        "Social Ads",
+        "Redes sociales",
+        "Diseño web"
+      ],
+      "descripcion": "ORGANIK MARKETING es una agencia SEO con oficina en un espacio de coworking de Benidorm, en la que el fundador atiende personalmente los proyectos. Trabaja SEO local con Google Maps y Google Business Profile, auditorías, SEO técnico, contenidos orientados a la intención de búsqueda, link building y optimización para asistentes de inteligencia artificial. Se dirige a la industria del calzado y sus proveedores, comercios y pymes, tiendas online de moda, hostelería y turismo.",
+      "dato": "Declara más de 10 años de experiencia.",
+      "servicios_originales": [
+        "SEO local",
+        "Auditoría SEO",
+        "SEO técnico",
+        "SEO de contenidos",
+        "Link building",
+        "SEO para IA"
+      ],
+      "descripcion_ampliada": [
+        "Activa en la Costa Blanca desde 2014, organiza el SEO en cuatro fases. Primero audita la parte técnica, los contenidos, los enlaces y la posición frente a competidores reales, después asigna palabras clave e intención de búsqueda a cada página, luego implementa los cambios en la web y por último revisa cada mes posiciones, tráfico y conversiones. Ofrece gestión completa o una modalidad de asesoría para empresas con equipo propio que ejecuta las mejoras.",
+        "En tiendas online trabaja la navegación por filtros, el marcado de producto y la estrategia de categorías, y en negocios con varias sedes crea páginas por ciudad o zona con datos de contacto coherentes. Para aparecer en ChatGPT, Perplexity, Gemini y AI Overviews usa respuestas directas, preguntas frecuentes reales, datos estructurados y un archivo llms.txt. Completa su oferta con Google Ads, Meta Ads, redes sociales, diseño web, automatizaciones con IA y publicidad programática."
+      ]
+    }
+  ]
+}

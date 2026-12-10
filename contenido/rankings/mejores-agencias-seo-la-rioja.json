@@ -1,0 +1,187 @@
+{
+  "servicio": "seo",
+  "ciudad": "La Rioja",
+  "consultor": "la-rioja",
+  "fecha": "2027-01-01",
+  "intro": [
+    "En La Rioja la oferta se concentra en Logroño, con agencias de tamaño contenido que conocen bien sectores como el vino, el calzado y el comercio local.",
+    "Esta lista reúne agencias SEO con oficina en La Rioja, con los servicios que ofrece cada una y los datos que publican en su propia web. Al final tienes los criterios que yo usaría para compararlas."
+  ],
+  "agencias": [
+    {
+      "nombre": "The Wombat Company",
+      "web": "https://thewombatcompany.com/",
+      "direccion": "C. Francisco de Quevedo, 18, 1C · 26006 Logroño",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "Google Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Reputación online",
+        "Amazon y marketplaces",
+        "Branding"
+      ],
+      "descripcion": "The Wombat Company es una agencia de marketing digital con base en Logroño. Ofrece posicionamiento web SEO y campañas SEM como parte de un trabajo coordinado con el resto de canales. Su catálogo incluye diseño web, gestión de redes sociales, venta en Amazon, reputación digital, diseño gráfico y arte 3D con realidad aumentada y virtual. Es agente digitalizador del Kit Digital y ha integrado a la agencia logroñesa Disecor.",
+      "dato": "Puntos operativos en Logroño y Bilbao",
+      "servicios_originales": [
+        "Posicionamiento web SEO",
+        "SEM",
+        "Diseño web",
+        "Redes sociales",
+        "Amazon",
+        "Reputación digital"
+      ],
+      "descripcion_ampliada": [
+        "Todo el trabajo de posicionamiento lo realiza personal interno, sin subcontratas, y la primera hora de consulta con sus especialistas es gratuita. Ha desarrollado una línea de SEO local con webs llave en mano para sectores como floristerías, restaurantes o despachos de abogados, y mantiene páginas específicas para Logroño, Bilbao y Pamplona. Ofrece además hosting propio para las webs de sus clientes.",
+        "Se presenta como una agencia global con más de 15 profesionales, integrada en un grupo internacional de empresas. En la plantilla figuran perfiles de desarrollo frontend, backend y móvil, especialistas en SEO y SEM, diseño web y gráfico y social media. Entre los sectores que atiende hay clínicas dentales, bodegas, inmobiliarias, hoteles, autoescuelas, concesionarios e industria, y muestra podios en varios concursos de posicionamiento SEO."
+      ]
+    },
+    {
+      "nombre": "Rioja Creativa",
+      "web": "https://riojacreativa.com/",
+      "direccion": "C. Italia, 1, 4A · 26007 Logroño",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "GEO e IA",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online",
+        "Email marketing"
+      ],
+      "descripcion": "Rioja Creativa es un estudio de diseño web y marketing situado en Logroño. Ofrece SEO y visibilidad en inteligencia artificial, con planes de posicionamiento pensados para el mercado local. Diseña páginas web a medida sin plantillas, webs corporativas, tiendas online y landing pages, y gestiona publicidad online, email marketing y redes sociales. Trabaja con empresas y negocios de La Rioja, con reuniones presenciales o por videollamada.",
+      "dato": "",
+      "servicios_originales": [
+        "Diseño web a medida",
+        "SEO y visibilidad en IA",
+        "Publicidad online",
+        "Tienda online",
+        "Email marketing",
+        "Redes sociales"
+      ],
+      "descripcion_ampliada": [
+        "El servicio de SEO se organiza en auditoría, estrategia, ejecución y medición. La auditoría revisa la parte técnica, los contenidos, los enlaces y la ficha de Google Business Profile, y la estrategia prioriza palabras clave según la competencia local. Para ganar autoridad busca enlaces en medios, asociaciones y webs sectoriales, sin comprarlos, y entrega informes mensuales con datos de Search Console.",
+        "De cara a la inteligencia artificial trabaja datos estructurados del negocio, sus servicios y sus preguntas frecuentes, junto a textos que responden a dudas reales de los clientes. Lo forma un equipo pequeño de creativos, programadores y especialistas en marketing, y cada cliente trata siempre con la misma persona. Ha trabajado para hoteles, clubes deportivos, centros de estética, asesorías, inmobiliarias y comercio local."
+      ]
+    },
+    {
+      "nombre": "Proyecto Online",
+      "web": "https://proyecto.online/",
+      "direccion": "Av. de Burgos, 100 · 26007 Logroño",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Auditoría SEO",
+        "Google Ads",
+        "Diseño web",
+        "Tiendas online",
+        "Amazon y marketplaces",
+        "Branding"
+      ],
+      "descripcion": "Proyecto Online es una agencia digital de Logroño especializada en diseño web, SEO, publicidad y comercio electrónico. Su servicio de SEO parte de un diagnóstico y una auditoría web antes de plantear nuevas inversiones. También trabaja Google Ads, landing pages, integraciones de ecommerce, marketplaces, Amazon, automatización con inteligencia artificial y diseño gráfico. Atiende a empresas de La Rioja y del resto de España.",
+      "dato": "Más de 15 años de experiencia",
+      "servicios_originales": [
+        "Diseño web",
+        "SEO",
+        "Ecommerce",
+        "Google Ads",
+        "Marketplaces y Amazon",
+        "Automatización e IA"
+      ],
+      "descripcion_ampliada": [
+        "El método de SEO pasa por auditar, priorizar, optimizar y medir. La auditoría revisa indexación y rastreo, arquitectura y URL, contenidos, encabezados y canibalizaciones, y en tiendas online añade categorías, filtros, paginaciones y catálogo. El SEO técnico cubre velocidad, sitemap, robots, redirecciones, errores 404 y contenido duplicado en WordPress, Shopify, WooCommerce y PrestaShop.",
+        "En contenidos prepara planes editoriales, páginas de servicio, artículos según la intención de búsqueda y actualizaciones de textos antiguos, y para ganar autoridad analiza la competencia y trabaja enlaces y menciones de marca. El SEO local se apoya en Google Business Profile y en señales geográficas. Además de Amazon, gestiona la venta en marketplaces como Miravia, Zalando o Decathlon."
+      ]
+    },
+    {
+      "nombre": "Cima Digital",
+      "web": "https://www.cimadigital.es/",
+      "direccion": "Calle Chile, 52, 1ºA · 26007 Logroño",
+      "servicios": [
+        "SEO",
+        "Link building",
+        "GEO e IA",
+        "Google Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online",
+        "Analítica web",
+        "Email marketing",
+        "Amazon y marketplaces"
+      ],
+      "descripcion": "Cima Digital es una agencia de marketing online con oficinas en Logroño y Bilbao. Ofrece posicionamiento SEO y SEM dentro de estrategias de marketing digital completas. También realiza diseño web, programación y desarrollo a medida, tiendas online, paid media y redes sociales, email marketing y automatización, e integración con Amazon y otros marketplaces. Se presenta con un trato directo y se ocupa de la parte digital del negocio de sus clientes.",
+      "dato": "Muestra el distintivo Google Partner",
+      "servicios_originales": [
+        "Posicionamiento SEO/SEM",
+        "Diseño web",
+        "Tiendas online",
+        "Paid media y redes sociales",
+        "Email marketing",
+        "Marketplaces"
+      ],
+      "descripcion_ampliada": [
+        "El posicionamiento combina SEO on page, con contenidos, estructura, velocidad y experiencia de usuario, y SEO off page basado en link building y autoridad de dominio. Incluye también GEO para que la marca aparezca citada en respuestas de inteligencia artificial, y mide los resultados con Google Search Console, Matomo y paneles personalizados para ir ajustando la estrategia.",
+        "Plantea un servicio 360 con el que actúa como departamento de comunicación y marketing online de sus clientes, desde el diseño hasta la medición. Realiza test de usabilidad, análisis de datos con Google Analytics, automatizaciones con Make, n8n o Connectif y gestión de cuentas de Amazon Seller con FBA y Brand Registry. Declara haber trabajado con empresas de todos los tamaños, desde startups hasta grandes corporaciones."
+      ]
+    },
+    {
+      "nombre": "RiojaWeb",
+      "web": "https://riojaweb.es/",
+      "direccion": "Vara de Rey, 21-23 · 26002 Logroño",
+      "servicios": [
+        "SEO",
+        "SEO internacional",
+        "Link building",
+        "Contenidos",
+        "Google Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online",
+        "Branding"
+      ],
+      "descripcion": "RiojaWeb es una empresa de diseño web del centro de Logroño dedicada al desarrollo de páginas web y al SEO en La Rioja. Cuenta con un servicio propio de posicionamiento SEO, junto a marketing online y redacción de contenidos web. Crea webs corporativas, comercios electrónicos, blogs y directorios, y ofrece gestión de redes sociales, diseño gráfico y soluciones de inteligencia artificial. Trabaja con empresas y particulares y participa en el Kit Digital.",
+      "dato": "",
+      "servicios_originales": [
+        "Diseño de páginas web",
+        "Tiendas online",
+        "Posicionamiento SEO",
+        "Marketing online",
+        "Redes sociales",
+        "Diseño gráfico"
+      ],
+      "descripcion_ampliada": [
+        "Entiende el posicionamiento como la suma de SEO on page, link building, contenidos y elección de palabras clave. Cada proyecto arranca con un estudio individualizado del nicho y del estado de la web, con análisis de enlaces, estructura, rankings y competencia, y sigue con la ejecución de acciones y la medición de resultados. Trabaja con herramientas como Ahrefs, Moz y Semrush.",
+        "Todas las webs que diseña incluyen un SEO básico con alta en buscadores, selección de palabras clave y enlaces internos, y el servicio completo añade publicidad en Google Ads. Desarrolla también webs multiidioma con traducción jurada opcional y programación a medida, y su mantenimiento incluye alojamiento, copias de seguridad automáticas y soporte en WordPress y Joomla."
+      ]
+    },
+    {
+      "nombre": "El Tándem Comunicación",
+      "web": "https://www.eltandemcomunicacion.com/",
+      "direccion": "Vélez de Guevara 53, bajo · Logroño",
+      "servicios": [
+        "SEO",
+        "Google Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online",
+        "Branding"
+      ],
+      "descripcion": "El Tándem Comunicación es una agencia de comunicación con oficina en Logroño. Incluye el posicionamiento web entre sus servicios, junto al desarrollo de páginas web y tiendas online. También realiza diseño gráfico, gestión de redes sociales y packaging. Trabaja para empresas e instituciones de varios sectores, a las que ofrece soporte continuado en sus proyectos.",
+      "dato": "Más de 10 años de experiencia",
+      "servicios_originales": [
+        "Páginas web",
+        "Tienda online",
+        "Posicionamiento web",
+        "Diseño gráfico",
+        "Redes sociales",
+        "Packaging"
+      ],
+      "descripcion_ampliada": [
+        "Su servicio de posicionamiento natural se divide en investigación, ejecución y análisis. Incluye auditoría, una estrategia adaptada al tipo de negocio, selección de palabras clave, planificación de la campaña SEO, análisis del tráfico con indicadores como el CTR y la presentación de informes para apoyar la toma de decisiones. En SEM gestiona campañas de Google Ads, Google Shopping y anuncios en Facebook y Twitter.",
+        "Se define como una agencia de comunicación independiente, formada por profesionales con formación en diseño web, programación, diseño gráfico y marketing online, que trabaja todas las áreas de la comunicación de sus clientes. Considera cada proyecto único y desarrolla soluciones adaptadas a cada caso. Diseña y programa las webs a medida y acompaña la creación de tiendas online con apoyo en la estrategia."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "servicio": "seo",
+  "ciudad": "Lleida",
+  "consultor": "lleida",
+  "fecha": "2027-01-08",
+  "intro": [
+    "En Lleida las agencias se concentran en la capital y trabajan con sector agroalimentario, comercio, turismo de montaña y pymes de servicios.",
+    "Esta lista reúne agencias SEO con oficina en la provincia de Lleida, con los servicios que ofrece cada una y los datos que publican en su propia web. Al final tienes los criterios que yo usaría para compararlas."
+  ],
+  "agencias": [
+    {
+      "nombre": "HST",
+      "web": "https://www.hst.cat/",
+      "direccion": "C/ Baró de Maials, 11 · 25005 Lleida",
+      "servicios": [
+        "SEO",
+        "Google Ads",
+        "Diseño web"
+      ],
+      "descripcion": "HST es una empresa de servicios informáticos de Lleida que cuenta con un área web y de marketing online. En ella ofrece posicionamiento natural en Google y Bing, campañas de Google Ads, diseño de páginas web, gestión de dominios y alojamiento. Su actividad principal abarca soporte de sistemas, ciberseguridad, servicios en la nube, software de gestión y suministro de equipos. Se presenta como departamento informático externo para pequeñas y medianas empresas.",
+      "dato": "Mantiene el sitio seolleida.com, dedicado a sus servicios de SEO y SEM.",
+      "servicios_originales": [
+        "Posicionamiento SEO",
+        "Campañas de Google Ads",
+        "Diseño web",
+        "Hosting y dominios",
+        "Ciberseguridad",
+        "Soporte informático"
+      ],
+      "descripcion_ampliada": [
+        "Ciber Assist es el nombre de su servicio técnico principal, que reúne ciberseguridad gestionada, administración de redes, soporte preventivo, respuesta ante incidencias, reparación de equipos y formación del personal. El trabajo con cada cliente arranca con una revisión del sistema informático completo, desde servidores y sistemas operativos hasta aplicaciones y dispositivos, y sigue con la optimización de las copias de seguridad y la supervisión en tiempo real del estado del sistema.",
+        "En el área web, el posicionamiento se ofrece como un servicio de presencia avanzada en los principales buscadores y se agrupa con el diseño de webs corporativas y el alojamiento. HST integra también herramientas de inteligencia artificial como ChatGPT, Gemini y Copilot, implanta programas de gestión como Sage 50c, asesora en protección de datos y figura como empresa registrada en el catálogo del INCIBE."
+      ]
+    },
+    {
+      "nombre": "Xtrategics",
+      "web": "https://www.xtrategics.com/",
+      "direccion": "Avinguda Francesc Macià, 19-21, 2A · 25007 Lleida",
+      "servicios": [
+        "SEO",
+        "Contenidos",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online"
+      ],
+      "descripcion": "Xtrategics se presenta como partner de innovación digital para empresas, con oficinas en Lleida y Barcelona. Ofrece consultoría y soluciones a medida para mejorar el rendimiento web, la visibilidad en buscadores, la imagen de marca y las redes sociales. El SEO forma parte de sus proyectos de web y estrategia digital, junto con campañas, desarrollo a medida y canales de venta online. Trabaja tanto con startups como con compañías consolidadas.",
+      "dato": "Muestra distintivos de Google Partner, Amazon Ads y Holded.",
+      "servicios_originales": [
+        "Consultoría digital",
+        "Posicionamiento SEO",
+        "Desarrollo web a medida",
+        "Campañas digitales",
+        "Redes sociales",
+        "Ecommerce"
+      ],
+      "descripcion_ampliada": [
+        "Se define como agencia externa especializada en innovación digital y declara más de 20 años de experiencia acumulada. Ordena su oferta en cinco áreas: acompañamiento como socio digital, desarrollo de software y plataformas a medida, optimización de los puntos de contacto digitales de la marca, estrategia de cloud computing y consultoría para detectar oportunidades de mejora. En sus proyectos el SEO aparece ligado a webs corporativas y a canales de venta online.",
+        "Al frente hay tres socios dedicados al desarrollo de negocio, la tecnología y los medios, acompañados por responsables de marketing, directores de proyecto de paid media, redes sociales y contenidos web, desarrollo full stack y gestión de cuentas. Entre sus trabajos figuran campañas para una facultad universitaria, webs para una red de clínicas de fertilidad y una constructora, y una tienda online de moda masculina. Ofrece también asesoramiento dentro del programa Kit Consulting."
+      ]
+    },
+    {
+      "nombre": "Deparaula",
+      "web": "https://www.deparaula.com/",
+      "direccion": "Complex de la Caparrella, 97, Edifici CEEI 1, Mòdul 1.8 · 25192 Lleida",
+      "servicios": [
+        "SEO",
+        "Auditoría SEO",
+        "Contenidos",
+        "Social Ads",
+        "Redes sociales",
+        "Diseño web"
+      ],
+      "descripcion": "Deparaula es una agencia de comunicación y marketing de Lleida. Desarrolla páginas web y las dota de contenido, gestiona la comunicación en redes sociales, realiza auditorías de SEO y campañas de Social Ads, redacta textos y actúa como gabinete de comunicación externo. Se dirige a marcas y proyectos que buscan ganar visibilidad, y entre sus trabajos figuran proyectos para empresas tecnológicas, fundaciones, festivales y administraciones comarcales.",
+      "dato": "Indica una segunda dirección en Plaça dels Amics de Lleida, 25008 Lleida.",
+      "servicios_originales": [
+        "Auditorías SEO",
+        "Diseño y contenidos web",
+        "Redes sociales",
+        "Social Ads",
+        "Copywriting",
+        "Gabinete de prensa"
+      ],
+      "descripcion_ampliada": [
+        "La plantilla que presenta incluye dirección y gestión de proyectos, una socia responsable de marketing, una social media manager y un diseñador web. En redes sociales asesora sobre la estrategia de comunicación y recomienda abrir solo los perfiles que resulten útiles para cada cliente. Su web está disponible en catalán y castellano, y mantiene un blog con artículos publicados desde 2019.",
+        "Se describe como una agencia pensada para construir e impulsar proyectos y marcas a través del poder del mensaje. Entre sus principios cita colaborar solo en proyectos a los que pueda aportar valor, la formación continua y el trabajo conjunto con otros profesionales. Forma parte de Slow Shop Lleida, apuesta por el comercio y los servicios de proximidad y promueve la conciliación entre la vida laboral y la personal."
+      ]
+    },
+    {
+      "nombre": "ilerNetwork",
+      "web": "https://ilernetwork.com/",
+      "direccion": "Av. Valencia, 32 · 25001 Lleida",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online"
+      ],
+      "descripcion": "ilerNetwork es un estudio independiente de Lleida, dirigido por un profesional freelance, que diseña páginas web y tiendas online a medida. Ofrece posicionamiento SEO, SEO local y gestión SEO mensual, además de landing pages, redes sociales, mantenimiento y alojamiento web. También desarrolla software de gestión, automatizaciones de procesos y CRM personalizados. Trabaja con pymes y autónomos de sectores como clínicas, inmobiliarias, despachos, turismo rural y restauración.",
+      "dato": "Cuenta con dos programas de gestión propios, PeluGest y GymGest.",
+      "servicios_originales": [
+        "Posicionamiento SEO",
+        "SEO local",
+        "Diseño web a medida",
+        "Tiendas online",
+        "Software a medida",
+        "Mantenimiento web"
+      ],
+      "descripcion_ampliada": [
+        "La gestión SEO mensual parte de una línea base con la revisión del estado técnico, el contenido y las consultas, y se organiza en ciclos de plan, ejecución y revisión. Incluye correcciones técnicas priorizadas, contenidos según la intención de búsqueda, ajustes de arquitectura y enlazado interno, acciones de autoridad solo con medios legítimos e informes con la frecuencia acordada. El estudio aclara que no garantiza posiciones, tráfico ni ventas.",
+        "En el SEO local incorpora información territorial y el perfil de empresa de Google, mientras que en proyectos nacionales trabaja categorías, productos y arquitectura. Las webs siguen tres pasos: definición de necesidades con una propuesta cerrada, revisión del diseño en móvil y escritorio, y pruebas de formularios, rendimiento y medición antes de publicar. Atiende Lleida, Les Garrigues y otros municipios de la provincia, y tiene también una página dedicada a Huesca."
+      ]
+    }
+  ]
+}

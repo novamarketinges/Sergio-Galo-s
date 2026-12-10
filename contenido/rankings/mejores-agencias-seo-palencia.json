@@ -1,0 +1,98 @@
+{
+  "servicio": "seo",
+  "ciudad": "Palencia",
+  "consultor": "palencia",
+  "fecha": "2027-01-18",
+  "intro": [
+    "Palencia es una provincia pequeña en número de agencias, casi todas en la capital, que trabajan con comercio local, industria agroalimentaria y servicios.",
+    "Esta lista reúne agencias SEO con oficina en la provincia de Palencia, con los servicios que ofrece cada una y los datos que publican en su propia web. Al final tienes los criterios que yo usaría para compararlas."
+  ],
+  "agencias": [
+    {
+      "nombre": "Grupo Antena",
+      "web": "https://grupoantena.com/",
+      "direccion": "Paseo del Salón, 9 1 C · 34002 Palencia",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Auditoría SEO",
+        "Contenidos",
+        "Google Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online",
+        "Email marketing",
+        "Branding"
+      ],
+      "descripcion": "Agencia digital de Palencia que se define como agencia de marketing digital 360. Su área de marketing incluye SEO para pymes y empresas, SEO local, campañas SEM, marketing de contenidos, email marketing y gestión de redes sociales. Suma diseño web, comercio electrónico y aplicaciones móviles, además de comunicación corporativa, diseño gráfico, fotografía y vídeo. Trabaja con pymes, comercios locales, profesionales independientes e instituciones públicas de la provincia.",
+      "dato": "Indica que desarrolla su actividad desde 2005.",
+      "servicios_originales": [
+        "SEO para pymes y empresas",
+        "SEO local",
+        "Campañas SEM",
+        "Diseño web y e-commerce",
+        "Redes sociales",
+        "Comunicación corporativa"
+      ],
+      "descripcion_ampliada": [
+        "Su servicio de posicionamiento arranca con una auditoría técnica y de contenidos que revisa estructura, velocidad, indexación, enlazado interno, autoridad y competencia. A partir de ella elabora un plan con hoja de ruta mensual, ejecuta mejoras técnicas, contenidos y campañas de enlaces, y mide tráfico, posiciones, CTR y contactos con herramientas como Ahrefs, Semrush, Search Console o Screaming Frog. Cada cliente cuenta con un responsable de cuenta y comunicación semanal.",
+        "En SEO local trabaja la ficha de Google Business Profile, las citas en directorios, los enlaces desde medios regionales, la gestión de reseñas y los contenidos y datos estructurados pensados para el público de la zona, con el objetivo de aparecer en el bloque de resultados del mapa. Dispone de páginas de servicio orientadas a Valladolid, Burgos, Salamanca y Santander, y ofrece formación y mentorías en inteligencia artificial."
+      ]
+    },
+    {
+      "nombre": "Intercastilla",
+      "web": "https://intercastilla.com/",
+      "direccion": "CL Mayor, 136 - 3º D · 34001 Palencia",
+      "servicios": [
+        "SEO",
+        "Contenidos",
+        "Google Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online",
+        "Analítica web",
+        "Reputación online",
+        "Branding"
+      ],
+      "descripcion": "Empresa de diseño y comunicación con sede central en Palencia y presencia en Valladolid. Ofrece SEO y posicionamiento web junto a diseño y desarrollo web a medida, tiendas online, aplicaciones y software propio. Su área de marketing cubre publicidad en Google, redes sociales y reputación online, y ha incorporado soluciones de inteligencia artificial para empresas. Trabaja con empresas e instituciones y figura como agente digitalizador del Kit Digital.",
+      "dato": "Opera en Palencia y Valladolid desde 2006.",
+      "servicios_originales": [
+        "SEO y posicionamiento web",
+        "Diseño y desarrollo web",
+        "Tiendas online",
+        "Publicidad en Google",
+        "Redes sociales",
+        "Diseño gráfico"
+      ],
+      "descripcion_ampliada": [
+        "En posicionamiento parte de un análisis inicial de la web, define la estrategia, optimiza el sitio y desarrolla la campaña de trabajo, con seguimiento una vez terminado el proyecto. Incluye marketing de contenidos, analítica, optimización de fotos y vídeos y formación a los responsables del proyecto. Tiene un servicio específico para tiendas online, con experiencia en Magento, PrestaShop, WooCommerce y desarrollos a medida.",
+        "La fundó un grupo de profesionales que querían unir diseño, tecnología e internet, y forma parte del Grupo Intercastilla junto a Accionauta, centrada en inteligencia artificial, y PalenciaMola. En IA propone empezar por un proceso concreto, automatizar solo lo que tenga sentido y mantener la revisión humana. Es miembro de APETIC, AETICAL y CONETIC y organiza charlas y encuentros de formación en Palencia."
+      ]
+    },
+    {
+      "nombre": "Asesores Internet",
+      "web": "https://asesoresinternet.com/",
+      "direccion": "Palencia",
+      "servicios": [
+        "SEO",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online",
+        "Branding"
+      ],
+      "descripcion": "Agencia de marketing y comunicación de Palencia que trabaja con empresas desde 1997. En su área de visibilidad y marketing digital se ocupa del posicionamiento en Google, la ficha de empresa, las redes sociales y la publicidad digital. Diseña páginas web y tiendas online adaptadas al móvil y cuida la imagen de marca con identidad visual, logotipos, catálogos y presentaciones comerciales. Se dirige a empresas en general, sin especializarse en un sector concreto.",
+      "dato": "Trabaja con empresas desde 1997.",
+      "servicios_originales": [
+        "Posicionamiento en Google",
+        "Diseño web y tiendas online",
+        "Redes sociales",
+        "Publicidad digital",
+        "Identidad visual"
+      ],
+      "descripcion_ampliada": [
+        "Su forma de trabajar empieza escuchando los objetivos del cliente para proponerle qué abordar primero, y decide con él en qué canales estar y qué comunicar. Después revisa los resultados para ajustar las acciones a los objetivos del negocio y mantiene un acompañamiento posterior para tener al día la web y la comunicación. El cliente trata directamente con las personas que hacen el trabajo."
+      ]
+    }
+  ]
+}

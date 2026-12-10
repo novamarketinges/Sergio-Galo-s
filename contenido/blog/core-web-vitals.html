@@ -1,0 +1,89 @@
+<!--
+{
+  "titulo": "Core Web Vitals: qué miden LCP, INP y CLS y cuándo preocuparse",
+  "metaTitulo": "Core Web Vitals explicados. LCP, INP y CLS | Sergio Galo's",
+  "descripcion": "Qué miden los tres Core Web Vitals, qué umbrales pide Google, dónde consultar los datos reales de tu web y qué suele fallar en cada indicador.",
+  "extracto": "Los tres indicadores con los que Google mide la experiencia de carga, sus umbrales y las causas que más se repiten cuando una web suspende.",
+  "tema": "SEO técnico",
+  "fecha": "2026-12-10",
+  "resumen": [
+    "LCP mide cuánto tarda en verse el contenido principal, INP cuánto tarda la página en responder a un clic y CLS cuánto se mueve el contenido mientras carga.",
+    "Google evalúa datos de usuarios reales de los últimos 28 días y exige que el 75 % de las visitas cumpla el umbral.",
+    "Los Core Web Vitals pesan poco frente a la relevancia del contenido. Importan sobre todo cuando compites con páginas de calidad parecida."
+  ],
+  "faq": [
+    { "p": "¿Necesito un 100 en PageSpeed Insights?", "r": "No. La puntuación de cero a cien es una simulación de laboratorio y Google no la usa para posicionar. Lo que cuenta es que los tres indicadores con datos reales estén en verde. Hay webs con un 60 de puntuación que aprueban los Core Web Vitals sin problema." },
+    { "p": "¿Qué pasa si mi web no tiene datos reales?", "r": "Ocurre en webs con poco tráfico, porque el informe de experiencia de usuario de Chrome necesita un mínimo de visitas. En ese caso Google no puede evaluarte por este criterio y solo puedes guiarte por las pruebas de laboratorio para detectar problemas evidentes." }
+  ]
+}
+-->
+
+<!-- portada -->
+<svg viewBox="0 0 400 240">
+  <rect class="cv-panel" x="44" y="38" width="312" height="164" rx="14"/>
+  <text x="62" y="64">datos de campo · móvil · 28 días</text>
+  <g transform="translate(108 122)">
+    <circle class="cv-ring-bg" r="27"/><circle class="cv-ring" r="27" stroke-dasharray="136 170" transform="rotate(-90)"/>
+    <text class="cv-big" y="6" text-anchor="middle" style="font-size:15px">1,9 s</text>
+    <text y="52" text-anchor="middle" class="cv-t-ink">LCP</text>
+  </g>
+  <g transform="translate(200 122)">
+    <circle class="cv-ring-bg" r="27"/><circle class="cv-ring is-warn" r="27" stroke-dasharray="96 170" transform="rotate(-90)"/>
+    <text class="cv-big" y="6" text-anchor="middle" style="font-size:15px">260</text>
+    <text y="52" text-anchor="middle" class="cv-t-ink">INP</text>
+  </g>
+  <g transform="translate(292 122)">
+    <circle class="cv-ring-bg" r="27"/><circle class="cv-ring" r="27" stroke-dasharray="150 170" transform="rotate(-90)"/>
+    <text class="cv-big" y="6" text-anchor="middle" style="font-size:15px">0,04</text>
+    <text y="52" text-anchor="middle" class="cv-t-ink">CLS</text>
+  </g>
+</svg>
+
+<!-- contenido -->
+<p>Los Core Web Vitals son tres medidas con las que Google evalúa cómo de rápida y estable resulta una página para quien la visita. Forman parte de sus sistemas de clasificación desde 2021 y en marzo de 2024 cambió uno de los tres, por lo que todavía circula mucha información desactualizada.</p>
+
+<h2>Qué mide cada indicador</h2>
+
+<table>
+  <thead>
+    <tr><th>Indicador</th><th>Qué mide</th><th>Bueno</th><th>Deficiente</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>LCP</td><td>Tiempo hasta que se ve el elemento más grande de la pantalla</td><td>2,5 s o menos</td><td>Más de 4 s</td></tr>
+    <tr><td>INP</td><td>Tiempo que tarda la página en reaccionar cuando el usuario interactúa</td><td>200 ms o menos</td><td>Más de 500 ms</td></tr>
+    <tr><td>CLS</td><td>Cuánto se desplaza el contenido de forma inesperada</td><td>0,1 o menos</td><td>Más de 0,25</td></tr>
+  </tbody>
+</table>
+
+<p>INP sustituyó a FID en marzo de 2024. La diferencia es importante. FID solo medía el retraso de la primera interacción, mientras que INP tiene en cuenta todas las que ocurren durante la visita, de modo que muchas webs que aprobaban sin esfuerzo ahora suspenden.</p>
+
+<h2>Dónde ver los datos reales de tu web</h2>
+
+<p>Google no usa pruebas de laboratorio. Usa datos anónimos de usuarios de Chrome recogidos durante los últimos 28 días y exige que el 75 % de las visitas cumpla el umbral de cada indicador. Puedes consultarlos en dos sitios.</p>
+
+<ul>
+  <li><strong>Search Console.</strong> El informe de Core Web Vitals agrupa tus URLs en buenas, mejorables y deficientes, separadas por móvil y ordenador. Es el mejor punto de partida porque agrupa páginas con el mismo problema.</li>
+  <li><strong>PageSpeed Insights.</strong> La parte superior del informe muestra los datos reales de esa URL y del dominio completo. La puntuación de abajo es una simulación y sirve para diagnosticar, no para evaluar.</li>
+</ul>
+
+<div class="callout">
+  <span class="callout-title">Paciencia con los cambios</span>
+  Como la ventana es de 28 días, una mejora que despliegues hoy tardará cerca de un mes en reflejarse por completo en los datos de Google.
+</div>
+
+<h2>Qué suele fallar en cada uno</h2>
+
+<h3>LCP alto</h3>
+<p>En la mayoría de los casos el elemento más grande es una imagen. Las causas habituales son una imagen de cabecera demasiado pesada, que se cargue con carga diferida cuando debería tener prioridad, o un servidor lento que tarda en entregar el HTML. Servir la imagen en WebP o AVIF con el tamaño justo y marcarla con <code>fetchpriority="high"</code> resuelve buena parte de los casos.</p>
+
+<h3>INP alto</h3>
+<p>El culpable casi siempre es JavaScript. Scripts de terceros como chats, mapas de calor, gestores de etiquetas con decenas de píxeles o banners de consentimiento mantienen ocupado al navegador y la página no puede responder al clic. El primer paso es hacer inventario de scripts y eliminar los que nadie usa.</p>
+
+<h3>CLS alto</h3>
+<p>Aparece cuando algo se inserta en la página sin tener el espacio reservado. Imágenes sin atributos de ancho y alto, anuncios, banners que empujan el contenido hacia abajo o fuentes que cambian de tamaño al cargar. Se corrige reservando el hueco en el CSS antes de que llegue el elemento.</p>
+
+<h2>Cuánto influyen en el posicionamiento</h2>
+
+<p>Menos de lo que se suele vender. Google ha repetido que la relevancia del contenido pesa más y que una página lenta con la mejor respuesta puede seguir por delante de una rápida y mediocre. Donde marcan la diferencia es en búsquedas competidas, cuando varias páginas responden igual de bien.</p>
+
+<p>Hay un segundo motivo para cuidarlos que no tiene que ver con Google. Una página que tarda en cargar o se mueve mientras intentas pulsar un botón pierde ventas y contactos. Si tu informe muestra URLs deficientes en plantillas que generan negocio, merece la pena corregirlo. Es una de las partes que reviso en cualquier proyecto de <a href="/consultor-seo-tecnico/">SEO técnico</a>.</p>

@@ -1,0 +1,169 @@
+<!--
+{
+  "titulo": "Datos estructurados y Schema: qué son y cuáles necesita tu web",
+  "metaTitulo": "Datos estructurados Schema para pymes. Guía práctica | Sergio Galo's",
+  "descripcion": "Qué son los datos estructurados de schema.org en formato JSON-LD, qué tipos merecen la pena en una pequeña empresa y cómo validar que están bien puestos.",
+  "extracto": "El marcado que le explica a Google de qué trata cada página sin dejar lugar a dudas. Los tipos que importan en un negocio pequeño y cómo comprobarlos.",
+  "tema": "SEO técnico",
+  "fecha": "2027-01-12",
+  "resumen": [
+    "Los datos estructurados describen el contenido de una página en un formato que las máquinas leen sin ambigüedad. Google recomienda escribirlos en JSON-LD.",
+    "Pueden hacer que tu resultado muestre precio, disponibilidad, valoraciones o rutas de navegación. Google decide en cada caso si lo enseña.",
+    "Un negocio pequeño suele tener suficiente con marcar bien su empresa, sus productos si los vende, sus artículos y las rutas de navegación."
+  ],
+  "faq": [
+    { "p": "¿Los datos estructurados mejoran el posicionamiento?", "r": "No de forma directa. Google ha explicado que no son un factor de clasificación por sí mismos. Su efecto es indirecto, porque ayudan a entender la página y pueden hacer que el resultado ocupe más espacio y reciba más clics." },
+    { "p": "¿Puedo añadirlos sin saber programar?", "r": "En muchos casos sí. Los plugins de SEO de WordPress y la mayoría de temas de Shopify generan el marcado básico sin que escribas código. Lo que sí debes hacer es rellenar bien los datos de tu negocio en los ajustes y comprobar el resultado con las herramientas de validación." },
+    { "p": "¿Por qué mi web tiene el marcado y no salen las estrellas?", "r": "Porque el marcado solo hace que la página sea apta. Google decide si muestra el resultado enriquecido según la búsqueda, el dispositivo y la calidad de la página. Además, en el caso de las valoraciones, no muestra estrellas cuando una empresa marca en su propia web las opiniones sobre sí misma." },
+    { "p": "¿Qué pasa si marco información que no aparece en la página?", "r": "Incumples las directrices de Google. El marcado debe describir contenido que el usuario puede ver. Si no es así, Google puede ignorarlo o aplicar una acción manual que retire los resultados enriquecidos de tu web." }
+  ]
+}
+-->
+
+<!-- portada -->
+<svg viewBox="0 0 400 240">
+  <rect class="cv-panel" x="56" y="26" width="288" height="188" rx="14"/>
+  <text x="74" y="53">JSON-LD · schema.org</text>
+  <rect class="cv-soft" x="72" y="64" width="256" height="106" rx="8"/>
+  <text class="cv-t-ink" x="86" y="84">{</text>
+  <text class="cv-t-blue" x="98" y="101">"@type": "LocalBusiness",</text>
+  <text class="cv-t-ink" x="98" y="118">"name": "Tu negocio",</text>
+  <text class="cv-t-ink" x="98" y="135">"openingHours": "Mo-Fr 09-18"</text>
+  <text class="cv-t-ink" x="86" y="152">}</text>
+  <rect class="cv-ok-bg" x="72" y="181" width="112" height="19" rx="9.5"/><text class="cv-t-ok" x="128" y="194" text-anchor="middle">marcado válido</text>
+  <rect class="cv-warn-bg" x="194" y="181" width="80" height="19" rx="9.5"/><text class="cv-t-warn" x="234" y="194" text-anchor="middle">0 avisos</text>
+</svg>
+
+<!-- contenido -->
+<p>Cuando una persona lee la página de una clínica dental entiende sin esfuerzo que el número de arriba es un teléfono, que las cifras de abajo son un horario y que la calle del pie es la dirección de la consulta. Un buscador tiene que deducirlo. Los datos estructurados son una forma de dárselo ya resuelto, con un vocabulario común que indica qué es cada cosa.</p>
+
+<p>En este artículo explico qué son, para qué sirven de verdad y qué tipos tiene sentido usar en la web de un negocio pequeño, que son muchos menos de los que sugieren algunas guías.</p>
+
+<h2>Qué son los datos estructurados</h2>
+
+<p>Son un bloque de información añadido al código de la página que describe su contenido con propiedades y valores. Algo parecido a una ficha. Tipo de entidad, negocio local. Nombre, este. Teléfono, este otro.</p>
+
+<p>Hay dos conceptos que suelen mezclarse.</p>
+
+<ul>
+  <li><strong>Schema.org</strong> es el vocabulario. Un catálogo público, impulsado por los principales buscadores, que define los tipos disponibles, como <code>Product</code> o <code>LocalBusiness</code>, y las propiedades que admite cada uno.</li>
+  <li><strong>JSON-LD</strong> es el formato en el que se escribe. Existen otros, como los microdatos, pero JSON-LD es el que Google recomienda porque va en un bloque separado del contenido visible y resulta más fácil de mantener.</li>
+</ul>
+
+<p>Un bloque sencillo para un negocio local tiene este aspecto. Va dentro de una etiqueta de script de tipo <code>application/ld+json</code>, y el usuario no lo ve.</p>
+
+<pre><code>{
+  "@context": "https://schema.org",
+  "@type": "Dentist",
+  "name": "Nombre de la clínica",
+  "url": "https://www.example.com/",
+  "telephone": "+34 900 000 000",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Calle Mayor 1",
+    "addressLocality": "Valencia",
+    "postalCode": "46001",
+    "addressCountry": "ES"
+  },
+  "openingHours": "Mo-Fr 09:00-18:00"
+}</code></pre>
+
+<p>Los datos del ejemplo son inventados y sirven solo para mostrar la estructura. <code>Dentist</code> es un subtipo de <code>LocalBusiness</code>, y siempre conviene elegir el tipo más concreto que describa tu actividad.</p>
+
+<h2>Para qué sirven</h2>
+
+<p>Tienen dos utilidades, y conviene no confundirlas.</p>
+
+<p>La primera es ayudar a los buscadores a interpretar la página. Con el marcado, Google no tiene que adivinar cuál de los tres precios que aparecen en una ficha es el del producto ni si una fecha corresponde a la publicación del artículo o a un evento.</p>
+
+<p>La segunda son los resultados enriquecidos. Para ciertos tipos de contenido, Google puede mostrar el resultado con elementos añadidos, como el precio y la disponibilidad de un producto, la valoración media, la ruta de navegación en lugar de la URL o la fecha de un evento. Un resultado así destaca más en la página y suele atraer más clics.</p>
+
+<div class="callout">
+  <span class="callout-title">Apto no significa garantizado</span>
+  El marcado correcto hace que una página pueda optar a un resultado enriquecido. Que aparezca depende de Google, que lo decide para cada búsqueda. Además, la lista de resultados enriquecidos disponibles cambia con el tiempo, así que antes de invertir horas en un tipo concreto consulta la documentación actual de Google.
+</div>
+
+<p>Lo que los datos estructurados no hacen es subir posiciones por sí solos. Una página floja con un marcado perfecto sigue siendo una página floja.</p>
+
+<h2>Los tipos que importan en un negocio pequeño</h2>
+
+<p>Schema.org define cientos de tipos. En la práctica, la web de una pyme se cubre con unos pocos.</p>
+
+<table>
+  <thead>
+    <tr><th>Tipo</th><th>Dónde se pone</th><th>Qué describe</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>LocalBusiness o un subtipo</td><td>Portada o página de contacto</td><td>Nombre, dirección, teléfono, horario y zona de un negocio con atención al público</td></tr>
+    <tr><td>Organization</td><td>Portada</td><td>Nombre, logotipo y perfiles oficiales de una empresa sin local abierto al público</td></tr>
+    <tr><td>Product con Offer</td><td>Fichas de producto</td><td>Nombre, imagen, precio, moneda y disponibilidad</td></tr>
+    <tr><td>BreadcrumbList</td><td>Todas las páginas interiores</td><td>La ruta de navegación desde la portada hasta la página</td></tr>
+    <tr><td>Article o BlogPosting</td><td>Artículos del blog</td><td>Titular, autor, fecha de publicación y de actualización</td></tr>
+    <tr><td>FAQPage</td><td>Páginas con preguntas y respuestas visibles</td><td>Cada pregunta con su respuesta</td></tr>
+  </tbody>
+</table>
+
+<h3>Negocio local u organización</h3>
+<p>Si atiendes a clientes en un local o en una zona concreta, <code>LocalBusiness</code> es el marcado más útil que puedes tener. Los datos deben coincidir con los que muestras en la web y con los de tu perfil de empresa en Google. El marcado no sustituye a ese perfil, que es lo que alimenta el mapa, pero refuerza la coherencia entre ambos. Si todavía no lo tienes trabajado, empieza por la <a href="/blog/ficha-google-business-profile/">ficha de Google Business Profile</a>.</p>
+
+<h3>Producto</h3>
+<p>En una tienda online es el tipo con más efecto visible, porque permite que el resultado muestre precio y disponibilidad. Lo esencial es que el precio y el stock del marcado se actualicen a la vez que los de la ficha. Un precio en el código distinto del que ve el cliente es el error más habitual y el que más avisos genera.</p>
+
+<h3>Rutas de navegación</h3>
+<p>Es un marcado sencillo, que casi todos los plugins generan solos y que ayuda a Google a entender la jerarquía de la web. Solo tiene sentido si la ruta refleja la estructura real de las secciones.</p>
+
+<h3>Artículos</h3>
+<p>Identifica con claridad quién firma el contenido y cuándo se publicó o se revisó. Rellena el autor con una persona real y enlaza su página de perfil cuando exista.</p>
+
+<h3>Preguntas frecuentes</h3>
+<p>Durante años fue el marcado de moda porque hacía que el resultado ocupara mucho espacio. Google redujo después de forma drástica los sitios en los que muestra ese formato, de modo que hoy no debes esperar un cambio en el aspecto de tu resultado. Yo lo sigo usando cuando las preguntas están visibles en la página, porque cuesta poco y describe bien el contenido, pero no es una prioridad.</p>
+
+<div class="callout callout-warn">
+  <span class="callout-title">Cuidado con las estrellas</span>
+  Marcar en tu propia web las opiniones sobre tu propio negocio para conseguir estrellas en el resultado no funciona. Google no las muestra en ese caso para los tipos de negocio local y organización. Las valoraciones de productos concretos, hechas por compradores, sí pueden optar a ellas.
+</div>
+
+<h2>Cómo añadirlos a tu web</h2>
+
+<p>Antes de añadir nada, mira lo que ya tienes. Es muy probable que tu web lleve marcado sin que lo sepas.</p>
+
+<ul>
+  <li><strong>WordPress.</strong> Plugins como Yoast SEO o Rank Math generan el marcado de organización, artículos y rutas de navegación a partir de los ajustes. WooCommerce añade el de producto. Tu trabajo consiste en rellenar bien esos ajustes, sobre todo el nombre, el logotipo y el tipo de negocio.</li>
+  <li><strong>Shopify.</strong> La mayoría de temas incluyen el marcado de producto en la plantilla de la ficha. Conviene comprobar que recoge bien las variantes y la disponibilidad.</li>
+  <li><strong>Webs a medida.</strong> El bloque JSON-LD se genera en la plantilla con los datos de la base de datos, para que no haya que mantenerlo a mano.</li>
+</ul>
+
+<p>El problema más común al combinar herramientas es el marcado duplicado. Un tema que genera su propio bloque de producto y un plugin que genera otro, con datos que no coinciden. Cuando ocurre, hay que desactivar uno de los dos.</p>
+
+<p>Sea cual sea el método, se aplican tres reglas.</p>
+
+<ol>
+  <li><strong>Marca solo lo que se ve.</strong> Cada dato del marcado debe estar en la página a la vista del usuario.</li>
+  <li><strong>Marca lo que corresponde a esa página.</strong> El marcado de producto va en la ficha de ese producto, no en la portada ni en la categoría.</li>
+  <li><strong>Completa las propiedades obligatorias.</strong> Cada resultado enriquecido tiene unas propiedades que Google exige y otras que recomienda. Sin las primeras, la página no es apta.</li>
+</ol>
+
+<h2>Cómo validar que están bien</h2>
+
+<p>Hay tres herramientas gratuitas y cada una responde a una pregunta distinta.</p>
+
+<table>
+  <thead>
+    <tr><th>Herramienta</th><th>Qué te dice</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Prueba de resultados enriquecidos de Google</td><td>Si una URL o un fragmento de código es apto para algún resultado enriquecido, con sus errores y avisos</td></tr>
+    <tr><td>Validador de schema.org</td><td>Si el marcado es correcto según el vocabulario, incluidos los tipos que Google no usa para resultados enriquecidos</td></tr>
+    <tr><td>Search Console</td><td>El estado de todas las páginas de tu web con marcado detectado, agrupadas por tipo, y su evolución en el tiempo</td></tr>
+  </tbody>
+</table>
+
+<p>El orden que sigo es probar primero una página de cada plantilla en la prueba de resultados enriquecidos. Si la ficha de un producto está bien, lo normal es que lo estén todas, porque comparten plantilla. Después, pasados unos días, reviso los informes de Search Console, que muestran lo que Google ha encontrado al rastrear la web real.</p>
+
+<p>En esos informes verás dos niveles. Los errores impiden que la página opte al resultado enriquecido y hay que corregirlos. Los avisos señalan propiedades recomendadas que faltan. Conviene completarlas cuando el dato existe, pero no inventes información para hacer desaparecer un aviso.</p>
+
+<h2>Por dónde empezar</h2>
+
+<p>Si tu web no tiene nada marcado, este es el orden que recomiendo. Primero los datos del negocio en la portada. Después las rutas de navegación. A continuación las fichas de producto si vendes online y los artículos si tienes blog. Con eso está cubierto lo que aporta valor en la mayoría de negocios pequeños, y todo lo demás puede esperar.</p>
+
+<p>Los datos estructurados forman parte de las revisiones que hago en cualquier proyecto de <a href="/consultor-seo-tecnico/">SEO técnico</a>. Si al pasar tu web por las herramientas de validación aparecen errores que no sabes interpretar, cuéntamelo desde la página de <a href="/contacto/">contacto</a> y lo miramos.</p>

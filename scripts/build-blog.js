@@ -1,0 +1,769 @@
+#!/usr/bin/env node
+/* sergiogalos.es · generador del blog. Sin dependencias.
+
+   Uso:  npm run blog      (o: node scripts/build-blog.js)
+
+   Lee los artículos de contenido/blog/*.html y genera:
+     - blog/index.html              listado en cuadrícula con filtro por tema
+     - blog/<slug>/index.html       una página por artículo
+     - las URLs del blog en sitemap.xml
+
+   El HTML generado se sube al repositorio. Vercel no ejecuta este script.
+   Formato de un artículo: ver contenido/blog/LEEME.md */
+
+const fs = require("fs");
+const path = require("path");
+const crypto = require("crypto");
+const { buildRanking } = require("./rankings");
+
+const ROOT = path.join(__dirname, "..");
+const SRC = path.join(ROOT, "contenido", "blog");
+const OUT = path.join(ROOT, "blog");
+const SITE = "https://sergiogalos.es";
+const MARK = "<!-- generado por scripts/build-blog.js · no editar a mano -->";
+// misma versión de styles.css y script.js que usa la portada
+const MAIN_ASSETS_V = (/styles\.css\?v=([\w.-]+)/.exec(fs.readFileSync(path.join(ROOT, "index.html"), "utf8")) || [])[1] || "1";
+
+const AUTHOR = {
+  name: "Sergio García",
+  role: "Consultor SEO",
+  url: "/sobre-mi/",
+  avatar: "/images/sergio-garcia-avatar.webp",
+  bio: "Consultor SEO independiente desde 2021. Trabajo con ecommerce, negocios locales y empresas B2B en auditoría técnica, contenidos y SEO local, con trato directo y sin intermediarios."
+};
+
+// Color de la etiqueta de cada tema (clases de styles.css). Un tema nuevo sale en azul.
+const CHIP = {
+  "seo-tecnico": "chip-err",
+  "seo-on-page": "chip-blue",
+  "seo-local": "chip-ok",
+  "geo-e-ia": "chip-warn",
+  "estrategia": "chip-muted",
+  "agencias": "chip-blue"
+};
+
+const MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
+const MESES_CORTOS = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"];
+
+/* ---------- utilidades ---------- */
+
+const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const stripTags = (s) => s.replace(/<[^>]+>/g, " ").replace(/&[a-z#0-9]+;/gi, " ").replace(/\s+/g, " ").trim();
+const slugify = (s) => stripTags(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+const jsonLd = (o) => JSON.stringify(o, null, 2).replace(/</g, "\\u003c");
+const hash = (file) => crypto.createHash("md5").update(fs.readFileSync(file)).digest("hex").slice(0, 8);
+
+function fecha(iso, corta) {
+  const [y, m, d] = iso.split("-").map(Number);
+  return corta ? `${d} ${MESES_CORTOS[m - 1]} ${y}` : `${d} de ${MESES[m - 1]} de ${y}`;
+}
+
+function fail(file, msg) {
+  console.error(`\n✗ ${file}: ${msg}\n`);
+  process.exit(1);
+}
+
+/* ---------- lectura de artículos ---------- */
+
+function readPost(file) {
+  const name = path.basename(file);
+  const slug = name.replace(/\.html$/, "");
+  const raw = fs.readFileSync(file, "utf8").replace(/^\uFEFF/, "");
+
+  const fm = /^\s*<!--([\s\S]*?)-->/.exec(raw);
+  if (!fm) fail(name, "falta el bloque de datos inicial (un comentario HTML con JSON)");
+  let data;
+  try { data = JSON.parse(fm[1]); } catch (e) { fail(name, "el bloque de datos no es JSON válido · " + e.message); }
+
+  for (const k of ["titulo", "descripcion", "extracto", "tema", "fecha"]) {
+    if (!data[k]) fail(name, `falta el campo "${k}"`);
+  }
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(data.fecha)) fail(name, 'la fecha debe tener el formato "AAAA-MM-DD"');
+  if (data.actualizado && !/^\d{4}-\d{2}-\d{2}$/.test(data.actualizado)) fail(name, '"actualizado" debe tener el formato "AAAA-MM-DD"');
+
+  const rest = raw.slice(fm[0].length);
+  const parts = rest.split(/<!--\s*contenido\s*-->/i);
+  if (parts.length !== 2) fail(name, "falta el separador <!-- contenido --> entre la portada y el texto");
+  const cover = parts[0].replace(/<!--\s*portada\s*-->/i, "").trim();
+  if (!/^<svg[\s>]/.test(cover)) fail(name, "la portada debe ser un <svg> en línea");
+  let body = parts[1].trim();
+
+  const done = processBody(body);
+
+  return {
+    slug,
+    url: `/blog/${slug}/`,
+    title: data.titulo,
+    metaTitle: data.metaTitulo || `${data.titulo} | Sergio Galo's`,
+    description: data.descripcion,
+    excerpt: data.extracto,
+    tema: data.tema,
+    temaSlug: slugify(data.tema),
+    date: data.fecha,
+    updated: data.actualizado || data.fecha,
+    featured: !!data.destacado,
+    takeaways: data.resumen || [],
+    faq: data.faq || [],
+    cover,
+    body: done.body,
+    toc: done.toc,
+    words: done.words,
+    minutes: Math.max(1, Math.round(done.words / 200)),
+    extraGraph: []
+  };
+}
+
+// id en cada h2, índice, tablas con desplazamiento y recuento de palabras
+function processBody(body) {
+  const toc = [];
+  const used = {};
+  body = body.replace(/<h2(\s[^>]*)?>([\s\S]*?)<\/h2>/g, (all, attrs, inner) => {
+    attrs = attrs || "";
+    const has = /\sid="([^"]+)"/.exec(attrs);
+    let id = has ? has[1] : slugify(inner);
+    if (!has) {
+      while (used[id]) id += "-2";
+      attrs += ` id="${id}"`;
+    }
+    used[id] = true;
+    toc.push({ id, text: stripTags(inner) });
+    return `<h2${attrs}>${inner}</h2>`;
+  });
+  body = body.replace(/<table[\s\S]*?<\/table>/g, (t) => `<div class="table-wrap">${t}</div>`);
+  return { body, toc, words: stripTags(body).split(" ").length };
+}
+
+/* ---------- listados de agencias (contenido/rankings/*.json) ---------- */
+
+function readRanking(file, sponsors) {
+  const name = path.basename(file);
+  const slug = name.replace(/\.json$/, "");
+  let data;
+  try { data = JSON.parse(fs.readFileSync(file, "utf8").replace(/^\uFEFF/, "")); } catch (e) { fail(name, "no es JSON válido · " + e.message); }
+  for (const k of ["servicio", "ciudad", "fecha", "agencias"]) if (!data[k]) fail(name, `falta el campo "${k}"`);
+  let r;
+  try { r = buildRanking(data, sponsors, { esc, slugify, SITE, ROOT, url: `/blog/${slug}/`, mes: MESES[Number(String(data.fecha).slice(5, 7)) - 1] }); } catch (e) { fail(name, e.message); }
+  const done = processBody(r.body);
+  return {
+    slug,
+    url: `/blog/${slug}/`,
+    title: r.title,
+    metaTitle: r.metaTitle,
+    description: r.description,
+    excerpt: r.excerpt,
+    tema: "Agencias",
+    temaSlug: "agencias",
+    date: data.fecha,
+    updated: data.actualizado || data.fecha,
+    featured: false,
+    takeaways: r.takeaways,
+    faq: r.faq,
+    cover: r.cover,
+    body: done.body,
+    toc: done.toc,
+    words: done.words,
+    minutes: Math.max(1, Math.round(done.words / 200)),
+    extraGraph: r.graph,
+    ranking: { servicio: data.servicio, ciudad: data.ciudad, zona: data.consultor || slugify(data.ciudad) }
+  };
+}
+
+/* ---------- piezas comunes ---------- */
+
+function head({ title, description, canonical, ogType, ogTitle, ogDescription, extraMeta, schema, blogCssV }) {
+  return `<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  ${MARK}
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-5MJK9HXR');</script>
+  <!-- End Google Tag Manager -->
+  <title>${esc(title)}</title>
+  <meta name="description" content="${esc(description)}">
+  <link rel="canonical" href="${canonical}">
+
+  <meta property="og:type" content="${ogType}">
+  <meta property="og:title" content="${esc(ogTitle)}">
+  <meta property="og:description" content="${esc(ogDescription)}">
+  <meta property="og:url" content="${canonical}">
+  <meta property="og:image" content="${SITE}/images/consultor-seo.png">
+  <meta property="og:locale" content="es_ES">${extraMeta || ""}
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232140e8'/%3E%3Ctext x='32' y='44' font-family='Arial,sans-serif' font-size='36' font-weight='bold' fill='white' text-anchor='middle'%3En%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Instrument+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/styles.css?v=${MAIN_ASSETS_V}">
+  <link rel="stylesheet" href="/blog/blog.css?v=${blogCssV}">
+
+  <script type="application/ld+json">
+${jsonLd(schema)}
+  </script>
+</head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5MJK9HXR"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+`;
+}
+
+const NAV = `
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="/" class="wordmark" aria-label="sergiogalos.es · inicio">sergiogalos<span class="tld">.es</span></a>
+      <nav aria-label="Principal">
+        <ul class="nav-links">
+          <li class="nav-item"><a href="/#servicios">Servicios</a></li>
+          <li class="nav-item"><a href="/#especializaciones">Especializaciones</a></li>
+          <li class="nav-item"><a href="/#metodo">Método</a></li>
+          <li class="nav-item"><a href="/#planes">Planes</a></li>
+          <li class="nav-item"><a href="/casos-de-exito/">Casos</a></li>
+          <li class="nav-item"><a href="/blog/">Blog</a></li>
+          <li class="nav-item"><a href="/sobre-mi/">Sobre mí</a></li>
+          <li><a class="btn btn-primary btn-sm" href="/contacto/">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+`;
+
+function cta(title, text) {
+  return `
+    <!-- ================= CTA ================= -->
+    <section class="section" id="contacto">
+      <div class="container">
+        <div class="cta-final cta-split reveal">
+          <div class="cta-copy">
+            <h2>${title}</h2>
+            <p>${text}</p>
+            <div class="cta-cols">
+              <div class="cta-col">
+                <h3>Analizo tu web y tu competencia</h3>
+                <ul class="cta-list">
+                  <li><p>Revisión inicial de tu web y comparativa con quien te gana hoy.</p></li>
+                  <li><p>Las tres acciones con más impacto para tu caso, sin compromiso.</p></li>
+                </ul>
+              </div>
+              <div class="cta-col">
+                <h3>Formatos de colaboración</h3>
+                <ul class="cta-list">
+                  <li><p>Auditoría SEO completa desde 900 € o consultoría mensual desde 300 € al mes.</p></li>
+                  <li><p>Proyectos a medida con presupuesto a consultar. Sin permanencia.</p></li>
+                </ul>
+              </div>
+            </div>
+            <p class="cta-phone">¿Prefieres hablar? Llámame al <a href="tel:+34644738270">644 738 270</a> · lunes a viernes de 9 a 20</p>
+          </div>
+          <div class="form-card" id="formulario">
+            <form id="form-contacto" class="form wizard" action="/api/contacto/" method="POST" novalidate data-wizard>
+              <div class="wizard-progress" aria-hidden="true"><i class="is-on"></i><i></i><i></i></div>
+
+              <fieldset class="wizard-step is-active" data-step="1">
+                <p class="wizard-kicker">Paso 1 de 3</p>
+                <p class="wizard-title" data-title-web="¿Cuál es tu web?" data-title-noweb="¿Cómo se llama tu negocio?">¿Cuál es tu web?</p>
+                <label class="field field-web"><span class="visually-hidden">Web</span>
+                  <input type="text" name="url" inputmode="url" placeholder="www.miempresa.com" autocomplete="url" autocapitalize="none" spellcheck="false" required>
+                </label>
+                <label class="field field-business-step" hidden><span class="visually-hidden">Nombre del negocio</span>
+                  <input type="text" name="business" maxlength="120" placeholder="Nombre de tu negocio" autocomplete="organization" disabled>
+                </label>
+                <label class="field field-check">
+                  <input type="checkbox" name="no_web" value="1" id="form-contacto-no-web">
+                  <span>No tengo web</span>
+                </label>
+                <p class="wizard-error" role="alert"></p>
+                <button class="btn btn-primary form-submit wizard-next" type="button">Analizar mi web →</button>
+              </fieldset>
+
+              <fieldset class="wizard-step" data-step="2">
+                <p class="wizard-kicker">Paso 2 de 3</p>
+                <p class="wizard-title">¿Qué quieres conseguir?</p>
+                <div class="wizard-options">
+                  <label class="wizard-option"><input type="radio" name="objetivo" value="local" required><span>Más clientes de mi zona</span></label>
+                  <label class="wizard-option"><input type="radio" name="objetivo" value="ecommerce"><span>Vender más en mi tienda online</span></label>
+                  <label class="wizard-option"><input type="radio" name="objetivo" value="b2b"><span>Conseguir presupuestos de empresas</span></label>
+                  <label class="wizard-option"><input type="radio" name="objetivo" value="no-se"><span>Todavía no lo tengo claro</span></label>
+                </div>
+                <p class="wizard-error" role="alert"></p>
+                <button class="wizard-back" type="button">← Atrás</button>
+              </fieldset>
+
+              <fieldset class="wizard-step" data-step="3">
+                <p class="wizard-kicker">Paso 3 de 3</p>
+                <p class="wizard-title">¿A dónde te lo envío?</p>
+                <label class="field"><span>Nombre *</span><input type="text" name="name" autocomplete="name" required></label>
+                <label class="field"><span>Email *</span><input type="email" name="email" autocomplete="email" required></label>
+                <label class="field"><span>Teléfono *</span><input type="tel" name="phone" required autocomplete="tel" inputmode="tel" minlength="9" pattern="[0-9+\\s.\\(\\)\\-]{9,20}" title="Introduce un teléfono válido (mínimo 9 cifras)"></label>
+                <label class="field field-check">
+                  <input type="checkbox" id="form-contacto-terms" name="terms" value="1" required>
+                  <span>He leído y acepto la <a href="/politica-de-privacidad/">política de privacidad</a>.</span>
+                </label>
+                <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+                <button class="btn btn-primary form-submit" type="submit">Enviadme el diagnóstico →</button>
+                <p class="form-status" role="status" aria-live="polite"></p>
+                <button class="wizard-back" type="button">← Atrás</button>
+              </fieldset>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+`;
+}
+
+function footer(blogJsV) {
+  const attribution = fs.readFileSync(path.join(ROOT, "lib", "attribution.inline.js"), "utf8").trim();
+  return `
+  <footer class="container footer">
+    <div class="footer-cols">
+      <div class="footer-col">
+        <p class="footer-title">Especializaciones</p>
+        <a href="/consultor-seo-local/">Consultor SEO local</a>
+        <a href="/consultor-seo-ecommerce/">Consultor SEO ecommerce</a>
+        <a href="/consultor-seo-wordpress/">Consultor SEO WordPress</a>
+        <a href="/consultor-seo-shopify/">Consultor SEO Shopify</a>
+        <a href="/consultor-seo-para-pymes/">Consultor SEO para PYMEs</a>
+        <a href="/consultor-seo-b2b/">Consultor SEO B2B</a>
+        <a href="/consultor-seo-tecnico/">Consultor SEO técnico</a>
+        <a href="/consultor-seo-on-page/">Consultor SEO On Page</a>
+        <a href="/consultor-seo-off-page/">Consultor SEO Off Page</a>
+        <a href="/consultor-geo-ia/">Consultor GEO para IA</a>
+        <a href="/consultor-seo-para-empresas/">Consultor SEO para empresas</a>
+        <a href="/consultor-seo-y-sem/">Consultor SEO y SEM</a>
+      </div>
+      <div class="footer-col">
+        <p class="footer-title">Ciudades</p>
+        <a href="/consultor-seo/barcelona/">Barcelona</a>
+        <a href="/consultor-seo/madrid/">Madrid</a>
+        <a href="/consultor-seo/valencia/">Valencia</a>
+        <a href="/consultor-seo/sevilla/">Sevilla</a>
+        <a href="/consultor-seo/zaragoza/">Zaragoza</a>
+        <a href="/consultor-seo/sabadell/">Sabadell</a>
+        <a href="/consultor-seo/malaga/">Málaga</a>
+        <a href="/consultor-seo/asturias/">Asturias</a>
+      </div>
+      <div class="footer-col">
+        <p class="footer-title">Sergio Galo's</p>
+        <a href="/sobre-mi/">Sobre mí</a>
+        <a href="/casos-de-exito/">Casos de éxito</a>
+        <a href="/blog/">Blog</a>
+        <a href="/contacto/">Contacto</a>
+        <a href="tel:+34644738270">644 738 270</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© ${new Date().getFullYear()} sergiogalos.es</span>
+      <span>Consultor SEO · España</span>
+    </div>
+  </footer>
+
+  <!-- Atribución de origen de contactos (código propio, sin terceros) -->
+  <script>
+${attribution}
+  </script>
+  <script src="/script.js?v=${MAIN_ASSETS_V}" defer></script>
+  <script src="/blog/blog.js?v=${blogJsV}" defer></script>
+</body>
+</html>
+`;
+}
+
+function card(p, { featured = false, level = "h3" } = {}) {
+  return `
+          <article class="post-card${featured ? " is-featured" : ""}" data-tema="${p.temaSlug}">
+            <a class="post-card-cover cover" href="${p.url}" tabindex="-1" aria-hidden="true">${p.cover}</a>
+            <div class="post-card-body">
+              <div class="post-card-meta"><span class="chip ${CHIP[p.temaSlug] || "chip-blue"}">${esc(p.tema)}</span><span>${p.minutes} min de lectura</span></div>
+              <${level}><a href="${p.url}">${esc(p.title)}</a></${level}>
+              <p class="post-card-excerpt">${esc(p.excerpt)}</p>
+              <div class="post-card-foot"><time datetime="${p.date}">${fecha(p.date, true)}</time><span class="post-card-more" aria-hidden="true">Leer artículo →</span></div>
+            </div>
+          </article>`;
+}
+
+const WEBSITE = {
+  "@type": "WebSite",
+  "@id": `${SITE}/#website`,
+  "url": `${SITE}/`,
+  "name": "sergiogalos.es",
+  "inLanguage": "es-ES",
+  "publisher": { "@id": `${SITE}/#negocio` }
+};
+
+/* ---------- listado ---------- */
+
+function renderIndex(posts, v) {
+  const temas = [];
+  for (const p of posts) {
+    let t = temas.find((x) => x.slug === p.temaSlug);
+    if (!t) temas.push(t = { slug: p.temaSlug, name: p.tema, n: 0 });
+    t.n++;
+  }
+
+  const title = "Blog de SEO · Guías prácticas para posicionar tu web | Sergio Galo's";
+  const description = "Artículos de SEO escritos desde el trabajo con clientes. Auditoría, SEO técnico, contenidos, SEO local y visibilidad en buscadores con IA, explicados sin relleno.";
+  const canonical = `${SITE}/blog/`;
+
+  const schema = {
+    "@context": "https://schema.org",
+    "@graph": [
+      WEBSITE,
+      {
+        "@type": "CollectionPage",
+        "@id": `${canonical}#webpage`,
+        "url": canonical,
+        "name": "Blog de SEO · Guías prácticas para posicionar tu web",
+        "description": description,
+        "inLanguage": "es-ES",
+        "isPartOf": { "@id": `${SITE}/#website` },
+        "about": { "@id": `${SITE}/#negocio` },
+        "breadcrumb": { "@id": `${canonical}#breadcrumb` },
+        "mainEntity": { "@id": `${canonical}#blog` }
+      },
+      {
+        "@type": "Blog",
+        "@id": `${canonical}#blog`,
+        "url": canonical,
+        "name": "Blog de SEO de Sergio Galo's",
+        "inLanguage": "es-ES",
+        "publisher": { "@id": `${SITE}/#negocio` },
+        "author": { "@id": `${SITE}/sobre-mi/#persona` },
+        "blogPost": posts.map((p) => ({
+          "@type": "BlogPosting",
+          "@id": `${SITE}${p.url}#articulo`,
+          "headline": p.title,
+          "url": `${SITE}${p.url}`,
+          "datePublished": p.date,
+          "dateModified": p.updated
+        }))
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": `${canonical}#breadcrumb`,
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": `${SITE}/` },
+          { "@type": "ListItem", "position": 2, "name": "Blog", "item": canonical }
+        ]
+      }
+    ]
+  };
+
+  return head({
+    title, description, canonical, ogType: "website",
+    ogTitle: "Blog de SEO | Sergio Galo's",
+    ogDescription: "Guías prácticas de SEO escritas desde el trabajo con clientes.",
+    schema, blogCssV: v.css
+  }) + NAV + `
+  <main>
+
+    <!-- ================= CABECERA ================= -->
+    <section class="hero blog-hero">
+      <div class="container">
+        <div class="blog-hero-inner">
+          <nav class="crumbs" aria-label="Migas de pan">
+            <a href="/">Inicio</a><span>›</span><span aria-current="page">Blog</span>
+          </nav>
+          <h1 class="hero-kicker">Blog de SEO</h1>
+          <h2 class="hero-title">Lo que aplico con clientes, <em>explicado paso a paso</em></h2>
+          <p class="hero-sub">Guías de SEO técnico, contenidos, SEO local y buscadores con IA. Cada artículo sale de un problema real que he tenido que resolver en un proyecto, con lo que hay que mirar y en qué orden.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ARTÍCULOS ================= -->
+    <section class="section blog-list-section" id="articulos">
+      <div class="container">
+        <div class="blog-filters" role="group" aria-label="Filtrar artículos por tema">
+          <button class="blog-filter is-active" type="button" data-filter="todos" aria-pressed="true">Todos <span>${posts.length}</span></button>
+${temas.map((t) => `          <button class="blog-filter" type="button" data-filter="${t.slug}" aria-pressed="false">${esc(t.name)} <span>${t.n}</span></button>`).join("\n")}
+        </div>
+
+        <div class="blog-grid" id="blog-grid">${posts.map((p, i) => card(p, { featured: i === 0 })).join("")}
+        </div>
+        <p class="blog-empty" id="blog-empty" hidden>Todavía no hay artículos de este tema.</p>
+      </div>
+    </section>
+${cta("¿Prefieres que lo mire yo?", "Pásame tu web y te digo qué está frenando tu posicionamiento y por dónde empezaría. La primera auditoría es gratuita.")}
+  </main>
+` + footer(v.js);
+}
+
+/* ---------- artículo ---------- */
+
+function renderPost(p, posts, v) {
+  const canonical = `${SITE}${p.url}`;
+  const chip = CHIP[p.temaSlug] || "chip-blue";
+
+  // relacionados: primero los del mismo tema, después los más recientes
+  const others = posts.filter((x) => x !== p);
+  const related = others.filter((x) => x.temaSlug === p.temaSlug).concat(others.filter((x) => x.temaSlug !== p.temaSlug)).slice(0, 3);
+
+  const graph = [
+    WEBSITE,
+    {
+      "@type": "BlogPosting",
+      "@id": `${canonical}#articulo`,
+      "headline": p.title,
+      "description": p.description,
+      "url": canonical,
+      "mainEntityOfPage": canonical,
+      "inLanguage": "es-ES",
+      "datePublished": p.date,
+      "dateModified": p.updated,
+      "articleSection": p.tema,
+      "wordCount": p.words,
+      "image": `${SITE}/images/consultor-seo.png`,
+      "author": { "@type": "Person", "@id": `${SITE}/sobre-mi/#persona`, "name": AUTHOR.name, "url": `${SITE}${AUTHOR.url}` },
+      "publisher": { "@id": `${SITE}/#negocio` },
+      "isPartOf": { "@id": `${SITE}/blog/#blog` }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": `${canonical}#breadcrumb`,
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Inicio", "item": `${SITE}/` },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": `${SITE}/blog/` },
+        { "@type": "ListItem", "position": 3, "name": p.title, "item": canonical }
+      ]
+    }
+  ];
+  for (const g of p.extraGraph) graph.push(g);
+  if (p.faq.length) {
+    graph.push({
+      "@type": "FAQPage",
+      "mainEntity": p.faq.map((f) => ({ "@type": "Question", "name": f.p, "acceptedAnswer": { "@type": "Answer", "text": stripTags(f.r) } }))
+    });
+  }
+
+  const shareUrl = encodeURIComponent(canonical);
+  const shareText = encodeURIComponent(p.title);
+  const updated = p.updated !== p.date ? ` · Actualizado el <time datetime="${p.updated}">${fecha(p.updated)}</time>` : "";
+
+  const toc = p.toc.concat(p.faq.length ? [{ id: "preguntas-frecuentes", text: "Preguntas frecuentes" }] : []);
+
+  return head({
+    title: p.metaTitle, description: p.description, canonical, ogType: "article",
+    ogTitle: p.title, ogDescription: p.excerpt,
+    extraMeta: `
+  <meta property="article:published_time" content="${p.date}">
+  <meta property="article:modified_time" content="${p.updated}">
+  <meta property="article:section" content="${esc(p.tema)}">`,
+    schema: { "@context": "https://schema.org", "@graph": graph }, blogCssV: v.css
+  }) + `
+  <div class="read-progress" aria-hidden="true"><i></i></div>
+` + NAV + `
+  <main>
+
+    <article class="post">
+
+      <!-- ================= CABECERA ================= -->
+      <header class="container post-head">
+        <nav class="crumbs" aria-label="Migas de pan">
+          <a href="/">Inicio</a><span>›</span><a href="/blog/">Blog</a><span>›</span><span aria-current="page">${esc(p.tema)}</span>
+        </nav>
+        <div class="post-head-grid">
+          <div class="post-head-copy">
+            <div class="post-meta-top"><a class="chip ${chip}" href="/blog/?tema=${p.temaSlug}">${esc(p.tema)}</a><span>${p.minutes} min de lectura</span></div>
+            <h1 class="post-title">${esc(p.title)}</h1>
+            <p class="post-dek">${esc(p.excerpt)}</p>
+            <div class="post-byline">
+              <img src="${AUTHOR.avatar}" alt="" width="48" height="48">
+              <p><a href="${AUTHOR.url}" rel="author">${AUTHOR.name}</a><span>${AUTHOR.role} · <time datetime="${p.date}">${fecha(p.date)}</time>${updated}</span></p>
+            </div>
+          </div>
+          <figure class="post-cover cover" aria-hidden="true">${p.cover}</figure>
+        </div>
+      </header>
+
+      <!-- ================= CUERPO ================= -->
+      <div class="post-body-band">
+        <div class="container post-layout">
+
+          <aside class="post-aside">
+${toc.length > 1 ? `            <details class="post-toc" open>
+              <summary>En este artículo</summary>
+              <nav aria-label="Índice del artículo">
+                <ol>
+${toc.map((t) => `                  <li><a href="#${t.id}">${esc(t.text)}</a></li>`).join("\n")}
+                </ol>
+              </nav>
+            </details>` : ""}
+${rankingLinks(p, posts)}            <div class="post-aside-cta">
+              <strong>¿Quieres saber cómo está tu web?</strong>
+              <p>Te envío un diagnóstico con las tres acciones con más impacto para tu caso. Gratis y sin compromiso.</p>
+              <a class="btn btn-primary btn-sm" href="#contacto">Pedir auditoría gratuita</a>
+            </div>
+          </aside>
+
+          <div class="post-content">
+${p.takeaways.length ? `            <aside class="post-takeaways" aria-label="Resumen del artículo">
+              <p class="post-takeaways-title">En resumen</p>
+              <ul>
+${p.takeaways.map((t) => `                <li>${t}</li>`).join("\n")}
+              </ul>
+            </aside>
+` : ""}
+            <div class="prose">
+${p.body}
+            </div>
+${p.faq.length ? `
+            <section class="post-faq">
+              <h2 id="preguntas-frecuentes">Preguntas frecuentes</h2>
+              <div class="faq-list">
+${p.faq.map((f) => `                <details class="faq-item">
+                  <summary><h3>${esc(f.p)}</h3></summary>
+                  <p class="faq-body">${f.r}</p>
+                </details>`).join("\n")}
+              </div>
+            </section>
+` : ""}
+            <div class="post-share">
+              <span class="post-share-label">Compartir</span>
+              <button type="button" data-copy-link>Copiar enlace</button>
+              <a href="https://www.linkedin.com/sharing/share-offsite/?url=${shareUrl}" target="_blank" rel="noopener nofollow">LinkedIn</a>
+              <a href="https://wa.me/?text=${shareText}%20${shareUrl}" target="_blank" rel="noopener nofollow">WhatsApp</a>
+            </div>
+
+            <div class="post-author">
+              <img src="${AUTHOR.avatar}" alt="${AUTHOR.name}, consultor SEO" width="76" height="76" loading="lazy">
+              <div>
+                <p class="post-author-kicker">Escrito por</p>
+                <p class="post-author-name">${AUTHOR.name}</p>
+                <p class="post-author-bio">${AUTHOR.bio}</p>
+                <p class="post-author-links"><a href="${AUTHOR.url}">Sobre mí →</a><a href="/casos-de-exito/">Casos de éxito →</a></p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </article>
+${related.length ? `
+    <!-- ================= RELACIONADOS ================= -->
+    <section class="section post-related" id="relacionados">
+      <div class="container">
+        <div class="post-related-head">
+          <h2>Sigue leyendo</h2>
+          <a href="/blog/">Ver todos los artículos →</a>
+        </div>
+        <div class="blog-grid is-filtered">${related.map((r) => card(r)).join("")}
+        </div>
+      </div>
+    </section>
+` : ""}${cta("¿Lo aplicamos a tu web?", "Cuéntame tu caso y pásame tu web. Te diré qué está frenando tu posicionamiento y qué haría primero. La primera auditoría es gratuita.")}
+  </main>
+` + footer(v.js);
+}
+
+/* ---------- lateral de los listados: ciudades principales y resto de la comunidad ---------- */
+const CCAA = {
+  "Andalucía": ["almeria", "cadiz", "cordoba", "granada", "huelva", "jaen", "malaga", "sevilla"],
+  "Aragón": ["huesca", "teruel", "zaragoza"],
+  "Canarias": ["las-palmas", "santa-cruz-tenerife"],
+  "Castilla-La Mancha": ["albacete", "ciudad-real", "cuenca", "guadalajara", "toledo"],
+  "Castilla y León": ["avila", "burgos", "leon", "palencia", "salamanca", "segovia", "soria", "valladolid", "zamora"],
+  "Cataluña": ["barcelona", "sabadell", "girona", "lleida", "tarragona"],
+  "Comunidad Valenciana": ["alicante", "castellon", "valencia"],
+  "Extremadura": ["badajoz", "caceres"],
+  "Galicia": ["la-coruna", "lugo", "ourense", "pontevedra"],
+  "País Vasco": ["alava", "guipuzcoa", "vizcaya"]
+};
+const PRINCIPALES = ["barcelona", "madrid", "vizcaya", "valencia", "sevilla"];
+
+function rankingLinks(p, all) {
+  if (!p.ranking) return "";
+  const mismos = all.filter((x) => x.ranking && x.ranking.servicio === p.ranking.servicio && x.slug !== p.slug);
+  const de = (zona) => mismos.find((x) => x.ranking.zona === zona);
+  const li = (x) => `                  <li><a href="${x.url}">${esc(x.ranking.ciudad)}</a></li>`;
+  const top = PRINCIPALES.map(de).filter(Boolean);
+  const ccaa = Object.keys(CCAA).find((k) => CCAA[k].includes(p.ranking.zona));
+  const cerca = ccaa ? CCAA[ccaa].filter((z) => !PRINCIPALES.includes(z)).map(de).filter(Boolean) : [];
+  if (!top.length && !cerca.length) return "";
+  const nombre = p.ranking.servicio === "seo" ? "Agencias SEO" : "Agencias de marketing digital";
+  const bloque = (titulo, items) => items.length ? `              <p class="post-links-title">${esc(titulo)}</p>
+              <ul>
+${items.map(li).join("\n")}
+              </ul>
+` : "";
+  return `            <nav class="post-links" aria-label="Otros listados de agencias">
+${bloque(nombre + " por ciudad", top)}${bloque("Más en " + ccaa, cerca)}            </nav>
+`;
+}
+
+/* ---------- sitemap ---------- */
+
+function updateSitemap(posts) {
+  const file = path.join(ROOT, "sitemap.xml");
+  const xml = fs.readFileSync(file, "utf8");
+  const lines = xml.split(/\r?\n/).filter((l) => !l.includes(`${SITE}/blog/`));
+  const close = lines.findIndex((l) => l.includes("</urlset>"));
+  if (close < 0) { console.warn("! sitemap.xml sin </urlset>, no se actualiza"); return; }
+  const last = posts.reduce((a, p) => (p.updated > a ? p.updated : a), "0000-00-00");
+  const entries = [
+    `  <url><loc>${SITE}/blog/</loc><lastmod>${last}</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>`
+  ].concat(posts.map((p) => `  <url><loc>${SITE}${p.url}</loc><lastmod>${p.updated}</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>`));
+  lines.splice(close, 0, ...entries);
+  fs.writeFileSync(file, lines.join("\n"));
+}
+
+/* ---------- ejecución ---------- */
+
+const files = fs.readdirSync(SRC).filter((f) => f.endsWith(".html")).sort();
+if (!files.length) fail("contenido/blog", "no hay artículos");
+
+let posts = files.map((f) => readPost(path.join(SRC, f)));
+
+const RANK = path.join(ROOT, "contenido", "rankings");
+if (fs.existsSync(RANK)) {
+  const sponsorsFile = path.join(ROOT, "contenido", "patrocinadores.json");
+  const sponsors = fs.existsSync(sponsorsFile) ? JSON.parse(fs.readFileSync(sponsorsFile, "utf8")) : {};
+  for (const f of fs.readdirSync(RANK).filter((x) => x.endsWith(".json")).sort()) posts.push(readRanking(path.join(RANK, f), sponsors));
+}
+// publicación programada: lo que tiene fecha futura no se genera hasta que llega su día
+// (hora de Madrid). BLOG_HOY=AAAA-MM-DD permite simular otra fecha.
+const HOY = process.env.BLOG_HOY || new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Madrid" }).format(new Date());
+const programados = posts.filter((p) => p.date > HOY).sort((a, b) => a.date.localeCompare(b.date));
+posts = posts.filter((p) => p.date <= HOY);
+
+// píldoras de servicio de los listados: enlace al listado nacional del servicio solo si ya está publicado
+const publicados = new Set(posts.map((p) => p.slug));
+for (const p of posts) {
+  p.body = p.body.replace(/<span class="chip ([^"]*)" data-srv="([^"]+)">([^<]*)<\/span>/g, (m, cls, slug, txt) =>
+    publicados.has(slug) && slug !== p.slug
+      ? `<a class="chip ${cls}" href="/blog/${slug}/">${txt}</a>`
+      : `<span class="chip ${cls}">${txt}</span>`);
+}
+
+// destacado primero, después por fecha (el más reciente arriba)
+posts.sort((a, b) => (b.featured - a.featured) || b.date.localeCompare(a.date) || a.title.localeCompare(b.title, "es"));
+
+const v = { css: hash(path.join(OUT, "blog.css")), js: hash(path.join(OUT, "blog.js")) };
+
+// se borran las carpetas de artículos generados que ya no tienen fuente
+for (const d of fs.readdirSync(OUT, { withFileTypes: true })) {
+  if (!d.isDirectory() || posts.some((p) => p.slug === d.name)) continue;
+  const idx = path.join(OUT, d.name, "index.html");
+  if (fs.existsSync(idx) && fs.readFileSync(idx, "utf8").includes(MARK)) {
+    fs.rmSync(path.join(OUT, d.name), { recursive: true });
+    console.log(`- eliminado /blog/${d.name}/`);
+  }
+}
+
+fs.writeFileSync(path.join(OUT, "index.html"), renderIndex(posts, v));
+for (const p of posts) {
+  fs.mkdirSync(path.join(OUT, p.slug), { recursive: true });
+  fs.writeFileSync(path.join(OUT, p.slug, "index.html"), renderPost(p, posts, v));
+  console.log(`✓ ${p.url}  ${p.words} palabras · ${p.minutes} min · ${p.tema}`);
+}
+updateSitemap(posts);
+console.log(`\n${posts.length} artículos generados en /blog/ y sitemap.xml actualizado.`);
+if (programados.length) console.log(`${programados.length} programados. Próximo: ${programados[0].url} el ${programados[0].date}`);

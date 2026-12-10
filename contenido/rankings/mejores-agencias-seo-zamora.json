@@ -1,0 +1,115 @@
+{
+  "servicio": "seo",
+  "ciudad": "Zamora",
+  "consultor": "zamora",
+  "fecha": "2027-01-17",
+  "intro": [
+    "En Zamora hay pocas agencias y casi todas están en la capital, con clientes de comercio local, turismo y sector agroalimentario.",
+    "Esta lista reúne agencias SEO con oficina en la provincia de Zamora, con los servicios que ofrece cada una y los datos que publican en su propia web. Al final tienes los criterios que yo usaría para compararlas."
+  ],
+  "agencias": [
+    {
+      "nombre": "Soka Web Masters",
+      "web": "https://sokawebmasters.es/",
+      "direccion": "Zamora",
+      "servicios": [
+        "SEO",
+        "Link building",
+        "Diseño web",
+        "Tiendas online",
+        "Branding"
+      ],
+      "descripcion": "Agencia de diseño web con base en Zamora formada por un equipo joven. Ofrece posicionamiento web SEO junto a diseño y desarrollo de páginas web y tiendas online, diseño gráfico e imagen de marca, y planes de mantenimiento. Se dirige a pymes, negocios locales y profesionales de Zamora, y trabaja también con clientes del resto de España. Entre sus proyectos hay un blog de turismo rural, una escuela de música y una tienda online de arte.",
+      "dato": "Su web presenta a tres miembros del equipo.",
+      "servicios_originales": [
+        "Posicionamiento web (SEO)",
+        "Diseño y desarrollo web",
+        "Tiendas online",
+        "Diseño gráfico",
+        "Mantenimiento web"
+      ],
+      "descripcion_ampliada": [
+        "El servicio de posicionamiento sigue nueve fases, desde la definición de prioridades y el análisis de palabras clave hasta la arquitectura web, los contenidos, los aspectos técnicos, la conversión, la autoridad y el seguimiento. El primer mes se dedica a analizar la web y definir la estructura de páginas. Los planes se contratan por horas mensuales y sin permanencia, incluyen informes mensuales y dejan los enlaces externos como extra en los niveles básicos.",
+        "La estrategia SEO la dirige un responsable que supervisa el avance y prioriza según impacto, con apoyo de un perfil de diseño y desarrollo y otro de soporte técnico. Trabaja sobre todo con WordPress, PrestaShop y Shopify. Antes de recomendar un plan analiza cada caso y puede desaconsejar el SEO si no encaja, y en los proyectos web ofrece una maqueta previa con varias rondas de revisión antes de programar."
+      ]
+    },
+    {
+      "nombre": "SEO Zamora",
+      "web": "https://seozamora.com/",
+      "direccion": "Zamora",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO para ecommerce",
+        "Link building",
+        "Diseño web",
+        "Reputación online"
+      ],
+      "descripcion": "Agencia de diseño y posicionamiento web orientada a negocios de Zamora. Su servicio principal es el SEO, organizado en SEO on page, off page, local y para ecommerce, con el mantenimiento web incluido en el servicio de posicionamiento. También diseña y desarrolla páginas web. Trabaja con pymes, autónomos y profesionales de sectores como clínicas, despachos de abogados, reformas, servicios de urgencias, hostelería y comercio, y atiende a empresas de toda España.",
+      "dato": "",
+      "servicios_originales": [
+        "SEO on page y off page",
+        "SEO local",
+        "SEO para ecommerce",
+        "Diseño y desarrollo web",
+        "Mantenimiento web"
+      ],
+      "descripcion_ampliada": [
+        "En la parte on page trabaja los contenidos, el uso de palabras clave, las imágenes, la estructura del sitio y la experiencia de usuario. El trabajo off page se centra en enlaces de calidad, autoridad de dominio y reputación online, mientras que el SEO local busca presencia en Google Maps mediante la optimización del perfil de empresa en Google, con estrategias pensadas para Zamora y su entorno.",
+        "Plantea el posicionamiento como un proceso basado en datos y análisis, con una estrategia personalizada para cada cliente. A los negocios que todavía no tienen web les diseña sitios rápidos, adaptados al móvil y con una estructura preparada para el SEO, y el mantenimiento asociado se ocupa de la seguridad y el rendimiento. Antes de contratar se puede solicitar una consulta gratuita."
+      ]
+    },
+    {
+      "nombre": "La Factoría de Código",
+      "web": "https://lafactoriadecodigo.com/",
+      "direccion": "Puebla de Sanabria (Zamora)",
+      "servicios": [
+        "SEO",
+        "Google Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online",
+        "Email marketing",
+        "Branding"
+      ],
+      "descripcion": "Agencia de diseño web con presencia en Puebla de Sanabria y en Santander que trabaja a nivel nacional. Ofrece posicionamiento orgánico en Google y campañas SEM, además de desarrollo y diseño de páginas web adaptadas a móviles, tiendas online y marketing online. Completa su oferta con diseño gráfico, formación online y mantenimiento de equipos informáticos. En su porfolio figuran alojamientos rurales, comercios de alimentación, clínicas, despachos y negocios de hostelería.",
+      "dato": "Indica dos sedes, Puebla de Sanabria y Santander.",
+      "servicios_originales": [
+        "Posicionamiento SEO y SEM",
+        "Desarrollo y diseño web",
+        "Tiendas online",
+        "Marketing online",
+        "Diseño gráfico",
+        "Formación online"
+      ],
+      "descripcion_ampliada": [
+        "Sus webs se diseñan a medida para pequeñas empresas y autónomos siguiendo cuatro pasos, desde la idea inicial y un boceto que el cliente aprueba hasta el diseño y la publicación. Todas incluyen SEO básico, textos optimizados y un gestor que permite al cliente editar los contenidos, con formación para manejarlo. El SEO avanzado se contrata aparte, igual que el plan de mantenimiento de contenidos y seguridad.",
+        "Dos perfiles componen el equipo que muestra el estudio, y entre ambos reúnen diseño de interfaces, diseño gráfico, programación web, optimización y gestión de redes y contenidos. Se presenta como un estudio que no fabrica productos digitales en serie. Su marketing online incluye campañas de email marketing, y fuera del entorno digital produce cartelería y material impreso como carteles, flyers y menús."
+      ]
+    },
+    {
+      "nombre": "FERNANRO",
+      "web": "https://fernanro.com/",
+      "direccion": "Zamora",
+      "servicios": [
+        "SEO",
+        "SEO técnico",
+        "Contenidos",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online"
+      ],
+      "descripcion": "Consultoría de SEO y diseño web de Zamora que se presenta como agencia de marketing online e inteligencia artificial. Su servicio de posicionamiento incluye auditoría previa, trabajo de palabras clave, optimización técnica de la velocidad y redacción orientada a buscadores. También diseña páginas web y tiendas online con embudos de venta y gestiona redes sociales. Ofrece una primera consulta sin coste sobre SEO o sobre el estado de la web y dispone de versión en italiano.",
+      "dato": "",
+      "servicios_originales": [
+        "SEO avanzado",
+        "Diseño web y eCommerce",
+        "Copywriting",
+        "Gestión de redes sociales"
+      ],
+      "descripcion_ampliada": [
+        "En diseño web apuesta por sitios sencillos e intuitivos, y los embudos para tiendas online se basan en un método de escalera de valor orientado a aumentar la facturación. En posicionamiento, antes de definir la estrategia, revisa los textos existentes y propone mejoras de copy. La gestión de redes sociales corre a cargo de un equipo de especialistas que crea y publica los contenidos."
+      ]
+    }
+  ]
+}

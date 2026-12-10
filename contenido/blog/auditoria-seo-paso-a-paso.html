@@ -1,0 +1,149 @@
+<!--
+{
+  "titulo": "Cómo hacer una auditoría SEO paso a paso",
+  "descripcion": "Guía para auditar una web en seis pasos. Indexación, rastreo, arquitectura, contenido, velocidad y enlaces, con un método para priorizar lo que encuentres.",
+  "extracto": "Los seis bloques que reviso en cualquier web antes de proponer una sola acción, en el orden en que conviene mirarlos y con un método para decidir qué se arregla primero.",
+  "tema": "SEO técnico",
+  "fecha": "2026-12-10",
+  "destacado": true,
+  "resumen": [
+    "Una auditoría sirve para decidir qué hacer primero. Si termina en una lista de doscientos errores sin orden, no ha servido.",
+    "El orden importa. Primero se comprueba que Google puede rastrear e indexar la web y después se mira el contenido y los enlaces.",
+    "Cada hallazgo se puntúa por impacto y esfuerzo. Lo que tiene mucho impacto y poco esfuerzo va al primer mes."
+  ],
+  "faq": [
+    { "p": "¿Cuánto se tarda en hacer una auditoría SEO?", "r": "Depende del tamaño de la web. Una web corporativa de cincuenta páginas se audita en dos o tres días de trabajo. Una tienda con miles de productos y filtros puede necesitar dos semanas, porque el análisis de rastreo y de plantillas lleva más tiempo." },
+    { "p": "¿Qué herramientas hacen falta?", "r": "Como mínimo, Google Search Console y un rastreador como Screaming Frog, que es gratuito hasta quinientas URLs. Con eso se cubre la indexación, el rastreo y buena parte del contenido. Para los enlaces entrantes hace falta una herramienta de pago como Ahrefs o Semrush." },
+    { "p": "¿Cada cuánto conviene repetirla?", "r": "Una auditoría completa al año es suficiente en la mayoría de webs, además de una revisión siempre que haya una migración, un rediseño o una caída de tráfico sin explicación. Entre medias basta con vigilar Search Console una vez al mes." }
+  ]
+}
+-->
+
+<!-- portada -->
+<svg viewBox="0 0 400 240">
+  <rect class="cv-panel" x="56" y="26" width="288" height="188" rx="14"/>
+  <text x="74" y="53">auditoría · 142 URLs rastreadas</text>
+  <rect class="cv-soft" x="72" y="64" width="256" height="29" rx="8"/>
+  <text class="cv-b cv-t-ink" x="84" y="83">Indexación</text>
+  <rect class="cv-ok-bg" x="258" y="70" width="60" height="17" rx="8.5"/><text class="cv-t-ok" x="288" y="82" text-anchor="middle">correcto</text>
+  <rect class="cv-soft" x="72" y="99" width="256" height="29" rx="8"/>
+  <text class="cv-b cv-t-ink" x="84" y="118">Enlazado interno</text>
+  <rect class="cv-warn-bg" x="258" y="105" width="60" height="17" rx="8.5"/><text class="cv-t-warn" x="288" y="117" text-anchor="middle">revisar</text>
+  <rect class="cv-soft" x="72" y="134" width="256" height="29" rx="8"/>
+  <text class="cv-b cv-t-ink" x="84" y="153">Contenido duplicado</text>
+  <rect class="cv-err-bg" x="258" y="140" width="60" height="17" rx="8.5"/><text class="cv-t-err" x="288" y="152" text-anchor="middle">crítico</text>
+  <rect class="cv-soft" x="72" y="169" width="256" height="29" rx="8"/>
+  <text class="cv-b cv-t-ink" x="84" y="188">Velocidad en móvil</text>
+  <rect class="cv-ok-bg" x="258" y="175" width="60" height="17" rx="8.5"/><text class="cv-t-ok" x="288" y="187" text-anchor="middle">correcto</text>
+</svg>
+
+<!-- contenido -->
+<p>Casi todas las webs que llegan a mi mesa tienen el mismo problema. Alguien pasó una herramienta automática, obtuvo un informe con cientos de avisos en rojo y nadie supo qué hacer con él. Una auditoría SEO bien hecha es otra cosa. Su trabajo es responder a una pregunta concreta, que es qué está frenando el posicionamiento de esta web y por dónde hay que empezar.</p>
+
+<p>Este es el proceso que sigo, dividido en seis pasos. Puedes aplicarlo a tu propia web con herramientas gratuitas en casi todos los casos.</p>
+
+<h2>Qué necesitas antes de empezar</h2>
+
+<p>Tres fuentes de datos cubren la mayor parte del trabajo.</p>
+
+<ul>
+  <li><strong>Google Search Console.</strong> Es la única fuente que te dice cómo ve Google tu web. Qué páginas tiene indexadas, por qué búsquedas apareces y qué errores encuentra al rastrear.</li>
+  <li><strong>Un rastreador.</strong> Screaming Frog es el más usado y es gratuito hasta quinientas URLs. Recorre tu web siguiendo enlaces, igual que un buscador, y te devuelve una tabla con cada página.</li>
+  <li><strong>Tu analítica.</strong> Necesitas saber qué páginas traen contactos o ventas para no tratar todas las URLs por igual.</li>
+</ul>
+
+<div class="callout">
+  <span class="callout-title">Antes de tocar nada</span>
+  Exporta los datos de rendimiento de Search Console de los últimos dieciséis meses. Es el máximo que guarda Google y lo vas a necesitar para comparar el antes y el después.
+</div>
+
+<h2>Paso 1. Comprueba qué tiene Google indexado</h2>
+
+<p>Empieza por el informe de páginas de Search Console. Te separa las URLs indexadas de las que no lo están y te da el motivo de cada exclusión. Lo que buscas son desajustes en dos direcciones.</p>
+
+<p>El primero son las páginas importantes que no están indexadas. Si una categoría o un servicio aparece como "Rastreada: actualmente sin indexar", Google la ha visto y ha decidido no incluirla, lo que suele indicar contenido pobre o muy parecido al de otra página.</p>
+
+<p>El segundo son las páginas indexadas que no deberían estarlo. Resultados de búsqueda interna, filtros, etiquetas, páginas de prueba. Cada una compite con tus páginas buenas y consume tiempo de rastreo.</p>
+
+<p>Una comprobación rápida es comparar el número de páginas indexadas con el número de páginas que tú consideras útiles. Si tu web tiene ochenta páginas reales y Google ha indexado seiscientas, ya sabes dónde está el primer problema.</p>
+
+<h2>Paso 2. Rastrea la web como lo haría un buscador</h2>
+
+<p>Lanza el rastreador sobre el dominio completo y revisa cuatro cosas en el resultado.</p>
+
+<ol>
+  <li><strong>Códigos de respuesta.</strong> Los enlaces internos que apuntan a páginas 404 o a redirecciones se corrigen en origen. Una redirección interna es un salto que el usuario y Google se podrían ahorrar.</li>
+  <li><strong>Etiquetas canonical.</strong> Cada página indexable debe apuntarse a sí misma. Una canonical que apunta a otra URL le dice a Google que ignore la página.</li>
+  <li><strong>Directivas noindex.</strong> Es más habitual de lo que parece encontrar un noindex olvidado tras un rediseño en páginas que sí deberían posicionar.</li>
+  <li><strong>El archivo robots.txt.</strong> Comprueba que no bloquea carpetas con contenido útil ni los archivos CSS y JavaScript que Google necesita para ver la página completa.</li>
+</ol>
+
+<div class="viz" aria-hidden="true">
+  <p class="viz-label">Resumen de un rastreo · web de servicios con 142 URLs</p>
+  <div class="check-sum"><i style="flex:71"></i><i style="flex:18"></i><i style="flex:11"></i></div>
+  <div class="check">
+    <div class="check-row"><span>Páginas con respuesta 200 e indexables</span><span class="chip chip-ok">101</span></div>
+    <div class="check-row"><span>Redirecciones enlazadas desde el menú</span><span class="chip chip-warn">26</span></div>
+    <div class="check-row"><span>Enlaces internos a páginas 404</span><span class="chip chip-err">15</span></div>
+    <div class="check-row"><span>Canonical hacia otra URL</span><span class="chip chip-warn">8</span></div>
+  </div>
+  <div class="viz-foot"><span>Ejemplo ilustrativo del tipo de resumen que deja un rastreo</span></div>
+</div>
+
+<h2>Paso 3. Revisa la arquitectura y el enlazado interno</h2>
+
+<p>La arquitectura decide qué páginas reciben más fuerza dentro de tu propia web. El rastreador te da un dato muy útil para evaluarla, que es la profundidad de clics, es decir, cuántos clics hacen falta desde la portada para llegar a cada página.</p>
+
+<p>Las páginas que quieres posicionar deberían estar a tres clics o menos. Si tu servicio más rentable solo se enlaza desde un artículo del blog de hace dos años, Google entiende que no es importante para ti.</p>
+
+<p>Revisa también las páginas huérfanas, que son las que existen pero no reciben ningún enlace interno. Aparecen al cruzar el rastreo con el sitemap o con los datos de Search Console.</p>
+
+<blockquote>Si una página te importa, enlázala desde donde tus usuarios ya están. El menú, la portada y las páginas con más visitas.</blockquote>
+
+<h2>Paso 4. Evalúa el contenido página a página</h2>
+
+<p>Con las páginas indexables en una hoja de cálculo, añade los clics y las impresiones de Search Console y clasifica cada URL en uno de estos grupos.</p>
+
+<table>
+  <thead>
+    <tr><th>Situación</th><th>Qué indica</th><th>Qué hacer</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Clics e impresiones altos</td><td>La página funciona</td><td>Protegerla y actualizarla</td></tr>
+    <tr><td>Muchas impresiones y pocos clics</td><td>Posición baja o título poco atractivo</td><td>Mejorar el contenido y reescribir el título</td></tr>
+    <tr><td>Dos páginas para la misma búsqueda</td><td>Canibalización</td><td>Fusionar en una y redirigir la otra</td></tr>
+    <tr><td>Sin impresiones en doce meses</td><td>Google no le ve utilidad</td><td>Reescribir, fusionar o eliminar</td></tr>
+  </tbody>
+</table>
+
+<p>En las páginas que quieres mejorar, comprueba que responden a lo que busca la gente. La forma más directa es buscar la palabra clave y mirar qué tipo de resultado muestra Google. Lo explico con detalle en el artículo sobre <a href="/blog/intencion-de-busqueda/">intención de búsqueda</a>.</p>
+
+<h2>Paso 5. Mide la velocidad con datos reales</h2>
+
+<p>Olvida la puntuación de cero a cien de PageSpeed Insights. Lo que Google utiliza son los datos de usuarios reales, que aparecen en la parte superior de ese mismo informe y en el apartado de Core Web Vitals de Search Console.</p>
+
+<p>Mira los tres indicadores por plantilla y no por URL suelta. Si la ficha de producto falla en LCP, fallan todas las fichas, y arreglar la plantilla lo resuelve de una vez. En el artículo sobre <a href="/blog/core-web-vitals/">Core Web Vitals</a> tienes los umbrales y las causas más habituales.</p>
+
+<h2>Paso 6. Analiza los enlaces entrantes</h2>
+
+<p>El informe de enlaces de Search Console te da una primera imagen gratuita. Qué dominios te enlazan, a qué páginas y con qué texto. Para comparar con la competencia necesitarás una herramienta de pago.</p>
+
+<p>Las preguntas que hay que responder son pocas. Cuántos dominios distintos te enlazan frente a los que enlazan a quien ocupa las primeras posiciones, si esos enlaces van solo a la portada o también a las páginas que quieres posicionar, y si hay enlaces valiosos apuntando a URLs que ya no existen. Esos últimos se recuperan con una redirección y es una de las mejoras más rentables que existen.</p>
+
+<h2>Cómo priorizar lo que has encontrado</h2>
+
+<p>Aquí es donde una auditoría se vuelve útil. Pon cada hallazgo en una lista y dale dos notas del uno al tres, una por el impacto que esperas y otra por el esfuerzo que requiere. Después ordena.</p>
+
+<ul>
+  <li><strong>Impacto alto y esfuerzo bajo.</strong> Se hace el primer mes. Un noindex olvidado, redirecciones de enlaces perdidos, títulos de las páginas con más impresiones.</li>
+  <li><strong>Impacto alto y esfuerzo alto.</strong> Se planifica. Reorganizar categorías, reescribir las páginas de servicio, cambiar una plantilla lenta.</li>
+  <li><strong>Impacto bajo y esfuerzo bajo.</strong> Se agrupa y se hace cuando haya hueco.</li>
+  <li><strong>Impacto bajo y esfuerzo alto.</strong> Se descarta y se deja por escrito el motivo.</li>
+</ul>
+
+<div class="callout callout-warn">
+  <span class="callout-title">El error más común</span>
+  Dedicar el primer mes a corregir avisos menores, como textos alternativos o metadescripciones duplicadas, mientras las páginas que traen clientes siguen sin indexar.
+</div>
+
+<p>El resultado final debería caber en una página. Tres o cuatro acciones para el primer mes, lo que viene después y lo que se ha decidido no hacer. Si necesitas que alguien lo revise contigo, es justo lo que hago en una <a href="/consultor-seo-tecnico/">auditoría SEO técnica</a>.</p>

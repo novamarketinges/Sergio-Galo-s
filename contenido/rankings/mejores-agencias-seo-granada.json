@@ -1,0 +1,188 @@
+{
+  "servicio": "seo",
+  "ciudad": "Granada",
+  "consultor": "granada",
+  "fecha": "2026-12-18",
+  "intro": [
+    "En Granada la oferta se concentra en la capital y su área metropolitana, con agencias que trabajan con turismo, formación, salud y comercio.",
+    "Esta lista reúne agencias SEO con oficina en la provincia de Granada, con los servicios que ofrece cada una y los datos que publican en su propia web. Al final tienes los criterios que yo usaría para compararlas."
+  ],
+  "agencias": [
+    {
+      "nombre": "HOLASEO",
+      "web": "https://holaseo.es/",
+      "direccion": "C. José María Garrido Lopera, 3 · 18008 Granada",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Auditoría SEO",
+        "Link building",
+        "GEO e IA",
+        "Google Ads",
+        "Social Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Branding"
+      ],
+      "descripcion": "HOLASEO es una agencia de marketing digital con oficina en Granada centrada en el posicionamiento web. Su servicio de SEO incluye SEO local, link building, auditorías y optimización para buscadores con inteligencia artificial. También ofrece diseño y desarrollo web, campañas en Google Ads y Meta Ads, gestión de redes sociales, diseño gráfico y automatizaciones con IA. Trabaja sobre todo con negocios de Granada capital y su provincia.",
+      "dato": "En activo desde 2017, con un equipo de 5 personas.",
+      "servicios_originales": [
+        "SEO y posicionamiento web",
+        "SEO local",
+        "Link building",
+        "Diseño y desarrollo web",
+        "Google Ads y Meta Ads",
+        "IA y automatización"
+      ],
+      "descripcion_ampliada": [
+        "Fundada en 2017 por Raúl Sánchez, que dirige la estrategia y el trabajo técnico de SEO, cuenta con perfiles separados para redes sociales, SEO, SEM y SEO local y autoridad, además de colaboradores en remoto. Desde 2020 tiene el apoyo de Andalucía Emprende y del CADE de Granada. El cliente trata directamente con la persona que ejecuta el trabajo, sin gestores de cuenta intermedios.",
+        "El trabajo arranca con un análisis de la web, la competencia local, las búsquedas y la ficha de Google Maps, y sigue con un plan priorizado. La auditoría técnica revisa velocidad, estructura de URL, contenido duplicado y etiquetas canónicas, y la optimización on-page se hace página a página. Cada mes entrega un informe en lenguaje claro con posiciones, visitas y contactos, sin permanencia y con un compromiso mensual revisable."
+      ]
+    },
+    {
+      "nombre": "oleweb",
+      "web": "https://oleweb.es/",
+      "direccion": "C. San Antón, 72, planta 4, oficina 18 · 18005 Granada",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Diseño web",
+        "Tiendas online"
+      ],
+      "descripcion": "oleweb es una agencia de diseño web y SEO con oficina en el centro de Granada. Trabaja el posicionamiento web orientado a resultados y el SEO local, y dispone de un programa propio de visibilidad local para negocios. Completa su oferta con diseño de páginas web y tiendas online en WordPress y WooCommerce. Entre sus clientes hay academias, comercios y pequeñas empresas, y ha actuado como agente digitalizador del Kit Digital.",
+      "dato": "Tiene una segunda oficina en Málaga.",
+      "servicios_originales": [
+        "Posicionamiento web",
+        "SEO local",
+        "Diseño web",
+        "Tiendas online",
+        "Programa de visibilidad local"
+      ],
+      "descripcion_ampliada": [
+        "Fundada por Juanma y Marta, se describe como un equipo pequeño que parte del modelo de negocio del cliente antes de proponer acciones. Su servicio de SEO empieza con un análisis de mercado, palabras clave y competencia, la detección de errores y un informe de prioridades. El trabajo mensual incluye optimización técnica y de contenidos, creación de enlaces, informes mensuales y ajustes continuos.",
+        "En SEO local optimiza el Perfil de Empresa de Google y trabaja palabras clave geolocalizadas, reseñas, enlaces y citas locales. Para tiendas online optimiza categorías, fichas de producto y arquitectura del sitio, y tiene una página específica de SEO para clínicas estéticas. Atiende a negocios locales, comercios electrónicos, empresas de servicios y marcas personales, y trabaja con la herramienta DinoRank y con WordPress y WooCommerce."
+      ]
+    },
+    {
+      "nombre": "SeoPosicion",
+      "web": "https://www.seoposicion.es/",
+      "direccion": "C/ Ramón y Cajal, 11, 3.º A · 18003 Granada",
+      "servicios": [
+        "SEO",
+        "SEO técnico",
+        "Auditoría SEO",
+        "Google Ads",
+        "Diseño web",
+        "Tiendas online"
+      ],
+      "descripcion": "SeoPosicion es una empresa de Granada dedicada al posicionamiento web y al diseño de páginas web. Ofrece servicios de SEO para mejorar la presencia en Google, campañas de Google Ads, desarrollo de webs y tiendas online, además de hosting, dominios y certificados SSL. Tiene una línea específica para el sector turístico, con webs y módulos de reserva para hoteles y casas rurales. Trabaja también con pequeños negocios locales de distintos sectores.",
+      "dato": "Fundada en 2003.",
+      "servicios_originales": [
+        "Posicionamiento web",
+        "Diseño y desarrollo web",
+        "Tiendas online",
+        "Google Ads",
+        "Hosting y dominios",
+        "Webs para alojamientos turísticos"
+      ],
+      "descripcion_ampliada": [
+        "Sus orígenes se remontan al año 2000, cuando empezó como asesora y gestora de publicidad en internet para alojamientos rurales, y desde 2004 gestiona el portal AlojamientosRurales.es. Además de Granada, presta servicio de diseño web en Almería. Su portfolio incluye proyectos de derecho y seguros, agricultura, belleza, educación y comercio electrónico.",
+        "El servicio de posicionamiento comienza con una auditoría técnica del código y un estudio de palabras clave. Sigue con la optimización de estructura, contenidos y navegación, la mejora de la velocidad de carga mediante compresión y caché, y el trabajo de indexación con arquitectura de URL y sitemaps. Para los enlaces recurre a artículos en otros sitios y descarta las altas en directorios y los intercambios de enlaces."
+      ]
+    },
+    {
+      "nombre": "Grartwork",
+      "web": "https://grartwork.com/",
+      "direccion": "Avenida de los Llanos, 1 · 18290 Atarfe (Granada)",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Auditoría SEO",
+        "Link building",
+        "Google Ads",
+        "Diseño web",
+        "Analítica web",
+        "Branding"
+      ],
+      "descripcion": "Grartwork es una agencia digital con domicilio en Atarfe, en el área metropolitana de Granada. Su servicio de posicionamiento abarca estrategias SEO y SEM, auditorías técnicas, optimización del rendimiento web y linkbuilding. También realiza diseño y desarrollo web en WordPress, tiendas online, growth marketing con automatización e inteligencia artificial y proyectos de branding. Atiende a empresas de toda España, con especial presencia en Andalucía.",
+      "dato": "Declara más de 15 años de experiencia.",
+      "servicios_originales": [
+        "Posicionamiento SEO",
+        "Diseño y desarrollo web",
+        "Growth marketing",
+        "Branding",
+        "Automatización con IA"
+      ],
+      "descripcion_ampliada": [
+        "Se presenta con experiencia desde 2008 y trabaja con una metodología en cuatro fases. Primero revisa la web y Search Console y acuerda objetivos como contactos, reservas o ventas. Después ordena los problemas de rastreo, indexación, estructura y rendimiento según su impacto, mejora contenidos y presencia local y, por último, revisa consultas, páginas y conversiones para decidir los siguientes pasos.",
+        "En la parte técnica trabaja Core Web Vitals, enlazado interno, datos estructurados y la integración de Google Analytics y Search Console, y asesora en rediseños y migraciones. Incluye un servicio de visibilidad en IA que sigue las menciones en ChatGPT, Gemini, Perplexity y Google. Ofrece además servicios recurrentes como LocalBoost para SEO local, Content Engine para artículos mensuales y SiteCare para mantenimiento de WordPress."
+      ]
+    },
+    {
+      "nombre": "Volátika",
+      "web": "https://volatika.com/",
+      "direccion": "Avda. Madrid, 71, local 2 · 18193 Monachil (Granada)",
+      "servicios": [
+        "SEO",
+        "SEO técnico",
+        "Link building",
+        "Contenidos",
+        "GEO e IA",
+        "Google Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online",
+        "Analítica web"
+      ],
+      "descripcion": "Volátika es una agencia de marketing digital situada en Monachil, a unos diez minutos de Granada capital. Ofrece posicionamiento SEO, diseño web y creación de tiendas online, con especial dedicación a Shopify y al comercio electrónico. Gestiona además campañas en Google Ads, Meta y TikTok, redes sociales y soluciones de inteligencia artificial como chatbots y automatizaciones. Trabaja con negocios locales, empresas de servicios y tiendas online de Granada y del resto de España.",
+      "dato": "Muestra los distintivos Google Partner y Shopify Partner.",
+      "servicios_originales": [
+        "Posicionamiento SEO",
+        "Diseño web",
+        "Tiendas online",
+        "Google Ads",
+        "Redes sociales",
+        "Inteligencia artificial"
+      ],
+      "descripcion_ampliada": [
+        "Su forma de trabajar parte de una auditoría gratuita de la web y la competencia, seguida de una estrategia a medida, la ejecución por parte del equipo y un informe mensual de resultados, sin permanencia. Al frente está su fundadora y CEO, Marta Escoriza, y la agencia se presenta con más de 12 años de trayectoria. Además de Granada, orienta sus servicios a Marbella y Almería.",
+        "El servicio SEO abarca SEO técnico con Core Web Vitals, indexación y datos estructurados, contenidos y redacción, link building en medios y blogs del sector, y migraciones a Shopify y WordPress con mapas de redirecciones. Para tiendas online trabaja la arquitectura de categorías y las fichas de producto, y también optimiza contenidos para respuestas de buscadores con IA. Utiliza Google Search Console, Google Analytics, Semrush y Ahrefs."
+      ]
+    },
+    {
+      "nombre": "Combo Comunicación",
+      "web": "https://www.combocomunicacion.com/",
+      "direccion": "C. Almona de San Juan de Dios, 15 · 18001 Granada",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Auditoría SEO",
+        "Link building",
+        "GEO e IA",
+        "Google Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Vídeo y fotografía",
+        "Branding"
+      ],
+      "descripcion": "Combo Comunicación es una agencia de marketing y comunicación con oficina en el centro de Granada, cerca de la Catedral. Incluye el posicionamiento SEO entre sus servicios, junto con campañas SEM y creación de páginas web. Su oferta se extiende al diseño gráfico, la gestión de redes sociales, la producción de vídeo, la organización de eventos y el gabinete de prensa. Trabaja con pymes y empresas de toda España.",
+      "dato": "Figura como agente digitalizador del Kit Digital.",
+      "servicios_originales": [
+        "Posicionamiento SEO",
+        "SEM",
+        "Páginas web",
+        "Redes sociales",
+        "Diseño gráfico",
+        "Vídeo y eventos"
+      ],
+      "descripcion_ampliada": [
+        "Trabaja desde 2011 y se organiza por departamentos, con áreas de diseño, redes sociales, SEO, prensa y administración. Su servicio SEO comprende SEO local para Google Maps y búsquedas cercanas, auditoría técnica, de contenidos y de autoridad, consultoría con hoja de ruta, optimización de contenidos, link building y GEO para aparecer en respuestas de asistentes de inteligencia artificial.",
+        "El seguimiento es mensual, con un panel que recoge tráfico orgánico, posiciones clave, contactos y conversiones, y una reunión de estrategia cada mes. Antes de actuar hace un diagnóstico, que también aplica a webs con penalizaciones o con un trabajo SEO previo perjudicial, y después plantea un plan de recuperación u optimización. Trabaja con hitos mensuales y no garantiza posiciones concretas."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+<!--
+{
+  "titulo": "Sitemap XML: cuándo ayuda, qué incluir y cómo enviarlo a Google",
+  "metaTitulo": "Sitemap XML. Qué incluir y cómo enviarlo a Google | Sergio Galo's",
+  "descripcion": "Para qué sirve un sitemap XML, en qué webs marca la diferencia, qué URLs deben entrar y cuáles no, y cómo enviarlo y revisarlo en Search Console.",
+  "extracto": "El sitemap le dice a Google qué páginas quieres que conozca. Qué debe llevar, qué sobra y cómo comprobar que lo está leyendo bien.",
+  "tema": "SEO técnico",
+  "fecha": "2026-12-22",
+  "resumen": [
+    "Un sitemap ayuda a Google a descubrir tus páginas. No garantiza que las indexe ni mejora por sí solo las posiciones.",
+    "Solo deben entrar las URLs que quieres ver en los resultados, es decir, páginas que responden bien, se pueden indexar y son la versión principal de su contenido.",
+    "Se envía una vez desde Search Console y después se revisa de vez en cuando para comprobar que Google lo sigue leyendo sin errores."
+  ],
+  "faq": [
+    { "p": "¿Mi web necesita un sitemap si solo tiene veinte páginas?", "r": "Si todas están enlazadas desde el menú o desde otras páginas, Google las encontrará sin él. Aun así lo recomiendo, porque casi todos los gestores de contenidos lo generan solos y te da en Search Console un informe específico de las páginas que has enviado." },
+    { "p": "¿Cada cuánto hay que actualizarlo?", "r": "Lo ideal es que se actualice solo cada vez que publicas, cambias o eliminas una página. WordPress, Shopify y la mayoría de plataformas lo hacen de forma automática. Si lo mantienes a mano, revísalo cada vez que cambie la estructura de la web." },
+    { "p": "¿Tengo que volver a enviarlo cuando publico algo nuevo?", "r": "No. Una vez enviado, Google vuelve a leerlo periódicamente. Si has publicado una página importante y tienes prisa, puedes pedir su indexación desde la inspección de URLs de Search Console." },
+    { "p": "¿Es lo mismo el sitemap XML que el mapa del sitio en HTML?", "r": "No. El sitemap XML es un archivo pensado para buscadores. El mapa del sitio en HTML es una página normal con enlaces a las secciones de la web, pensada para personas. Pueden convivir, aunque el segundo es prescindible si la navegación está bien resuelta." }
+  ]
+}
+-->
+
+<!-- portada -->
+<svg viewBox="0 0 400 240">
+  <rect class="cv-panel" x="56" y="26" width="288" height="188" rx="14"/>
+  <text x="74" y="53">sitemap.xml · qué entra y qué no</text>
+  <rect class="cv-soft" x="72" y="64" width="256" height="29" rx="8"/>
+  <text class="cv-t-ink" x="84" y="82">/servicios/</text>
+  <rect class="cv-ok-bg" x="258" y="70" width="60" height="17" rx="8.5"/><text class="cv-t-ok" x="288" y="82" text-anchor="middle">dentro</text>
+  <rect class="cv-soft" x="72" y="99" width="256" height="29" rx="8"/>
+  <text class="cv-t-ink" x="84" y="117">/blog/guia-seo/</text>
+  <rect class="cv-ok-bg" x="258" y="105" width="60" height="17" rx="8.5"/><text class="cv-t-ok" x="288" y="117" text-anchor="middle">dentro</text>
+  <rect class="cv-soft" x="72" y="134" width="256" height="29" rx="8"/>
+  <text class="cv-t-ink" x="84" y="152">/servicios-antiguo/</text>
+  <rect class="cv-warn-bg" x="258" y="140" width="60" height="17" rx="8.5"/><text class="cv-t-warn" x="288" y="152" text-anchor="middle">301</text>
+  <rect class="cv-soft" x="72" y="169" width="256" height="29" rx="8"/>
+  <text class="cv-t-ink" x="84" y="187">/gracias/</text>
+  <rect class="cv-err-bg" x="258" y="175" width="60" height="17" rx="8.5"/><text class="cv-t-err" x="288" y="187" text-anchor="middle">noindex</text>
+</svg>
+
+<!-- contenido -->
+<p>Un sitemap XML es un archivo que enumera las páginas de tu web que quieres que los buscadores conozcan. Google puede descubrir páginas siguiendo enlaces, pero el sitemap le da la lista hecha y le indica cuándo cambió cada una por última vez. Es una ayuda para el rastreo, y conviene entender bien hasta dónde llega esa ayuda para no esperar de él lo que no puede dar.</p>
+
+<h2>Qué es y qué aspecto tiene</h2>
+
+<p>Si abres el sitemap de cualquier web en el navegador verás una lista de direcciones, cada una dentro de su propio bloque. Lo único obligatorio de cada bloque es la URL completa de la página. Opcionalmente puede llevar la fecha de la última modificación.</p>
+
+<p>El formato tiene límites. Cada archivo admite un máximo de 50.000 URLs y un tamaño máximo sin comprimir que ronda los 50 MB. Cuando una web supera esas cifras, o cuando interesa separar por tipos de contenido, se crean varios sitemaps y un archivo índice que los agrupa. Es lo que hacen por defecto muchos plugins de WordPress, que generan un sitemap para las páginas, otro para las entradas y otro para las categorías.</p>
+
+<p>El protocolo incluye también dos campos llamados prioridad y frecuencia de cambio. Google ha explicado que no los tiene en cuenta, así que no pierdas tiempo ajustándolos.</p>
+
+<h2>Cuándo ayuda de verdad</h2>
+
+<p>El sitemap aporta más cuanto más difícil le resulta a Google encontrar tus páginas por su cuenta. Estas son las situaciones en las que más se nota.</p>
+
+<ul>
+  <li><strong>Webs grandes.</strong> En una tienda con miles de productos es fácil que algunas fichas queden a muchos clics de la portada y tarden en descubrirse.</li>
+  <li><strong>Webs nuevas.</strong> Con pocos enlaces externos apuntando al dominio, Google tiene menos caminos de entrada.</li>
+  <li><strong>Contenido que cambia a menudo.</strong> Un catálogo que se renueva cada semana o un blog con publicación frecuente se benefician de avisar de las novedades.</li>
+  <li><strong>Páginas poco enlazadas.</strong> Si una sección depende de un buscador interno o de filtros para ser accesible, el sitemap puede ser su única puerta. Lo correcto sigue siendo enlazarla bien.</li>
+</ul>
+
+<p>En una web corporativa de pocas páginas, todas accesibles desde el menú, Google las va a encontrar igual. Ahí el valor del sitemap está en el control que te da. Al enviarlo, Search Console te permite ver el estado de indexación de esas páginas en concreto, separadas del resto.</p>
+
+<div class="callout">
+  <span class="callout-title">Lo que un sitemap no hace</span>
+  Incluir una URL no obliga a Google a indexarla ni la hace subir de posición. Si una página enviada no se indexa, el problema suele estar en el contenido o en señales técnicas contradictorias, no en el sitemap.
+</div>
+
+<h2>Qué incluir y qué dejar fuera</h2>
+
+<p>El criterio es sencillo. En el sitemap van las páginas que quieres que aparezcan en los resultados de búsqueda, y nada más. Cada URL que añades es una declaración de que esa página es importante, y si la lista está llena de direcciones que redirigen o que no se pueden indexar, Google aprende a fiarse menos de ella.</p>
+
+<table>
+  <thead>
+    <tr><th>Tipo de URL</th><th>¿Va en el sitemap?</th><th>Motivo</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Páginas de servicio, categorías, productos y artículos que responden con un 200</td><td>Sí</td><td>Son las que quieres posicionar</td></tr>
+    <tr><td>URLs que redirigen a otra</td><td>No</td><td>Debe figurar el destino final, no el paso intermedio</td></tr>
+    <tr><td>Páginas con noindex</td><td>No</td><td>Le pides a Google que la conozca y a la vez que la ignore</td></tr>
+    <tr><td>Páginas cuya canonical apunta a otra URL</td><td>No</td><td>Solo debe estar la versión principal</td></tr>
+    <tr><td>Páginas bloqueadas en robots.txt</td><td>No</td><td>Google no puede rastrearlas</td></tr>
+    <tr><td>Páginas de error 404</td><td>No</td><td>Ya no existen</td></tr>
+    <tr><td>Carrito, área de cliente, página de gracias, resultados del buscador interno</td><td>No</td><td>No tienen interés para quien busca en Google</td></tr>
+    <tr><td>URLs con parámetros de filtros u ordenación</td><td>No, salvo excepciones</td><td>Duplican el contenido de la categoría</td></tr>
+  </tbody>
+</table>
+
+<p>Hay tres cuidados más que conviene tener.</p>
+
+<ol>
+  <li><strong>Usa la versión exacta de cada dirección.</strong> Con https, con o sin www según responda tu web, y con o sin barra final tal como la sirves. Si el sitemap lista una variante y la web redirige a otra, todas las URLs del archivo serán redirecciones.</li>
+  <li><strong>Pon fechas de modificación reales.</strong> Google usa ese dato cuando comprueba que es fiable. Un sitemap que marca todas las páginas como modificadas hoy, todos los días, hace que deje de prestarle atención.</li>
+  <li><strong>Mantén el archivo en el mismo dominio que las páginas.</strong> Un sitemap debe listar URLs del sitio en el que está alojado.</li>
+</ol>
+
+<h2>Cómo crearlo</h2>
+
+<p>En la mayoría de los casos no tienes que crearlo. Ya existe.</p>
+
+<p>WordPress incluye un sitemap básico de serie, y plugins como Yoast SEO o Rank Math lo sustituyen por uno propio con más opciones para decidir qué tipos de contenido entran. Shopify lo genera de forma automática y no permite editarlo a mano. Otras plataformas de creación de webs funcionan de manera parecida.</p>
+
+<p>Lo habitual es encontrarlo en <code>/sitemap.xml</code> o en <code>/sitemap_index.xml</code>. Si no aparece en ninguna de las dos direcciones, mira el archivo robots.txt, donde suele estar indicado, o los ajustes de tu plugin de SEO.</p>
+
+<p>En webs hechas a medida, el sitemap lo debe generar la propia aplicación a partir de la base de datos para que se mantenga al día. Los generadores online que rastrean la web y te devuelven un archivo para subir sirven para salir del paso, pero producen una foto fija que queda desfasada en cuanto publicas algo nuevo.</p>
+
+<h2>Cómo enviarlo a Google</h2>
+
+<p>Hay dos vías y lo recomendable es usar las dos.</p>
+
+<ol>
+  <li><strong>Search Console.</strong> Entra en el informe de sitemaps, escribe la dirección del archivo y pulsa enviar. Si tienes un índice que agrupa varios sitemaps, basta con enviar el índice.</li>
+  <li><strong>Robots.txt.</strong> Añade una línea que empiece por <code>Sitemap:</code> seguida de la dirección completa del archivo. Así lo encuentran también otros buscadores como Bing sin que tengas que enviarlo en cada herramienta.</li>
+</ol>
+
+<p>Si has leído tutoriales antiguos que hablan de avisar a Google con una dirección especial cada vez que cambia el sitemap, ese sistema dejó de funcionar. Hoy no hace falta ningún aviso manual.</p>
+
+<h2>Cómo revisar que está bien</h2>
+
+<p>Enviar el sitemap es el principio. Lo útil viene después, cuando lo usas para diagnosticar.</p>
+
+<h3>Estado de lectura</h3>
+<p>El informe de sitemaps muestra si Google ha podido leer el archivo, la fecha de la última lectura y cuántas URLs ha descubierto en él. Si el estado indica que no se ha podido obtener, comprueba que la dirección abre en el navegador, que no está bloqueada en robots.txt y que no exige iniciar sesión. A veces el aviso aparece justo después de enviarlo y se resuelve solo al cabo de unos días.</p>
+
+<h3>Páginas enviadas frente a páginas indexadas</h3>
+<p>Desde ese mismo informe puedes abrir la indexación de páginas filtrada por sitemap. Es la vista que más información da. Si has enviado ochenta URLs y hay sesenta indexadas, las veinte restantes aparecen agrupadas por motivo. Algunas serán páginas que no deberían estar en el archivo, como redirecciones o páginas con noindex, y se arreglan limpiando el sitemap. Otras serán páginas válidas que Google ha rastreado y ha decidido no indexar, y ahí lo que toca revisar es el contenido.</p>
+
+<h3>Coherencia con el rastreo</h3>
+<p>La comprobación más completa consiste en cruzar el sitemap con un rastreo de la web. Las URLs que están en el sitemap pero no reciben enlaces internos son páginas huérfanas. Las que se enlazan desde la web, son indexables y no figuran en el sitemap indican que el archivo está incompleto. Es un cruce que hago siempre en una <a href="/blog/auditoria-seo-paso-a-paso/">auditoría SEO</a> porque suele destapar secciones enteras olvidadas.</p>
+
+<div class="callout callout-warn">
+  <span class="callout-title">Revisa el sitemap después de cualquier rediseño</span>
+  Tras cambiar de plantilla, de plugin de SEO o de plataforma, es frecuente que la dirección del sitemap cambie o que el archivo siga listando URLs antiguas. Comprueba que el que tienes enviado en Search Console sigue existiendo.
+</div>
+
+<h2>Lo que conviene recordar</h2>
+
+<p>Un buen sitemap es aburrido. Lista las páginas que importan, con su dirección definitiva y su fecha real, y se actualiza sin que nadie lo toque. Cuando cumple eso, deja de ser un trámite y se convierte en una referencia fiable para comparar lo que tú quieres indexar con lo que Google ha indexado.</p>
+
+<p>Si al revisar el tuyo ves muchas páginas enviadas sin indexar y no encuentras el motivo, puedo ayudarte a localizarlo dentro de un trabajo de <a href="/consultor-seo-tecnico/">SEO técnico</a>. Y si prefieres contarme antes tu caso, tienes el formulario en la página de <a href="/contacto/">contacto</a>.</p>

@@ -1,0 +1,178 @@
+{
+  "servicio": "seo",
+  "ciudad": "Segovia",
+  "consultor": "segovia",
+  "fecha": "2027-01-19",
+  "intro": [
+    "En Segovia la oferta es reducida y se concentra en la capital, con clientes de turismo, restauración y pequeñas empresas de la provincia.",
+    "Esta lista reúne agencias SEO con oficina en la provincia de Segovia, con los servicios que ofrece cada una y los datos que publican en su propia web. Al final tienes los criterios que yo usaría para compararlas."
+  ],
+  "agencias": [
+    {
+      "nombre": "Iberzal Tecnología",
+      "web": "https://iberzal.com/",
+      "direccion": "Plaza Tirso de Molina, 10 · 40006 Segovia",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "Link building",
+        "Contenidos",
+        "GEO e IA",
+        "Google Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online",
+        "Email marketing"
+      ],
+      "descripcion": "Iberzal Tecnología es una agencia de marketing digital con oficina en Segovia. Su servicio de SEO incluye posicionamiento local, SEO para YouTube, auditorías y optimización orientada a buscadores con inteligencia artificial. Completa su oferta con diseño web en WordPress, tiendas online, mantenimiento, campañas de Google Ads y redes sociales, email marketing y copywriting. Trabaja con clínicas, entidades de turismo y cultura, medios locales y negocios online.",
+      "dato": "Google Partner",
+      "servicios_originales": [
+        "SEO",
+        "SEO local",
+        "Diseño web WordPress",
+        "Tiendas online",
+        "Google Ads",
+        "Email marketing"
+      ],
+      "descripcion_ampliada": [
+        "Su trabajo de posicionamiento avanza por fases, desde un análisis inicial gratuito con estudio de palabras clave y revisión técnica hasta la planificación con objetivos y calendario, la optimización on page, el link building, los contenidos y la monitorización continua. Además del SEO local, cubre tiendas online con fichas de producto y filtros indexables, proyectos SaaS, sitios en WordPress y migraciones o rediseños con redirecciones 301 para conservar el tráfico.",
+        "Al frente están dos ingenieros de software que ocupan la dirección general y la técnica, acompañados por responsables de proyectos de desarrollo especializados en WordPress y PHP. Cada encargo parte de un análisis del negocio y de una estrategia definida junto al cliente. Tiene una línea específica para clínicas médicas, ofrece la recuperación de webs WordPress hackeadas y atiende a clientes de toda España, de forma presencial o en remoto."
+      ]
+    },
+    {
+      "nombre": "Elinea Comunicación",
+      "web": "https://elineacomunicacion.es/",
+      "direccion": "C. Arias Dávila, 1, Oficina 4 · 40001 Segovia",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "SEO para ecommerce",
+        "GEO e IA",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online",
+        "Analítica web",
+        "Branding"
+      ],
+      "descripcion": "Elinea Comunicación es una agencia de marketing, publicidad y comunicación con oficina en el centro de Segovia. En SEO ofrece posicionamiento general, SEO local, SEO para ecommerce y posicionamiento GEO. También diseña páginas web y tiendas online, desarrolla aplicaciones, gestiona redes sociales y publicidad de pago y produce fotografía y vídeo. Trabaja sobre todo con negocios de hostelería, turismo, comercio electrónico y bodegas.",
+      "dato": "Cuenta con una segunda oficina en Madrid",
+      "servicios_originales": [
+        "SEO",
+        "SEO local",
+        "Diseño web y tiendas online",
+        "Redes sociales",
+        "Publicidad digital",
+        "Diseño gráfico"
+      ],
+      "descripcion_ampliada": [
+        "La auditoría que realiza revisa rastreo, indexación, estructura, redirecciones, imágenes, experiencia móvil y rendimiento, y se traduce en un plan de acciones priorizado por impacto y esfuerzo. Trabaja un mapa de intención de búsqueda para que cada consulta tenga su página y evitar que varias compitan entre sí, y mide la evolución con Search Console y GA4 comparando periodos y estacionalidad. Distingue entre auditoría puntual y trabajo continuo.",
+        "Organiza los proyectos en cuatro pasos, escuchar, trazar el plan, ejecutar y afinar, y se presenta como agencia partner que coordina estrategia, contenidos, web, campañas y tecnología sin obligar a contratar todos los servicios. Detrás del proyecto hay un perfil que une administración de empresas, comunicación audiovisual y marketing digital. También ofrece consultoría y auditorías de marketing, formación para empresas y software para restaurantes."
+      ]
+    },
+    {
+      "nombre": "Dealers League",
+      "web": "https://dealersleague.com/",
+      "direccion": "El Robledal 17 · 40197 San Cristóbal de Segovia",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "Contenidos",
+        "Redes sociales",
+        "Diseño web",
+        "Branding"
+      ],
+      "descripcion": "Dealers League es una agencia de marketing digital con sede en San Cristóbal de Segovia y una web publicada en inglés. Ofrece SEO y optimización de contenidos junto con estrategia digital, campañas de pago, redes sociales, branding, desarrollo web y automatización con inteligencia artificial. También presta mantenimiento de WordPress. Atiende a negocios locales de Segovia, empresas de toda España y organizaciones internacionales.",
+      "dato": "Trabaja en los mercados de España, Reino Unido y Europa",
+      "servicios_originales": [
+        "SEO y contenidos",
+        "Estrategia digital",
+        "Campañas de pago",
+        "Redes sociales",
+        "Branding",
+        "Desarrollo web"
+      ],
+      "descripcion_ampliada": [
+        "Cada proyecto de SEO comienza con una auditoría completa del sitio que ordena los problemas por prioridad. Después corrige la parte on page, con arquitectura, redacción, palabras clave, enlazado interno y estructura semántica, analiza y construye enlaces y detecta los que pueden perjudicar. Incluye también SEO local, para tiendas online y para búsquedas por voz, y un seguimiento de tráfico, posiciones y conversiones.",
+        "Antes de proponer acciones estudia la situación del negocio y sus objetivos, y diseña cada estrategia según el público y los recursos disponibles, sin paquetes cerrados. Plantea el SEO, el contenido y la publicidad de pago como partes de un mismo plan, con apoyo de inteligencia artificial bajo dirección humana. Su web está disponible en inglés, alemán y español, y desarrolla aplicaciones móviles, software SaaS y merchandising corporativo."
+      ]
+    },
+    {
+      "nombre": "Segocomputer",
+      "web": "https://segocomputer.com/",
+      "direccion": "Plaza Gonzalo de Berceo, 3 · 40006 Segovia",
+      "servicios": [
+        "SEO",
+        "SEO técnico",
+        "Diseño web"
+      ],
+      "descripcion": "Segocomputer es una empresa de informática de Segovia que cuenta con un área de diseño web y posicionamiento. Diseña páginas web a medida, ofrece servicio de SEO y lo incluye de forma básica en sus planes de mantenimiento, además de hosting para WordPress y campañas en Google. Mantiene también reparación de equipos y mantenimiento informático para empresas. Trabaja con comercios, academias, talleres, hoteles y despachos profesionales.",
+      "dato": "",
+      "servicios_originales": [
+        "Diseño web",
+        "SEO",
+        "Hosting WordPress",
+        "Mantenimiento web",
+        "Servicio técnico informático"
+      ],
+      "descripcion_ampliada": [
+        "Sus webs se hacen a medida, adaptadas a ordenador, tableta y móvil, y pueden integrar CRM, pasarelas de pago o sistemas de reservas. Se ofrecen en tres niveles según el número de páginas y el grado de diseño, todos con alojamiento incluido. El hosting funciona sobre discos SSD, con copias de seguridad diarias, cuentas de correo para el negocio, soporte y actualizaciones.",
+        "Los planes de mantenimiento incluyen asesoramiento técnico, mejoras de velocidad, seguridad, copias de seguridad, actualización de WordPress y sus plugins y cambios de contenido, con informes y monitorización mensual. Fuera del área web, la empresa ofrece instalación de redes, gestión documental, protección y recuperación de datos, renting de impresoras, software de gestión y factura electrónica, y trabaja con el programa Kit Digital."
+      ]
+    },
+    {
+      "nombre": "mmmiguel.net",
+      "web": "https://www.mmmiguel.net/",
+      "direccion": "Plaza de la Merced, 10 · 40003 Segovia",
+      "servicios": [
+        "SEO",
+        "GEO e IA",
+        "Diseño web",
+        "Tiendas online",
+        "Branding"
+      ],
+      "descripcion": "mmmiguel.net es el estudio de un diseñador web freelance de Segovia. Incluye el posicionamiento SEO en sus proyectos y lo ofrece también como servicio propio, con atención a la optimización para buscadores con inteligencia artificial. Diseña webs corporativas y tiendas online, crea logotipos e identidad de marca y repara sitios en WordPress. Ha trabajado para artistas, empresas industriales, restaurantes y negocios de turismo de Segovia y Madrid.",
+      "dato": "Crea páginas web desde 1998",
+      "servicios_originales": [
+        "Diseño web",
+        "SEO y GEO",
+        "Tiendas online",
+        "Branding",
+        "Reparación de WordPress"
+      ],
+      "descripcion_ampliada": [
+        "Todo encargo arranca con una sesión de diagnóstico gratuita y una planificación por objetivos. En SEO elige primero las palabras clave y construye a partir de ellas una arquitectura en silos con URLs limpias, jerarquía de encabezados y enlazado interno, da de alta el sitio en Google Search Console con su mapa XML y, en algunos casos, propone centrarse en micronichos con menos competencia. Tras la entrega ofrece tutoría continuada.",
+        "Es licenciado en Bellas Artes por la Universidad Complutense de Madrid, donde fue profesor asociado de Diseño Web en el grado de Diseño. Antes de trabajar por cuenta propia participó en proyectos de netart expuestos en ARCO y fue contratado como experto multimedia para crear un portal de internet. Publica además un blog sobre SEO, WordPress y diseño web."
+      ]
+    },
+    {
+      "nombre": "Quepasamajo",
+      "web": "https://quepasamajo.com/",
+      "direccion": "Segovia",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "GEO e IA",
+        "Google Ads",
+        "Social Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online"
+      ],
+      "descripcion": "Quepasamajo es la marca de un diseñador web freelance que trabaja desde Segovia en remoto para toda España. Ofrece SEO local y técnico junto con diseño de webs corporativas, tiendas online con WooCommerce y mantenimiento de WordPress. También gestiona publicidad en Google Ads y Meta Ads, redes sociales y automatizaciones con inteligencia artificial. Se dirige a negocios locales, pymes y autónomos de sectores como comercio, despachos profesionales y salud.",
+      "dato": "Más de 10 años de experiencia",
+      "servicios_originales": [
+        "Diseño web",
+        "SEO local y técnico",
+        "Tiendas online WooCommerce",
+        "Google Ads y Meta Ads",
+        "Mantenimiento WordPress"
+      ],
+      "descripcion_ampliada": [
+        "El SEO se organiza en seis fases, que van de la auditoría y la investigación de palabras clave a la optimización on page, el SEO local, la obtención de enlaces desde medios, asociaciones y webs de la zona y el seguimiento. La auditoría entrega una lista de mejoras ordenada por prioridad, y cada mes informa de posiciones, tráfico y contactos sin tecnicismos.",
+        "En GEO prepara contenidos que los sistemas de IA puedan citar, revisa robots.txt, sitemap y llms.txt y mide la aparición del negocio en sus respuestas. Trabaja sin intermediarios ni permanencias, con presupuestos a medida, y desarrolla plugins propios de WordPress para reservas, optimización de imágenes o personalización de productos. Además de Segovia, tiene páginas de servicio para Ávila, Valladolid, Burgos y Palencia."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "servicio": "seo",
+  "ciudad": "Sevilla",
+  "consultor": "sevilla",
+  "fecha": "2026-12-10",
+  "intro": [
+    "Sevilla es el mayor mercado de marketing digital de Andalucía, con agencias de todos los tamaños que trabajan con turismo, servicios, ecommerce y administración.",
+    "Esta lista reúne agencias SEO con oficina en la provincia de Sevilla, con los servicios que ofrece cada una y los datos que publican en su propia web. Al final tienes los criterios que yo usaría para compararlas."
+  ],
+  "agencias": [
+    {
+      "nombre": "SEO Web Sevilla",
+      "web": "https://www.seowebsevilla.com/",
+      "direccion": "Bda. Cdad. del Aljarafe, 16, piso 2, puerta 1 · 41927 Mairena del Aljarafe",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "Auditoría SEO",
+        "GEO e IA",
+        "Diseño web"
+      ],
+      "descripcion": "SEO Web Sevilla es una agencia de posicionamiento con oficina física en Mairena del Aljarafe. Su trabajo se centra en el SEO, con servicios de consultoría, auditoría y SEO local, a los que suma optimización para asistentes de inteligencia artificial. También ofrece diseño y mantenimiento de páginas web y tiendas online en WordPress. Se dirige a pymes de Sevilla y su área metropolitana, como empresas de reformas, clínicas, despachos de abogados o comercios.",
+      "dato": "Trabaja en posicionamiento web desde 2015.",
+      "servicios_originales": [
+        "Posicionamiento SEO",
+        "SEO local",
+        "Auditoría SEO",
+        "Consultoría SEO",
+        "GEO",
+        "Diseño web"
+      ],
+      "descripcion_ampliada": [
+        "Raúl Sánchez, fundador y consultor, lleva cada proyecto de principio a fin, sin comerciales ni intermediarios. El trabajo sigue cuatro pasos. Primero, una auditoría de las búsquedas de los clientes, la competencia, la ficha de Google y la web. Después, un plan por escrito con el orden de las acciones y presupuesto cerrado. Luego llega la ejecución, revisada por el cliente, y cada mes un informe de posiciones, llamadas y formularios.",
+        "El SEO local se apoya en la ficha de Google, las reseñas y páginas propias para distintos municipios de la provincia, con especial atención al Aljarafe. En la parte de inteligencia artificial mide cada mes si ChatGPT, Gemini o Copilot citan al negocio y ordena la información de la empresa dentro y fuera de la web. El mantenimiento web incluye actualizaciones, copias de seguridad y reparación de incidencias."
+      ]
+    },
+    {
+      "nombre": "DocSeo",
+      "web": "https://docseo.es/",
+      "direccion": "C/ El Pino de Santa Clara, 1 · 41007 Sevilla",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "Auditoría SEO",
+        "Link building",
+        "Contenidos",
+        "GEO e IA"
+      ],
+      "descripcion": "DocSeo es una agencia SEO de Sevilla dedicada de forma específica al posicionamiento en buscadores. Ofrece auditorías, SEO on page, linkbuilding, contenidos y SEO local, con gestión de fichas de Google Business Profile. Completa su oferta con optimización para respuestas de inteligencia artificial como ChatGPT o Gemini. Trabaja sobre todo con clínicas dentales, veterinarias y de medicina estética, psicólogos, despachos de abogados, escuelas de negocio y hoteles.",
+      "dato": "",
+      "servicios_originales": [
+        "SEO local",
+        "Auditoría SEO",
+        "SEO on page",
+        "Linkbuilding",
+        "Contenido SEO",
+        "GEO"
+      ],
+      "descripcion_ampliada": [
+        "Se define como un equipo de consultores SEO y desarrolladores con sede en Sevilla, y el cliente habla siempre con quien hace el trabajo. Los contratos son trimestrales y renovables, sin permanencias largas, y los informes mensuales se centran en contactos, llamadas, reservas y conversiones. Rechaza prácticas como la compra de enlaces en granjas o redes privadas y la publicación de contenido generado con IA sin revisar.",
+        "Para la visibilidad en inteligencia artificial sigue una metodología en seis fases, que incluye una auditoría de la marca en los modelos de lenguaje, la investigación de prompts, una arquitectura web preparada para la IA, contenido citable, acciones externas y medición continua. En Google Business Profile se ocupa también de la verificación de fichas, las fotos, las reseñas y la recuperación de perfiles suspendidos."
+      ]
+    },
+    {
+      "nombre": "alGenio",
+      "web": "https://www.algenio.com/",
+      "direccion": "Calle Leonardo da Vinci, 18, planta 3ª, módulo 5 · 41092 Sevilla",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "GEO e IA",
+        "Google Ads",
+        "Social Ads",
+        "Redes sociales",
+        "CRO"
+      ],
+      "descripcion": "alGenio es una agencia de marketing digital con sede en Sevilla orientada a la captación mediante buscadores y publicidad. Su servicio de posicionamiento web incluye SEO, GEO y SEO local con presencia en Google Maps. Gestiona además campañas en Google Ads, Meta Ads, Microsoft Advertising y TikTok Ads, junto con consultoría y redes sociales. Trabaja con negocios B2C y B2B, tiendas online, restaurantes, startups y despachos de abogados de España y Europa.",
+      "dato": "Google Partner Premier.",
+      "servicios_originales": [
+        "Posicionamiento SEO",
+        "SEO local y Google Maps",
+        "Google Ads",
+        "Meta Ads",
+        "Consultoría de marketing digital",
+        "Redes sociales"
+      ],
+      "descripcion_ampliada": [
+        "Antes de aceptar un proyecto revisa el hueco de mercado y la propuesta de valor del negocio. Trabaja con un enfoque de performance marketing que mide resultados en ventas, coste por cliente y rentabilidad. Cada cuenta la lleva un especialista según el modelo de negocio, sea ecommerce, local o B2B, y el seguimiento se hace con paneles en tiempo real que completa un informe mensual. No exige permanencia ni inversión mínima.",
+        "En SEO técnico trabaja la arquitectura de datos, el marcado Schema, el enlazado interno y las Core Web Vitals para que buscadores y agentes de IA entiendan cada sitio. Busca nichos rentables a partir de datos de la competencia y de la intención de búsqueda, planifica la expansión internacional y el crecimiento de catálogos y combina el posicionamiento con CRO. Para medir conversiones utiliza etiquetado en servidor y APIs de conversión."
+      ]
+    },
+    {
+      "nombre": "Ekuanime",
+      "web": "https://ekuanime.com/",
+      "direccion": "Calle Hispano Aviación, 11, Aerópolis · 41300 La Rinconada",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Auditoría SEO",
+        "Link building",
+        "GEO e IA",
+        "Redes sociales",
+        "Diseño web"
+      ],
+      "descripcion": "Ekuanime combina consultoría tecnológica y marketing digital desde su oficina en el parque Aerópolis de La Rinconada. En SEO ofrece posicionamiento web, SEO local, auditorías técnicas, link building, WPO y optimización para buscadores con inteligencia artificial. Añade diseño web, comercio electrónico, campañas publicitarias, redes sociales y servicios de automatización con IA. Trabaja con pymes, grandes empresas y startups de sectores como el industrial, el agrícola, el aeronáutico y los servicios.",
+      "dato": "Cuenta también con oficinas en Huelva, Córdoba y Madrid.",
+      "servicios_originales": [
+        "Posicionamiento web",
+        "SEO local",
+        "Auditorías técnicas SEO",
+        "Link building",
+        "Diseño web",
+        "Campañas publicitarias"
+      ],
+      "descripcion_ampliada": [
+        "Sus proyectos siguen cuatro fases, inmersión, estrategia, ejecución y seguimiento, con comunicación continua e informes periódicos. En posicionamiento, el trabajo empieza con una auditoría completa y una hoja de ruta personalizada, y abarca la optimización del código, la velocidad, la arquitectura y el rastreo, además del SEO de contenidos. Parte de la ejecución la realizan partners especialistas bajo su dirección y seguimiento.",
+        "El catálogo de SEO incluye auditorías técnicas de GEO, auditorías de velocidad de carga, cambios de dominio sin pérdida de posicionamiento y desarrollo web accesible. En la parte tecnológica ofrece consultoría, integración de sistemas, implantación del ERP SAGE y plataformas propias de análisis online, canales de venta y formación. Muestra distintivos de partner de Google, Semrush, IONOS y OpenAI, entre otros fabricantes tecnológicos."
+      ]
+    },
+    {
+      "nombre": "Starenlared",
+      "web": "https://www.starenlared.net/",
+      "direccion": "Av. de Menéndez Pelayo, 18, 1ª planta · 41004 Sevilla",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "Link building",
+        "GEO e IA",
+        "Google Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online",
+        "Analítica web",
+        "Email marketing",
+        "Inbound y automatización"
+      ],
+      "descripcion": "Starenlared es una agencia de marketing digital con oficina en la avenida de Menéndez Pelayo de Sevilla. Presta servicios de posicionamiento web SEO y de campañas SEM en Google Ads. Su catálogo incluye diseño de páginas web y tiendas online, mantenimiento, gestión de redes sociales, inbound marketing y email marketing. También ofrece agentes de inteligencia artificial, automatización, posicionamiento en buscadores generativos y soluciones de transformación digital como ERP y CRM.",
+      "dato": "Activa desde 2011, con una segunda oficina en Madrid.",
+      "servicios_originales": [
+        "Posicionamiento SEO",
+        "Google Ads",
+        "Diseño web",
+        "Tiendas online",
+        "Redes sociales",
+        "Inbound marketing"
+      ],
+      "descripcion_ampliada": [
+        "El servicio de posicionamiento empieza con un consultor que estudia las necesidades del cliente y el alcance más adecuado, local, nacional o internacional. Tras acordar la propuesta llegan el estudio de palabras clave, la auditoría del sitio y la optimización on page para escritorio y móvil, junto con la mejora de la velocidad, el enlazado interno, el link building y la ficha de Google Business Profile. Los resultados se recogen en un informe trimestral.",
+        "Para el seguimiento trabaja con Google Analytics, Search Console, Lighthouse, PageSpeed Insights, Semrush y Data Studio, y construye webs en WordPress y tiendas en WooCommerce o PrestaShop. Cuenta con un departamento SEO propio dentro de un equipo de consultores y diseñadores. Está acreditada como Agente Digitalizador del programa Kit Digital y muestra certificaciones de Google Ads y Google Analytics."
+      ]
+    }
+  ]
+}

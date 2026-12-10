@@ -1,0 +1,179 @@
+{
+  "servicio": "seo",
+  "ciudad": "Cuenca",
+  "consultor": "cuenca",
+  "fecha": "2027-01-21",
+  "intro": [
+    "Cuenca tiene pocas agencias especializadas, repartidas entre la capital y municipios como Tarancón, que trabajan con turismo, comercio y pymes.",
+    "Esta lista reúne agencias SEO con oficina en la provincia de Cuenca, con los servicios que ofrece cada una y los datos que publican en su propia web. Al final tienes los criterios que yo usaría para compararlas."
+  ],
+  "agencias": [
+    {
+      "nombre": "FCSEO",
+      "web": "https://fcseo.es/",
+      "direccion": "Calle Cubillo 102, Pol. Ind. Ctra. Motilla · 16004 Cuenca",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "Auditoría SEO",
+        "SEO para ecommerce",
+        "Link building",
+        "GEO e IA",
+        "Google Ads",
+        "Diseño web",
+        "Tiendas online",
+        "CRO",
+        "Branding"
+      ],
+      "descripcion": "FCSEO es la agencia SEO de FC-Networks Diseño y Publicidad, con sede en el polígono de la carretera de Motilla, en Cuenca. Ofrece posicionamiento SEO y GEO, SEO para ecommerce, SEO local y técnico, auditorías, consultoría, link building y migraciones. Lo completa con diseño web, tiendas online, CRO y campañas de Google Ads. Trabaja con tiendas online, fabricantes y empresas de servicios de toda España.",
+      "dato": "Gestiona tiendas online propias desde 2014",
+      "servicios_originales": [
+        "Posicionamiento SEO",
+        "SEO para ecommerce",
+        "Auditoría y consultoría SEO",
+        "Link building",
+        "Diseño web y tiendas online",
+        "Google Ads"
+      ],
+      "descripcion_ampliada": [
+        "Su método empieza con un diagnóstico cerrado que cruza el catálogo con costes, ventas del último año, devoluciones, logística y gasto publicitario, y mide qué parte de la oferta es visible en buscadores e IA. De ahí sale un plan a doce meses con responsables, plazos y contribución esperada de cada acción, ordenado por retorno y esfuerzo. Entre sus indicadores figuran el margen por categoría y el peso de la publicidad en la facturación.",
+        "Su origen está en la web de la carpintería familiar que su fundador empezó a gestionar en 2007, y hacia 2014 comenzó a atender a clientes externos. Hoy reúne a más de treinta personas, con perfiles de dirección de arte, gestión de cuentas, SEO, contenidos y diseño gráfico, y no subcontrata el trabajo. Sus tiendas propias le sirven de laboratorio para probar categorías, feeds y fichas de producto, y muestra el distintivo de Shopify Partners."
+      ]
+    },
+    {
+      "nombre": "Luvi Studio",
+      "web": "https://www.luvistudio.es/",
+      "direccion": "C/ Río San Martín, 2 · 16004 Cuenca",
+      "servicios": [
+        "SEO",
+        "GEO e IA",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online"
+      ],
+      "descripcion": "Luvi Studio es una agencia de diseño web y marketing con oficinas en Cuenca y Madrid. Ofrece posicionamiento SEO y GEO junto con diseño web y ecommerce, publicidad digital, comunicación y redes sociales, automatización con inteligencia artificial y desarrollo a medida. Sus proyectos abarcan arquitectura, bodegas, salud, hostelería, seguridad y administración pública, con ayuntamientos y portales institucionales. Atiende a empresas de toda España.",
+      "dato": "Tiene una segunda oficina en Madrid",
+      "servicios_originales": [
+        "Posicionamiento SEO y GEO",
+        "Diseño web y ecommerce",
+        "Publicidad digital",
+        "Redes sociales",
+        "IA y automatización",
+        "Desarrollo a medida"
+      ],
+      "descripcion_ampliada": [
+        "En Cuenca, el servicio de SEO y GEO parte de un diagnóstico de la visibilidad actual, la demanda local y las oportunidades a escala regional o nacional, y sigue con investigación, plan de prioridades y medición. Trabaja la base técnica y los contenidos a un ritmo asumible para el cliente, y estructura la información y los datos locales para reforzar la presencia tanto en Google como en los sistemas de inteligencia artificial.",
+        "Lo dirige un consultor y programador con más de quince años de experiencia que acompaña personalmente a cada cliente e incorpora profesionales especializados cuando el proyecto lo requiere. Organiza el trabajo en tres fases, escuchar, construir y acompañar, con revisión y mantenimiento tras la entrega. Ofrece un diagnóstico gratuito de la presencia digital, los procesos y los objetivos de cada empresa, y propone un único interlocutor para soluciones conectadas entre sí."
+      ]
+    },
+    {
+      "nombre": "SEOCuenca",
+      "web": "https://seocuenca.es/",
+      "direccion": "Calle Fermín Caballero, 15, 6E · Cuenca",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "Link building",
+        "Diseño web",
+        "CRO"
+      ],
+      "descripcion": "SEOCuenca es una empresa especializada en SEO y marketing online con oficina en Cuenca. Sus servicios comprenden SEO on page, mejora de la respuesta de usuario, link building, SEO local con Google Business Profile y optimización de la conversión. Se dirige a propietarios de tiendas online y páginas web en general, y ofrece reuniones presenciales en su oficina a los clientes de Cuenca capital y de los alrededores.",
+      "dato": "",
+      "servicios_originales": [
+        "SEO on page",
+        "Link building",
+        "SEO local",
+        "Optimización de la conversión"
+      ],
+      "descripcion_ampliada": [
+        "Cada proyecto arranca con un estudio previo, parecido a un plan de marketing tradicional, que define el público objetivo y las palabras clave en las que conviene posicionarse. El trabajo se apoya en tres pilares, contenidos, enlaces y comportamiento del usuario, de modo que los textos se refuerzan con técnicas que mejoran la respuesta del visitante y los enlaces se consiguen en medios relevantes.",
+        "Al analizar la respuesta de usuario tiene en cuenta el CTR, el prestigio de marca, el tiempo de permanencia, el porcentaje de rebote y las visitas recurrentes. En optimización de la conversión corrige primero los fallos de programación y diseño que frenan las ventas y aplica después técnicas de persuasión para aumentar el volumen, el importe y la frecuencia de compra."
+      ]
+    },
+    {
+      "nombre": "De Canto Webs",
+      "web": "https://www.decantowebs.com/",
+      "direccion": "C/ Hurtado de Mendoza, 4, 4ª planta · 16004 Cuenca",
+      "servicios": [
+        "SEO",
+        "Google Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online",
+        "Email marketing",
+        "Branding"
+      ],
+      "descripcion": "De Canto Webs es un estudio de diseño y desarrollo web de Cuenca. Elabora estrategias de SEO y SEM personalizadas y desarrolla webs con un gestor de contenidos propio, además de tiendas online y aplicaciones móviles para iOS y Android. También ofrece diseño gráfico, branding y marketing online con redes sociales, email marketing y contenidos. Su equipo reúne ingenieros y licenciados en Bellas Artes, y trabaja con fundaciones, productores agroalimentarios y turismo.",
+      "dato": "Más de 10 años de experiencia",
+      "servicios_originales": [
+        "Desarrollo web",
+        "Posicionamiento SEO y SEM",
+        "Tiendas online",
+        "Diseño gráfico",
+        "Apps móviles",
+        "Marketing online"
+      ],
+      "descripcion_ampliada": [
+        "Su servicio de posicionamiento combina el SEO orgánico, planteado como una forma de ganar autoridad con el tiempo, con campañas SEM para obtener resultados más rápidos, ambos orientados a atraer tráfico cualificado. Las webs y blogs a medida se construyen sobre MOCHO, el gestor de contenidos desarrollado por el propio estudio, y las tiendas online se diseñan para adaptarse a cualquier dispositivo y vender a cualquier hora.",
+        "Trabaja con un esquema de análisis, propuesta y ejecución y resume su filosofía con el lema Silence & Work. Ayuda a empresas a crecer en internet desde 2012, busca relaciones a largo plazo con sus clientes y mide su trabajo por los resultados que les genera. Para el diseño gráfico y la identidad de marca recurre a una red amplia de diseñadores."
+      ]
+    },
+    {
+      "nombre": "Define Web",
+      "web": "https://www.defineweb.com/",
+      "direccion": "Cuenca",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "Google Ads",
+        "Social Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online"
+      ],
+      "descripcion": "Define Web es una empresa de diseño web de Cuenca. Ofrece posicionamiento web orgánico, SEO local, campañas SEM y análisis y seguimiento de resultados. Diseña y desarrolla páginas web, tiendas online, aplicaciones a medida y páginas de aterrizaje, y se ocupa del mantenimiento, el soporte, la gestión de redes sociales y el correo corporativo. Dirige sus servicios a negocios y profesionales de cualquier sector.",
+      "dato": "En activo desde 2006",
+      "servicios_originales": [
+        "Posicionamiento web",
+        "SEO local",
+        "Campañas SEM",
+        "Diseño y desarrollo web",
+        "Tiendas online",
+        "Redes sociales"
+      ],
+      "descripcion_ampliada": [
+        "El posicionamiento orgánico arranca con un estudio previo de las palabras clave a las que puede aspirar cada proyecto y con la optimización de la web. Cada mes entrega un informe detallado con los resultados obtenidos, las fuentes de tráfico, el porcentaje de rebote y los visitantes únicos. Las campañas de pago se adaptan al sector de cada cliente y se publican en Google Ads y Facebook Ads.",
+        "Además de desarrollos a medida, monta sitios sobre gestores de código abierto como WordPress, Joomla o Drupal. Sus tiendas online incluyen un panel para gestionar clientes, productos y ventas, pagos seguros y descuentos. Antes de presupuestar estudia cada proyecto en detalle y ofrece un estudio personalizado sin compromiso, con un trato directo y orientado a resolver las incidencias con rapidez."
+      ]
+    },
+    {
+      "nombre": "Alquimia",
+      "web": "https://www.alquimiadiseno.es/",
+      "direccion": "Plaza del Espliego, 4 · 16004 Cuenca",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "Google Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online",
+        "Analítica web",
+        "Branding"
+      ],
+      "descripcion": "Alquimia es una agencia estratégica de diseño, tecnología e inteligencia artificial con sede en Cuenca. Dentro de su área de marketing ofrece SEO, SEM, redes sociales, contenidos y captación de contactos. Su actividad principal abarca branding, diseño y desarrollo web, tiendas online, aplicaciones de gestión interna y plataformas institucionales. Trabaja con empresas y marcas, administraciones públicas y organizaciones de cultura y turismo.",
+      "dato": "Más de 20 años de experiencia",
+      "servicios_originales": [
+        "Branding e identidad",
+        "Diseño y desarrollo web",
+        "Tiendas online",
+        "Marketing y SEO",
+        "IA y automatización",
+        "Aplicaciones de gestión"
+      ],
+      "descripcion_ampliada": [
+        "El área de marketing parte de una auditoría de la presencia actual, la web, las redes, el posicionamiento, las campañas y la competencia, y avanza en seis fases hasta la analítica y la optimización. En SEO trabaja la arquitectura de contenidos, páginas de aterrizaje, artículos, SEO local, la ficha de Google Business Profile y páginas geográficas. Las métricas de tráfico, posiciones, contactos o coste por conversión se definen antes de empezar.",
+        "Sus proyectos siguen cuatro fases, estrategia, concepto y diseño, desarrollo y lanzamiento con evolución posterior, con contacto directo con la dirección y los equipos del cliente. Desarrolla software a medida cuando una solución estándar no basta y tiene productos propios como Reserva OK, para venta de entradas y control de acceso, y Ecommerce Business, un CRM para ventas online. Combina el trabajo en remoto con reuniones presenciales."
+      ]
+    }
+  ]
+}

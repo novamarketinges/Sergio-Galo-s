@@ -1,0 +1,177 @@
+{
+  "servicio": "seo",
+  "ciudad": "Badajoz",
+  "consultor": "badajoz",
+  "fecha": "2027-01-05",
+  "intro": [
+    "En la provincia de Badajoz la oferta se reparte entre Badajoz, Mérida y Don Benito, con agencias que trabajan con comercio, agroalimentación y servicios.",
+    "Esta lista reúne agencias SEO con oficina en la provincia de Badajoz, con los servicios que ofrece cada una y los datos que publican en su propia web. Al final tienes los criterios que yo usaría para compararlas."
+  ],
+  "agencias": [
+    {
+      "nombre": "Invéntate",
+      "web": "https://inventate.es/",
+      "direccion": "Av. de Cristóbal Colón, 6, planta 3 · 06005 Badajoz",
+      "servicios": [
+        "SEO",
+        "Google Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online",
+        "Reputación online"
+      ],
+      "descripcion": "Invéntate es una agencia de marketing digital con oficina en Badajoz. Presta posicionamiento web SEO como servicio propio, junto con campañas SEM en Google Ads y marketing online basado en métricas. También diseña páginas web y tiendas online, gestiona redes sociales y cuida la reputación online de sus clientes. Trabaja con empresas y negocios locales, y tramita ayudas a la digitalización como el Kit Digital.",
+      "dato": "En activo desde 2007.",
+      "servicios_originales": [
+        "Posicionamiento web SEO",
+        "SEM y Google Ads",
+        "Diseño de páginas web",
+        "Tiendas online",
+        "Redes sociales"
+      ],
+      "descripcion_ampliada": [
+        "Cada proyecto de posicionamiento empieza con un estudio de la web y del nicho de mercado, un análisis de la competencia y una búsqueda de palabras clave, y continúa con el seguimiento constante de resultados e informes. En la optimización cuida la navegación, los contenidos, el dominio y el servidor y la adaptación a móviles, y evita el contenido duplicado, los tiempos de carga largos y las prácticas de spam.",
+        "Plantea un plan de marketing ajustado a los objetivos de cada cliente, con campañas medibles que se revisan mes a mes. Además del Kit Digital, informa sobre las subvenciones TIC de Extremadura. Declara haber trabajado con más de 300 empresas, y entre los proyectos que muestra hay webs de psicología y de entrenamiento personal."
+      ]
+    },
+    {
+      "nombre": "Bittacora",
+      "web": "https://www.bittacora.com/",
+      "direccion": "Polígono Industrial El Nevero, Complejo La Mar, fase II, nave 15 · 06006 Badajoz",
+      "servicios": [
+        "SEO",
+        "Diseño web",
+        "Tiendas online",
+        "Vídeo y fotografía",
+        "Branding"
+      ],
+      "descripcion": "Bittacora es una empresa de Badajoz que combina diseño, comunicación y desarrollo de software. En marketing digital ofrece posicionamiento y consultoría SEO, estrategias de marketing online y gestión de campañas en Google y Facebook. Desarrolla además páginas web, comercio electrónico, aplicaciones móviles y software de gestión, y presta servicios de identidad corporativa y producción audiovisual. Trabaja con empresas, instituciones públicas y entidades de Extremadura.",
+      "dato": "Equipo de más de 10 profesionales y sistema de calidad certificado por AENOR según ISO 9001.",
+      "servicios_originales": [
+        "Consultoría SEO",
+        "Campañas de publicidad online",
+        "Desarrollo web y comercio electrónico",
+        "Diseño e identidad corporativa",
+        "Software a medida"
+      ],
+      "descripcion_ampliada": [
+        "Programación, creatividad, formación y multimedia son las cuatro áreas en que se organiza, cada una con su propio responsable. En comunicación trabaja también naming, diseño editorial, señalética y packaging, y en formación desarrolla plataformas de e-learning, materiales multimedia educativos y consultoría tecnológica y de innovación, además de gestionar ayudas y subvenciones para sus clientes.",
+        "Ha creado productos propios, entre ellos el gestor de contenidos bPanel, el ERP bPanel SGI3 para pymes, una plataforma de reuniones B2B para eventos y una imprenta digital llamada Flush. Cuenta con el sello de PYME Innovadora y forma parte de BERS Consulteam dentro del programa Activa Industria 4.0. Entre sus clientes hay clínicas y empresas agroalimentarias, turísticas y de transporte."
+      ]
+    },
+    {
+      "nombre": "Creoideas Diseño Web",
+      "web": "https://www.creoideas.com/",
+      "direccion": "Calle Pío Baroja, 7 · 06800 Mérida (Badajoz)",
+      "servicios": [
+        "SEO",
+        "Google Ads",
+        "Social Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online",
+        "Analítica web",
+        "Branding"
+      ],
+      "descripcion": "Creoideas Diseño Web es una agencia con sede en Mérida, en el Centro Empresarial y de Nuevas Tecnologías. Su área de marketing online incluye SEO, campañas en Google Ads y Facebook Ads y gestión de redes sociales. La actividad principal es el diseño de páginas web y tiendas online en WordPress y WooCommerce, con alojamiento, mantenimiento y diseño gráfico. Trabaja con empresas extremeñas y gestiona programas de ayudas como el Kit Digital.",
+      "dato": "Declara más de 11 años de experiencia en diseño web.",
+      "servicios_originales": [
+        "SEO",
+        "Google Ads y Facebook Ads",
+        "Diseño web",
+        "Comercio electrónico",
+        "Mantenimiento web",
+        "Diseño gráfico"
+      ],
+      "descripcion_ampliada": [
+        "Sus paquetes de marketing online combinan análisis de la competencia, estudio de palabras clave, un informe de consultoría y SEO on page de títulos, descripciones y URL. Trabaja con Google Analytics, Search Console, el perfil de empresa en Google y Bing Webmaster Tools, y permite pasar del SEO a planes que suman campañas de pago y redes sociales.",
+        "Cada web arranca con la idea del cliente, webs de referencia y contenidos básicos, y el mantenimiento se contrata en bonos de horas de soporte sin caducidad. Además de WooCommerce, desarrolla tiendas en PrestaShop y Magento, aplicaciones móviles para Android e iPhone y forma a los clientes para gestionar su web. Ha trabajado para consultorías, abogados, alojamientos rurales, productores agroalimentarios y ayuntamientos."
+      ]
+    },
+    {
+      "nombre": "MundoWeb PRODUCCIONES",
+      "web": "https://mundowebproducciones.com/",
+      "direccion": "C/ Juan Carlos I, 16, local bajo B · 06200 Almendralejo (Badajoz)",
+      "servicios": [
+        "SEO",
+        "Link building",
+        "Contenidos",
+        "Google Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Email marketing",
+        "Vídeo y fotografía",
+        "Branding"
+      ],
+      "descripcion": "MundoWeb PRODUCCIONES es una agencia de marketing digital con oficina en Almendralejo. Ofrece posicionamiento SEO y SEM dentro de su área de marketing y ventas, que incluye redes sociales, email marketing, copywriting y embudos de venta. Añade diseño gráfico y web, tiendas virtuales, producción audiovisual, cobertura de eventos y soluciones de inteligencia artificial. Trabaja con empresas, autónomos e instituciones, y participa en programas como el Kit Digital.",
+      "dato": "",
+      "servicios_originales": [
+        "Posicionamiento SEO y SEM",
+        "Diseño web y tiendas virtuales",
+        "Redes sociales",
+        "Videomarketing",
+        "Agentes de IA"
+      ],
+      "descripcion_ampliada": [
+        "En posicionamiento orgánico realiza análisis de la competencia, estudio de palabras clave, optimización de la web, creación de contenidos de calidad y link building. En SEM gestiona y optimiza campañas y presupuestos en las principales plataformas publicitarias, y recomienda combinar ambos canales adaptándose al presupuesto de cada empresa. Como punto de partida ofrece una auditoría gratuita.",
+        "No trabaja con paquetes cerrados ni contratos de permanencia, y ajusta cada presupuesto a lo que necesita el cliente. Su área audiovisual abarca videomarketing, fotografía, sonido, streaming y recorridos 360º para ferias, eventos y congresos, y en tecnología suma ciberseguridad y copias de seguridad. También imparte formación en marketing digital y tramita el programa Kit Consulting."
+      ]
+    },
+    {
+      "nombre": "Batatech",
+      "web": "https://batatech.es/",
+      "direccion": "C/ Portillo, 15 · 06380 Jerez de los Caballeros (Badajoz)",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Google Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online",
+        "Branding"
+      ],
+      "descripcion": "Batatech es una empresa de soluciones digitales con domicilio en Jerez de los Caballeros que gestiona proyectos para toda España desde Extremadura. En SEO trabaja el posicionamiento local, el SEO técnico, los contenidos y el perfil de empresa en Google. Desarrolla además páginas web, tiendas online, aplicaciones móviles, diseño gráfico y automatizaciones de procesos. Se dirige a autónomos, pymes, comercios locales, asociaciones y administraciones públicas.",
+      "dato": "Muestra el sello de empresa emergente certificada por ENISA.",
+      "servicios_originales": [
+        "SEO local y técnico",
+        "Páginas web y tiendas online",
+        "Apps a medida",
+        "Diseño gráfico",
+        "Automatización"
+      ],
+      "descripcion_ampliada": [
+        "Se presenta como el equipo digital de sus clientes más que como una agencia, sin plantillas ni bots y con acompañamiento después de la entrega. Lo fundaron dos socios que se reparten estrategia y administración, y la plantilla incluye atención al cliente, gestión de proyectos, desarrollo de apps y dos especialistas en diseño web y SEO. La primera consulta es gratuita.",
+        "Diseña las webs a medida para móvil, tablet y ordenador, con integraciones de WhatsApp, reservas, tienda online, carta digital o sistema de citas. En automatización trabaja formularios, captación de contactos, citas e integración de herramientas, y ha desarrollado Nexa, una herramienta para organizar procesos de negocio. Gestiona además redes sociales, anuncios en redes y campañas SEM."
+      ]
+    },
+    {
+      "nombre": "Cloudboss",
+      "web": "https://cloudboss.es/",
+      "direccion": "Badajoz",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Google Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Branding"
+      ],
+      "descripcion": "Cloudboss es una agencia de marketing digital con base en Badajoz. Sitúa el posicionamiento SEO y Google Ads dentro de su área de visibilidad y captación. Ofrece también diseño web, mantenimiento de WordPress, branding, gestión de redes sociales, contenidos UGC y soluciones de inteligencia artificial y automatización. Trabaja con proyectos de toda España, entre ellos restaurantes, clínicas, hoteles, despachos de abogados y comercios.",
+      "dato": "",
+      "servicios_originales": [
+        "Posicionamiento SEO",
+        "Google Ads",
+        "Diseño web",
+        "Mantenimiento WordPress",
+        "IA y automatización",
+        "Redes sociales"
+      ],
+      "descripcion_ampliada": [
+        "Antes de posicionar analiza qué vende el negocio, a quién y dónde, y después realiza una auditoría de rastreo, indexación, arquitectura, páginas de servicio y medición que también puede contratarse por separado. Ordena las tareas por impacto, esfuerzo y dependencia, y entrega una hoja de ruta, un registro del trabajo y un seguimiento de lo realizado.",
+        "Divide el SEO en cuatro niveles, que son SEO inicial, SEO local con el perfil de empresa en Google, SEO de crecimiento y SEO avanzado para competir a nivel nacional. Su método general se resume en entender, priorizar, construir y comprobar, con responsabilidades y revisiones acordadas por escrito. Declara que no presenta como garantizadas las posiciones en Google ni los resultados en inteligencia artificial."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "servicio": "seo",
+  "ciudad": "Teruel",
+  "consultor": "teruel",
+  "fecha": "2027-01-22",
+  "intro": [
+    "Teruel es una de las provincias con menos agencias especializadas, repartidas entre la capital y Alcañiz, que trabajan con turismo, agroalimentación y pymes.",
+    "Esta lista reúne agencias SEO con oficina en la provincia de Teruel, con los servicios que ofrece cada una y los datos que publican en su propia web. Al final tienes los criterios que yo usaría para compararlas."
+  ],
+  "agencias": [
+    {
+      "nombre": "Raza Emprendedora",
+      "web": "https://razaemprendedora.com/",
+      "direccion": "Calle Salvador, 11 · Teruel",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Auditoría SEO",
+        "Link building",
+        "Contenidos",
+        "GEO e IA",
+        "Google Ads",
+        "Social Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online",
+        "Analítica web",
+        "Email marketing",
+        "Branding"
+      ],
+      "descripcion": "Raza Emprendedora es una agencia y consultora digital de Teruel especializada en estrategia digital para todo tipo de negocios. En SEO ofrece consultoría, auditoría, SEO técnico, SEO de contenidos, SEO local, link building y migraciones, y lo complementa con servicios de GEO. También realiza diseño web, redes sociales, campañas en Google Ads y social ads, email marketing, analítica y consultoría de ecommerce y de negocio. Trabaja con clínicas, centros de formación, pymes, comercios y profesionales.",
+      "dato": "",
+      "servicios_originales": [
+        "Consultoría y auditoría SEO",
+        "SEO local",
+        "GEO",
+        "Diseño web",
+        "Google Ads y Social Ads",
+        "Ecommerce"
+      ],
+      "descripcion_ampliada": [
+        "La consultoría SEO empieza valorando si el proyecto puede ser rentable. Después audita la web, con errores técnicos, velocidad, contenidos, palabras clave, experiencia de usuario y proceso de compra, analiza a la competencia y define una estrategia a corto, medio y largo plazo. Cada servicio de SEO puede contratarse por separado, y en la parte técnica revisa también canibalizaciones, contenido duplicado y enlazado interno.",
+        "En GEO ofrece auditorías, estrategia, contenidos optimizados para IA, autoridad de marca en estos sistemas y seguimiento, tanto para negocios digitales como físicos. Cuenta con un equipo creativo de diseñadores, fotógrafos y videógrafos que produce logotipos, fotografía y vídeo, y desarrolla herramientas de ecommerce, ERP y CRM cuando un proyecto lo necesita. La primera consulta es gratuita y se celebra por videollamada."
+      ]
+    },
+    {
+      "nombre": "TurolenSEO",
+      "web": "https://turolenseo.es/",
+      "direccion": "Av. de Sagunto, 116 · 44002 Teruel",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Auditoría SEO",
+        "SEO para ecommerce",
+        "SEO internacional",
+        "Link building",
+        "Contenidos",
+        "Diseño web",
+        "Analítica web"
+      ],
+      "descripcion": "TurolenSEO es el proyecto de un consultor SEO freelance con base en Teruel. Sus servicios incluyen estudio de palabras clave, SEO on page y off page, auditoría, SEO local, SEO técnico, SEO para tiendas online, SEO internacional, optimización de la velocidad y marketing de contenidos. También desarrolla y mantiene páginas web y tiendas online. Se dirige a pequeñas y medianas empresas, entre ellas negocios locales de Teruel, Monreal, Calamocha y Alcañiz.",
+      "dato": "Consultoría unipersonal de Federico Chulilla.",
+      "servicios_originales": [
+        "Auditoría SEO",
+        "SEO local",
+        "SEO técnico",
+        "SEO para tiendas online",
+        "Marketing de contenidos",
+        "Diseño web"
+      ],
+      "descripcion_ampliada": [
+        "La auditoría que propone compara la web con la competencia, se centra en la parte técnica, el contenido y los enlaces, y termina en una lista de tareas priorizadas por fases y urgencia. Además, revisa penalizaciones, trabaja la arquitectura de la información, resuelve problemas de rastreo e indexación y cruza el estudio de palabras clave con los objetivos de cada negocio, con analítica web para medir la evolución.",
+        "Antes de establecerse por su cuenta trabajó en nuevas tecnologías y marketing online en varias empresas, y hoy combina la programación con la consultoría. Desde el inicio asesora sobre la estrategia y la escalabilidad de cada proyecto, trabaja sin contratos de permanencia y ofrece contacto telefónico directo, sin tickets. El primer paso es una auditoría gratuita, tras la cual propone un plan de crecimiento a los proyectos con margen de mejora."
+      ]
+    },
+    {
+      "nombre": "Seocrotica",
+      "web": "https://seocrotica.com/",
+      "direccion": "C.E. Galileo, Calle los Enebros, 74 · 44002 Teruel",
+      "servicios": [
+        "SEO",
+        "SEO técnico",
+        "Auditoría SEO",
+        "SEO internacional",
+        "Link building",
+        "Contenidos",
+        "Analítica web",
+        "CRO",
+        "Reputación online"
+      ],
+      "descripcion": "Seocrotica es una consultoría estratégica digital con domicilio en la provincia de Teruel que no se define como agencia de marketing. Trabaja con una metodología basada en datos y centrada en tráfico, conversión y rentabilidad. Su servicio de SEO cubre optimización técnica, enfoque transaccional y contenido útil, y se completa con CRO, orientado al análisis de la conversión, y con analítica, dedicada a la recogida y configuración de datos. Ofrece acompañamiento estratégico continuado a sus clientes.",
+      "dato": "",
+      "servicios_originales": [
+        "SEO",
+        "CRO",
+        "Analítica digital",
+        "Consultoría estratégica"
+      ],
+      "descripcion_ampliada": [
+        "Dentro del SEO realiza auditorías técnicas y de negocio, migraciones, estrategias de enlaces, SEO internacional y local, SEO para frameworks de JavaScript, gestión de la reputación online, copywriting y formación in company. Trabaja con herramientas como Google Analytics, Tag Manager, Microsoft Clarity, Looker Studio, Ahrefs, Search Console y Screaming Frog, y cruza estos datos para entender por qué los visitantes no compran y eligen a la competencia.",
+        "Su enfoque se apoya en la eficiencia, entendida como alcanzar los objetivos con los menores recursos posibles, y en detectar los problemas técnicos y de negocio que estancan el tráfico o las ventas. En la fase inicial pide al cliente un conocimiento detallado de su proyecto y su mercado, le implica durante todo el proceso y le informa de las acciones realizadas. Tiene páginas de servicio para Teruel, Zaragoza, Huesca y Lleida."
+      ]
+    }
+  ]
+}

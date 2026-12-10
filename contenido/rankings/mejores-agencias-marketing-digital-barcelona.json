@@ -1,0 +1,210 @@
+{
+  "servicio": "marketing-digital",
+  "ciudad": "Barcelona",
+  "fecha": "2026-12-10",
+  "patrocinador": "nova-marketing",
+  "intro": [
+    "En Barcelona hay agencias de marketing digital para casi cualquier necesidad. Algunas están especializadas en inbound y HubSpot, otras en empresas industriales y otras cubren todos los canales para grandes marcas. Esa variedad es buena, pero obliga a filtrar antes de pedir presupuestos.",
+    "Esta lista reúne agencias de marketing digital con oficina en Barcelona, con los servicios que ofrece cada una y los datos que publican en su propia web. Al final tienes los criterios para compararlas."
+  ],
+  "agencias": [
+    {
+      "nombre": "Cyberclick",
+      "web": "https://www.cyberclick.es/",
+      "direccion": "World Trade Center, Edificio Norte · 08039 Barcelona",
+      "servicios": [
+        "SEO técnico",
+        "GEO e IA",
+        "Social Ads",
+        "Analítica web",
+        "CRO",
+        "Email marketing",
+        "Inbound y automatización"
+      ],
+      "descripcion": "Agencia de marketing digital, ventas e inteligencia artificial que agrupa sus servicios en contenido, datos, tecnología, medios y asesoría digital. Ofrece inbound marketing, paid media, Social Ads, email marketing, analítica y CRO. Muestra casos de marcas de alimentación, retail, educación y turismo, y tiene oficinas en Barcelona y Madrid.",
+      "dato": "HubSpot Elite Partner y Google Premier Partner 2026",
+      "servicios_originales": [
+        "Inbound marketing",
+        "Paid media",
+        "Social Ads",
+        "Email marketing",
+        "Data analytics",
+        "CRO"
+      ],
+      "descripcion_ampliada": [
+        "Integrada en el grupo europeo Siloy, la agencia nació hace más de 25 años y trabaja con dos metodologías propias. People-Led Marketing busca hacer crecer las marcas ante los cambios en su relación con el consumidor, y Funnel Advertising da la vuelta al embudo de conversión para optimizar la inversión desde el inicio de las campañas. Se presenta como la primera agencia partner de HubSpot en España, plataforma con la que trabaja desde 2012.",
+        "En buscadores centra su oferta en el GEO, con el objetivo de que ChatGPT, Gemini, Claude o Perplexity citen a la marca como fuente fiable. El servicio empieza con una auditoría de visibilidad en IA y sigue con un mapa de territorios temáticos, revisión técnica de rastreo, indexación y datos estructurados, contenidos citables, PR digital y seguimiento de prompts. También publica estudios y ebooks sobre marketing e inteligencia artificial."
+      ]
+    },
+    {
+      "nombre": "InboundCycle",
+      "web": "https://www.inboundcycle.com/",
+      "direccion": "Calle de Badajoz, 32 · 08005 Barcelona",
+      "servicios": [
+        "SEO",
+        "GEO e IA",
+        "Inbound y automatización"
+      ],
+      "descripcion": "Agencia de marketing digital y ventas centrada en inbound marketing, Account Based Marketing, automatización e implementación de HubSpot. También trabaja la visibilidad en buscadores con IA y hace auditorías de marketing y ventas. Atiende a empresas de todos los sectores que quieren generar oportunidades comerciales con contenido y CRM.",
+      "dato": "HubSpot Diamond Partner, con oficinas en Chile, Brasil y México",
+      "servicios_originales": [
+        "Inbound marketing",
+        "Account Based Marketing",
+        "GEO",
+        "Marketing automation",
+        "HubSpot"
+      ],
+      "descripcion_ampliada": [
+        "Nació en 2011 y se presenta como la primera agencia de inbound marketing de España y Latinoamérica. Cuenta con más de 50 especialistas en plantilla, apoyados por una red de colaboradores externos, y apuesta por el trabajo en remoto desde sus inicios. Trabaja con empresas B2B y B2C de software y SaaS, servicios profesionales, industria y salud, y organiza el evento Inbound Leaders y el grupo de usuarios de HubSpot en Barcelona.",
+        "Su servicio de GEO trabaja a la vez el SEO y la presencia en ChatGPT, Claude, Gemini, Perplexity, Copilot y las respuestas de IA de Google. Arranca con una auditoría de 335 métricas en 12 dimensiones y un plan de acciones priorizado, mejora contenidos, datos estructurados y señales de autoría y busca enlaces y menciones en medios del sector. El seguimiento incluye informes periódicos sobre las menciones y su sentimiento."
+      ]
+    },
+    {
+      "nombre": "Good Rebels",
+      "web": "https://www.goodrebels.com/es/",
+      "direccion": "C/ de Roger de Llúria, 125 · 08037 Barcelona",
+      "servicios": [
+        "SEO",
+        "Contenidos",
+        "Google Ads",
+        "Social Ads",
+        "Redes sociales",
+        "Analítica web",
+        "CRO",
+        "Amazon y marketplaces"
+      ],
+      "descripcion": "Agencia digital que cubre estrategia e investigación, diseño de experiencia, social media, medios de performance, datos y reputación. Trabaja con la dirección de las empresas en procesos de transformación y crecimiento a través de canales digitales. Está orientada a grandes marcas y tiene oficinas en varias ciudades de España, Reino Unido y México.",
+      "dato": "Oficinas en Barcelona, Madrid, Bilbao, Brighton y Ciudad de México",
+      "servicios_originales": [
+        "Estrategia e investigación",
+        "Experiencia y diseño",
+        "Social media",
+        "Performance y medios",
+        "Datos y analítica"
+      ],
+      "descripcion_ampliada": [
+        "Más de cien profesionales forman la agencia, y su división Good Rebels Creative recoge el legado de Territorio Creativo. El grupo se organiza en marcas especializadas, como Muskae para diseño estratégico y producto digital, Kuantik para soluciones de crecimiento con IA, Aukera para analítica y visualización de datos y Nordia para estrategia de medios. Publica whitepapers y el pódcast Rebel Intel, dedicado a la inteligencia artificial.",
+        "El SEO lo lleva estudio34, su unidad de SEO, SEM y CRO, que coordina el posicionamiento orgánico y de pago en búsquedas web, shopping, imágenes, voz y local, con creación de contenidos y trabajo de popularidad. Desde esa misma área gestiona paid social, compra programática, automatización, presencia en marketplaces como Amazon y analítica con profesionales certificados en Google Analytics, apoyándose en metodología propia y herramientas con IA."
+      ]
+    },
+    {
+      "nombre": "Jevnet",
+      "web": "https://www.jevnet.es/",
+      "direccion": "C. Zamora, 45-47 · 08005 Barcelona",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "SEO internacional",
+        "Link building",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online",
+        "CRO",
+        "Email marketing",
+        "Inbound y automatización",
+        "Branding"
+      ],
+      "descripcion": "Agencia de marketing digital que organiza sus servicios en estrategia, tecnología, datos y creatividad. Ofrece SEO, paid media, social media, email marketing, CRM y automatización y diseño web. Publica casos de clientes de sectores como alimentación, transporte e industria.",
+      "dato": "Google Partner, con oficina también en Madrid",
+      "servicios_originales": [
+        "SEO",
+        "Paid media",
+        "Social media",
+        "Email marketing",
+        "CRM y automatización",
+        "Diseño web"
+      ],
+      "descripcion_ampliada": [
+        "Aplica una metodología ágil en seis fases, que van de la planificación y el diseño al desarrollo, las pruebas, el despliegue y la revisión. Trabaja en ciclos cortos con entregas programadas y revisa los resultados de forma continua para ajustar las acciones. Se presenta como un socio digital que quiere implicarse en el negocio del cliente desde dentro, y suma servicios de UX/UI, CRO, branding, influencers y contenido UGC.",
+        "Cada proyecto de posicionamiento arranca con una auditoría que detecta errores, oportunidades y prioridades. Después trabaja el SEO técnico (velocidad, estructura e indexación), la optimización on-page, un calendario anual de contenidos y el link building. Ofrece también SEO local para Google Maps, SEO internacional con estrategia por mercado, optimización de categorías y fichas de producto en tiendas online y mejoras específicas para WordPress, Shopify o Magento."
+      ]
+    },
+    {
+      "nombre": "optimoclick",
+      "web": "https://www.optimoclick.com/",
+      "direccion": "Pere IV, 51 · 08018 Barcelona",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Auditoría SEO",
+        "Link building",
+        "GEO e IA",
+        "Google Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Analítica web",
+        "Branding"
+      ],
+      "descripcion": "Agencia de marketing digital con oficina en la calle Pere IV. Ofrece consultoría y estrategia digital, SEO y GEO, publicidad en Google y redes sociales, gestión de redes, branding y desarrollo web. Publica casos de clientes de salud, movilidad, retail y servicios.",
+      "dato": "",
+      "servicios_originales": [
+        "Estrategia digital",
+        "Posicionamiento y visibilidad",
+        "Publicidad digital",
+        "Redes sociales",
+        "Branding y diseño"
+      ],
+      "descripcion_ampliada": [
+        "Trabaja en Barcelona desde 2008 y su equipo combina estrategia, creatividad, contenido, datos, analítica e inteligencia artificial aplicada, con un IA Lab interno para probar nuevas soluciones. Resume su enfoque en pensar antes de activar, priorizar antes de invertir y optimizar de forma continua. Atiende desde startups hasta multinacionales, ofrece una consultoría inicial sin compromiso y tiene una línea específica de captación de leads B2B.",
+        "La auditoría técnica es el punto de partida de su trabajo SEO, centrado en corregir problemas de rastreo, indexación y rendimiento. Cubre también SEO local para negocios con uno o varios centros, link building, palabras clave long tail, SEO en vídeo y ASO para apps. Su área de GEO trabaja arquitectura semántica, entidades, contenidos pensados para la IA y medición de la visibilidad en motores generativos."
+      ]
+    },
+    {
+      "nombre": "Mediaclick",
+      "web": "https://www.mediaclick.es/",
+      "direccion": "Carrer Aribau, 240 · 08006 Barcelona",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Link building",
+        "Redes sociales",
+        "Diseño web",
+        "Email marketing"
+      ],
+      "descripcion": "Agencia de marketing digital con oficina en la calle Aribau. Ofrece publicidad digital, SEO, redes sociales, email marketing y desarrollo web. Trabaja con empresas B2B, B2C, ecommerce y negocios locales.",
+      "dato": "En activo desde 2008, con segunda oficina en Sant Cugat del Vallès",
+      "servicios_originales": [
+        "Publicidad digital",
+        "Desarrollo web",
+        "Redes sociales",
+        "SEO",
+        "Email marketing"
+      ],
+      "descripcion_ampliada": [
+        "Se define como agencia boutique y organiza su trabajo en tres soluciones: estrategia para detectar oportunidades, consultoría para definir un plan de marketing a medida y gestión para ejecutarlo con un equipo sénior. Antes de hacer una propuesta dedica tiempo a conocer la marca, su público y sus retos. Reúne perfiles de producción, diseño, programación, SEO, redes sociales, publicidad y contenidos.",
+        "Plantea el SEO como un trabajo continuo que empieza con una auditoría integral de aspectos técnicos y semánticos, autoridad del dominio y competencia. A partir de ahí combina SEO técnico, estudio de palabras clave por página, contenidos para el blog, optimización on-page y link building. Para negocios locales crea y optimiza la ficha de Google Business Profile, activa estrategias de reseñas y trabaja enlaces geolocalizados orientados a Google Maps."
+      ]
+    },
+    {
+      "nombre": "nothingAD",
+      "web": "https://nothingad.com/",
+      "direccion": "Ronda Universitat, 12 · Barcelona",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "GEO e IA",
+        "Google Ads",
+        "Analítica web",
+        "Inbound y automatización"
+      ],
+      "descripcion": "Agencia de marketing orientada a empresas B2B e industriales. Ofrece estrategia y consultoría, marketing industrial, inbound marketing B2B, SEO, SEM y automatización con CRM, y aplica inteligencia artificial a sus procesos. Tiene oficinas en Barcelona, Madrid y Navarra.",
+      "dato": "Oficinas en Barcelona, Madrid y Navarra",
+      "servicios_originales": [
+        "Estrategia B2B",
+        "Marketing industrial",
+        "Inbound marketing B2B",
+        "SEO",
+        "SEM",
+        "CRM y automatización"
+      ],
+      "descripcion_ampliada": [
+        "Fundada en 2007 como agencia digital, hoy se define como consultora de marketing B2B industrial. Trabaja con su marco BRIDGE, de seis fases que van del briefing y el reconocimiento a la integración, el despliegue, la gestión y el empoderamiento. Sus especialistas en SEO, SEM, automatización, CRM, analítica y contenidos se coordinan con el equipo interno del cliente, y ha desarrollado nADIA, una suite propia de IA para marketing B2B.",
+        "Para el posicionamiento orgánico ofrece una auditoría gratuita de arquitectura, rastreo, contenidos, autoridad, rendimiento, datos estructurados y presencia en buscadores con IA. Después trabaja el SEO técnico, los contenidos y landings según lo que busca el comprador, el enlazado y la autoridad externa, el SEO local por país o ubicación y la visibilidad en LLMs. Mide tráfico, leads y conversiones y ajusta la estrategia con esos datos."
+      ]
+    }
+  ]
+}

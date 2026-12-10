@@ -1,0 +1,118 @@
+{
+  "servicio": "seo",
+  "ciudad": "Tarragona",
+  "consultor": "tarragona",
+  "fecha": "2026-12-26",
+  "intro": [
+    "En la provincia de Tarragona la oferta se reparte entre Tarragona y Reus, con agencias que trabajan con turismo, industria, comercio y servicios.",
+    "Esta lista reúne agencias SEO con oficina en la provincia de Tarragona, con los servicios que ofrece cada una y los datos que publican en su propia web. Al final tienes los criterios que yo usaría para compararlas."
+  ],
+  "agencias": [
+    {
+      "nombre": "SEOAuditoria",
+      "web": "https://seoauditoria.com/",
+      "direccion": "Reus (Tarragona)",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "Auditoría SEO",
+        "Link building",
+        "Contenidos",
+        "GEO e IA",
+        "Google Ads",
+        "Diseño web",
+        "Analítica web",
+        "CRO"
+      ],
+      "descripcion": "SEOAuditoria es una agencia de marketing digital con sede en Reus que combina SEO, Google Ads, diseño web, CRO y automatizaciones con inteligencia artificial. Su área de posicionamiento incluye consultoría y auditoría SEO, SEO local, linkbuilding, redacción de contenidos y optimización para motores generativos. Trabaja con empresas de Reus, Tarragona y el Camp de Tarragona, y también gestiona proyectos en remoto para negocios de toda España, entre ellos tiendas online y negocios locales.",
+      "dato": "Proyecto dirigido por Miguel Ángel Pérez, con más de siete años de experiencia.",
+      "servicios_originales": [
+        "Posicionamiento web",
+        "SEO local",
+        "Auditoría SEO",
+        "Linkbuilding",
+        "Google Ads",
+        "Diseño web"
+      ],
+      "descripcion_ampliada": [
+        "La estrategia, el análisis y el seguimiento los lleva directamente su director, que recurre a colaboradores especializados para tareas concretas en lugar de añadir capas de intermediación. El trabajo sigue cuatro fases: análisis del negocio, los datos y la competencia, priorización de acciones por impacto, esfuerzo, riesgo y dependencias, implementación del plan y, por último, medición para decidir dónde conviene seguir invirtiendo.",
+        "La auditoría SEO se entrega con un diagnóstico completo del sitio, un informe detallado y un plan de acción. Para el análisis y la medición emplea Google Search Console, GA4, Google Tag Manager, Looker Studio, Semrush y Screaming Frog. En diseño web trabaja con WordPress y Elementor, y entre los proyectos que ha gestionado figuran negocios locales, tiendas online, proyectos de salud y plataformas de viajes."
+      ]
+    },
+    {
+      "nombre": "CREATIVAT",
+      "web": "https://www.creativat.com/",
+      "direccion": "Torredembarra (Tarragona)",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "GEO e IA",
+        "Google Ads",
+        "Diseño web"
+      ],
+      "descripcion": "CREATIVAT es una agencia de marketing digital de Torredembarra que articula su oferta en torno a SEO, SEM e inteligencia artificial. Presta servicios de posicionamiento web, campañas de Google Ads, visibilidad en asistentes de IA y anuncios en ChatGPT. También diseña páginas web, mantiene sitios en WordPress y asesora en transformación digital. Trabaja con tiendas online y empresas de servicios, y ofrece un servicio de marca blanca para otras agencias de diseño y marketing.",
+      "dato": "",
+      "servicios_originales": [
+        "SEO",
+        "GEO y posicionamiento en IA",
+        "Google Ads",
+        "Diseño web",
+        "Mantenimiento WordPress",
+        "Transformación digital"
+      ],
+      "descripcion_ampliada": [
+        "Su método se resume en tres fases: entender el negocio, sus clientes, objetivos y competencia, trazar una estrategia con las herramientas adecuadas y medir los resultados para reforzar lo que funciona. En posicionamiento, el servicio arranca con una auditoría de la web, el sector y la competencia, sigue con un plan a medida y continúa con mejoras técnicas, optimización de páginas y contenidos nuevos.",
+        "El trabajo de SEO abarca estudio de palabras clave e intención de búsqueda, arquitectura web, enlazado interno, rendimiento y optimización para búsquedas locales y Google Business Profile. En GEO trabaja contenidos, autoridad y presencia digital para que la empresa aparezca en ChatGPT, Gemini o Perplexity. Atiende a empresas de Tarragona, Barcelona y el resto de España, y puede intervenir en webs creadas por otros proveedores."
+      ]
+    },
+    {
+      "nombre": "Sincronía Agency",
+      "web": "https://sincronia.agency/",
+      "direccion": "Carrer del Pisuerga, 32 · 43882 Segur de Calafell",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Auditoría SEO",
+        "Diseño web",
+        "CRO"
+      ],
+      "descripcion": "Sincronía Agency es una agencia técnica de Segur de Calafell que diseña y desarrolla páginas web y aplicaciones web a medida. Su servicio de SEO se organiza en planes de alcance local, provincial y competitivo. Además ofrece desarrollo y mantenimiento en WordPress, hosting especializado y productos de software propios, como un chat en vivo y un CRM. Trabaja con negocios de la provincia de Tarragona y del resto de España.",
+      "dato": "Fundada en 2017.",
+      "servicios_originales": [
+        "SEO local y provincial",
+        "Desarrollo web a medida",
+        "Desarrollo WordPress",
+        "Aplicaciones web",
+        "Hosting WordPress",
+        "Mantenimiento web"
+      ],
+      "descripcion_ampliada": [
+        "Los proyectos se planifican en sprints de una o dos semanas con entregas parciales revisables, y el presupuesto y el plazo se confirman por escrito antes de empezar. El SEO on-page se incorpora desde el inicio del desarrollo, con atención a las Core Web Vitals. En mantenimiento prueba las actualizaciones en un entorno de staging, hace copias de seguridad y monitoriza las webs de forma continua.",
+        "El posicionamiento empieza con una auditoría técnica de una o dos semanas que revisa rastreo, indexación, velocidad, datos estructurados y canibalizaciones. Sigue con un estudio de palabras clave por servicio y municipio, optimización on-page y de la ficha de Google, calendario de contenidos y enlaces locales desde directorios, medios y blogs sectoriales. Los planes más amplios añaden páginas por municipio, CRO y reuniones de seguimiento más frecuentes."
+      ]
+    },
+    {
+      "nombre": "Crea tu Sitio Web",
+      "web": "https://creatusitioweb.es/",
+      "direccion": "Plaça Santa Anna, 1 · Bellvei (Tarragona)",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "Google Ads",
+        "Diseño web",
+        "Tiendas online"
+      ],
+      "descripcion": "Crea tu Sitio Web es una agencia de diseño web y marketing digital con oficina en Bellvei. Crea páginas web y tiendas online sobre gestores como WordPress, Joomla, Drupal o PrestaShop, adaptadas a móviles. En posicionamiento trabaja estrategias de SEO orgánico y SEO local, y gestiona campañas de Google para SEM. Completa su oferta con planes mensuales de mantenimiento, alojamiento web y un análisis SEO gratuito de la web del cliente.",
+      "dato": "Declara más de 13 años de experiencia.",
+      "servicios_originales": [
+        "Diseño web",
+        "Tiendas online",
+        "SEO orgánico",
+        "SEO local",
+        "Campañas de Google Ads",
+        "Mantenimiento y alojamiento web"
+      ]
+    }
+  ]
+}

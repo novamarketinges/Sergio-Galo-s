@@ -1,0 +1,149 @@
+{
+  "servicio": "seo",
+  "ciudad": "Navarra",
+  "consultor": "navarra",
+  "fecha": "2026-12-25",
+  "intro": [
+    "En Navarra la mayoría de agencias están en Pamplona y su comarca, y trabajan con pymes, industria agroalimentaria y empresas de servicios de la comunidad.",
+    "Esta lista reúne agencias SEO con oficina en Navarra, con los servicios que ofrece cada una y los datos que publican en su propia web. Al final tienes los criterios que yo usaría para compararlas."
+  ],
+  "agencias": [
+    {
+      "nombre": "TTANDEM",
+      "web": "https://www.ttandem.com/",
+      "direccion": "Calle Madres de la Plaza de Mayo 44, 2º, oficina 2 · 31013 Artica",
+      "servicios": [
+        "SEO",
+        "Contenidos",
+        "Diseño web",
+        "Tiendas online",
+        "Analítica web",
+        "CRO",
+        "Email marketing",
+        "Inbound y automatización"
+      ],
+      "descripcion": "TTANDEM es una agencia de marketing digital y diseño web situada en Artica, junto a Pamplona. En SEO realiza auditorías y ejecuta estrategias de posicionamiento web, y cuenta con un perfil de analista de SEO y publicidad en su equipo. También ofrece estrategia digital, inbound marketing, marketing de contenidos, automatización, analítica, comercio electrónico y desarrollo de proyectos digitales. Trabaja con negocios B2B y B2C de distintos sectores y tamaños.",
+      "dato": "Más de 25 años de trayectoria",
+      "servicios_originales": [
+        "Posicionamiento web SEO",
+        "Inbound marketing",
+        "Diseño web",
+        "Marketing de contenidos",
+        "Analítica web",
+        "Comercio electrónico"
+      ],
+      "descripcion_ampliada": [
+        "Sus socios fundadores, Patxi Fontalba y Raúl Arana, organizan el equipo según un modelo de holocracia, con círculos de trabajo dedicados a tecnología, marketing y ventas, estrategia, experiencia de usuario y conversión, y administración. Cada proyecto pasa por cinco fases realizadas dentro de la propia agencia: análisis del negocio y su audiencia, definición de estrategia y KPI, implementación, amplificación de la visibilidad y optimización continua.",
+        "Dentro del posicionamiento incluye trabajo de arquitectura de la información y ASO para aplicaciones móviles, y lo conecta con analítica web, definición de KPI y optimización de la conversión mediante tests. El catálogo se amplía con account based marketing para empresas B2B, email marketing y formación práctica para equipos internos. Ha trabajado para empresas industriales, de automoción y de alimentación."
+      ]
+    },
+    {
+      "nombre": "Zenith Digital Marketing",
+      "web": "https://somoszenith.com/",
+      "direccion": "Pl. del Castillo, 43 BIS, oficina 2C · 31001 Pamplona",
+      "servicios": [
+        "SEO",
+        "Link building",
+        "Contenidos",
+        "Google Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online",
+        "Email marketing"
+      ],
+      "descripcion": "Zenith Digital Marketing, que opera en la web SomosZenith, es una agencia de marketing digital ubicada en Pamplona. Está especializada en diseño web y posicionamiento en buscadores, con webs optimizadas para Google. También desarrolla tiendas online y presta servicios de estrategia digital, email marketing, campañas de Google Ads y redes sociales. Participa en el programa Kit Digital y acompaña a sus clientes con formación, seguimiento y soporte.",
+      "dato": "20 años de experiencia en el sector",
+      "servicios_originales": [
+        "Diseño web",
+        "Posicionamiento SEO",
+        "Tiendas online",
+        "Google Ads",
+        "Email marketing",
+        "Redes sociales"
+      ],
+      "descripcion_ampliada": [
+        "El servicio de posicionamiento arranca con una auditoría gratuita y un informe preliminar que revisa posibles penalizaciones de Google, rendimiento y velocidad. A partir de ahí trabaja la optimización on-page, el estudio de palabras clave, el análisis de la competencia, la creación de contenido original y una estrategia de enlaces individualizada, con monitorización de datos. Plantea el SEO a escala local, nacional e internacional.",
+        "Sus proyectos web siguen un proceso por fases que va del análisis del sector y del público al boceto, la estructura y el lanzamiento, con revisiones continuas durante el desarrollo. No utiliza plantillas ni limita el número de cambios en la fase de creación, y completa el servicio con hosting, dominio, mantenimiento web y diseño de newsletters para sus campañas de email."
+      ]
+    },
+    {
+      "nombre": "Páginas Web Pamplona",
+      "web": "https://paginas-web-pamplona.com/",
+      "direccion": "Calle Manuel de Falla, 27 · 31005 Pamplona",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "Google Ads",
+        "Diseño web",
+        "Tiendas online",
+        "Branding"
+      ],
+      "descripcion": "Páginas Web Pamplona es una agencia de diseño web con sede en Pamplona. Diseña páginas web con posicionamiento SEO y trabaja estrategias de SEO local y Google Maps para el entorno cercano de cada negocio. Refuerza los resultados con campañas de marketing online y publicidad en Google Ads. También crea tiendas online, realiza diseño gráfico y adapta las webs a la normativa de cookies y protección de datos.",
+      "dato": "Más de 15 años de experiencia en diseño web",
+      "servicios_originales": [
+        "Diseño web",
+        "SEO local y Google Maps",
+        "Google Ads",
+        "Tiendas online",
+        "Diseño gráfico",
+        "Cookies y RGPD"
+      ],
+      "descripcion_ampliada": [
+        "El trabajo de SEO local empieza con un estudio de palabras clave y de la competencia directa que aparece en el mapa de Google. Después optimiza la ficha de Google Business Profile, trabaja el SEO on page con datos estructurados, mapas embebidos y geolocalización, consigue citaciones en directorios, responde reseñas y preguntas y entrega informes de actividad para seguir la evolución.",
+        "Nació en Bizkaia y más tarde abrió delegación en Pamplona, con un equipo de programadores y diseñadores gráficos. Diseña cada web de forma personalizada y se presenta como una agencia que habla claro con sus clientes, sin tecnicismos. Ha trabajado con empresas de automoción, clínicas dentales y de medicina estética, construcción, reformas y telecomunicaciones, además de pequeños comercios locales."
+      ]
+    },
+    {
+      "nombre": "Lusan Publicidad y Páginas Web",
+      "web": "https://lusanpublicidadypaginasweb.com/",
+      "direccion": "Dr. Simonena 8 trasera · 31012 Pamplona",
+      "servicios": [
+        "SEO",
+        "Google Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online",
+        "Branding"
+      ],
+      "descripcion": "Lusan Publicidad y Páginas Web es una empresa de Pamplona dedicada al diseño web y al marketing digital. Su servicio de SEO analiza el sector del cliente, optimiza la web y trabaja su visibilidad en los resultados de búsqueda. Además diseña páginas web y tiendas online, gestiona publicidad en buscadores y redes sociales, crea imagen corporativa y ofrece hosting y dominios. Trabaja sobre todo con negocios locales y participa en el programa Kit Digital.",
+      "dato": "",
+      "servicios_originales": [
+        "Páginas web",
+        "Tiendas online",
+        "Posicionamiento web (SEO)",
+        "Marketing online",
+        "Redes sociales",
+        "Diseño gráfico"
+      ],
+      "descripcion_ampliada": [
+        "El cliente trata siempre con la persona que dirige el estudio, que acompaña cada encargo de principio a fin sin intermediarios y suma colaboradores especializados cuando hace falta. El equipo empezó colaborando con otras empresas de publicidad antes de lanzar su propio proyecto. Cada web se plantea tras analizar el negocio, y el SEO se aplica desde el primer día del desarrollo con un enfoque de posicionamiento natural.",
+        "En las tiendas online asesora durante todo el proceso y forma al cliente para que actualice productos y precios desde el ordenador o el móvil. Sus campañas de publicidad abarcan Google Ads, Facebook, Instagram y LinkedIn, con remarketing. Aloja las webs en servidor propio con protección frente a ataques DDoS, gestiona perfiles en redes sociales y adapta los sitios a la normativa de protección de datos."
+      ]
+    },
+    {
+      "nombre": "Navarra Marketing",
+      "web": "https://navarramarketing.es/",
+      "direccion": "Calle San Gregorio, 38, 5º · 31001 Pamplona",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "Auditoría SEO",
+        "Redes sociales",
+        "Diseño web",
+        "Vídeo y fotografía"
+      ],
+      "descripcion": "Navarra Marketing ofrece diseño de páginas web y posicionamiento SEO local en Pamplona. Plantea el diseño web en función del posicionamiento local, con páginas autogestionables y una estrategia SEO que explica paso a paso en su web. También presta servicios de community manager, marketing en redes sociales y vídeo marketing. Se dirige a negocios locales que quieren que su web les ayude a vender.",
+      "dato": "",
+      "servicios_originales": [
+        "Diseño web",
+        "SEO local",
+        "Community manager",
+        "Vídeo marketing"
+      ],
+      "descripcion_ampliada": [
+        "El proceso comienza con una consulta gratuita y un estudio del negocio, a partir del cual propone la estrategia. Al contratar el posicionamiento incluye una auditoría SEO y un estudio de palabras clave de cola larga y baja competencia. Luego adapta la web con cambios de URL y redirecciones, optimización de imágenes, etiquetas alt y datos estructurados, y mantiene un plan mensual de contenidos, citas y enlaces.",
+        "Centra el trabajo en la ficha de Google Business Profile y en el paquete local de resultados, con Search Console y Analytics como herramientas de seguimiento. Acepta un solo cliente por actividad para no posicionar a competidores entre sí. Entre los negocios a los que se dirige figuran concesionarios de coches, clínicas veterinarias y centros de fisioterapia, y también ofrece SEO local a agencias de marketing de otras provincias."
+      ]
+    }
+  ]
+}

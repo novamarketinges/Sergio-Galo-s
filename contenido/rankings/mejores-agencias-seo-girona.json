@@ -1,0 +1,177 @@
+{
+  "servicio": "seo",
+  "ciudad": "Girona",
+  "consultor": "girona",
+  "fecha": "2026-12-27",
+  "intro": [
+    "En Girona la oferta se reparte entre la capital, Figueres y la Costa Brava, con agencias muy orientadas a turismo, hostelería, comercio e industria alimentaria.",
+    "Esta lista reúne agencias SEO con oficina en la provincia de Girona, con los servicios que ofrece cada una y los datos que publican en su propia web. Al final tienes los criterios que yo usaría para compararlas."
+  ],
+  "agencias": [
+    {
+      "nombre": "Descantia",
+      "web": "https://www.descantia.com/",
+      "direccion": "C/ Orient, 40, 4t · 17006 Girona",
+      "servicios": [
+        "SEO",
+        "SEO técnico",
+        "Contenidos",
+        "GEO e IA",
+        "Google Ads",
+        "Diseño web",
+        "Branding"
+      ],
+      "descripcion": "Descantia es un equipo multidisciplinar de Girona que combina diseño web, programación, marketing digital y diseño gráfico. En marketing ofrece posicionamiento web, optimización para motores generativos, campañas de Google Ads y creación de contenidos, y aplica el SEO sobre todo a las webs que desarrolla. Construye cada proyecto a medida, sin plantillas, y dispone de un CRM propio para inmobiliarias. Trabaja con empresas y entidades de sectores como el inmobiliario, la hostelería y la industria.",
+      "dato": "En activo desde 2005.",
+      "servicios_originales": [
+        "Posicionamiento web SEO",
+        "GEO",
+        "Google Ads",
+        "Diseño web a medida",
+        "Programación a medida",
+        "Diseño gráfico"
+      ],
+      "descripcion_ampliada": [
+        "Nació en 2005 como proveedor de servicios informáticos para empresas de las comarcas gerundenses y con el tiempo se especializó en diseño, programación y marketing digital. Hoy reúne a siete personas, entre ellas un gerente, un jefe de programación, dos diseñadores, un desarrollador front-end, una maquetadora web y la persona responsable de marketing digital. El cliente puede hablar directamente con cada miembro del equipo, que también da soporte tras publicar la web.",
+        "El servicio SEO funciona con una cuota mensual y sigue un ciclo de análisis, priorización, implementación y medición. Revisa velocidad, arquitectura, datos estructurados, enlazado interno, rastreo, metadatos y textos, y analiza enlaces, menciones y reseñas sin recurrir a la captación masiva de enlaces. En GEO trabaja con herramientas propias de seguimiento para que asistentes como ChatGPT o Gemini identifiquen y citen a cada empresa."
+      ]
+    },
+    {
+      "nombre": "Mar Digital",
+      "web": "https://mardigital.es/",
+      "direccion": "C/ Perris, 11, 1º 1ª · 17130 l'Escala",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Auditoría SEO",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online",
+        "Branding"
+      ],
+      "descripcion": "Mar Digital es una agencia de marketing digital de l'Escala especializada en SEO, diseño web y WooCommerce, con un enfoque marcado en el SEO local. Ofrece además gestión de redes sociales, diseño gráfico, fotografía y vídeo, formación en WordPress y mantenimiento web, así como una auditoría web gratuita. Trabaja en línea con pequeños negocios y autónomos de Girona y l'Escala, y también con clientes del resto de España.",
+      "dato": "",
+      "servicios_originales": [
+        "Posicionamiento SEO",
+        "SEO local",
+        "Diseño web",
+        "Redes sociales",
+        "Diseño gráfico",
+        "Formación en WordPress"
+      ],
+      "descripcion_ampliada": [
+        "Detrás del proyecto está Marta Vidal, que gestiona y desarrolla cada encargo personalmente y recurre a colaboradores para el diseño gráfico y los contenidos audiovisuales. Sus webs se construyen en WordPress pensando en la velocidad, el posicionamiento y la autonomía del cliente. La auditoría gratuita analiza la velocidad de carga, la indexación y la posición en Google, y se entrega en un documento PDF.",
+        "Su trabajo de posicionamiento avanza en cuatro fases: auditoría técnica de rastreo, indexación, velocidad, arquitectura, robots.txt y sitemap, optimización on-page, trabajo de contenidos según la intención de búsqueda y acciones off-page con enlaces, menciones y directorios especializados. Se ofrece en packs para posicionar unas pocas páginas clave, la web completa o la ficha de Google en búsquedas locales, con un informe mensual de resultados."
+      ]
+    },
+    {
+      "nombre": "Edesign Web",
+      "web": "https://edesignweb.es/",
+      "direccion": "Figueres (Girona)",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "Contenidos",
+        "Google Ads",
+        "Social Ads",
+        "Diseño web",
+        "Branding"
+      ],
+      "descripcion": "Edesign Web es una agencia de marketing digital ubicada en Figueres. Diseña páginas web a medida con una estructura optimizada para SEO, crea identidades de marca y trabaja el posicionamiento en Google mediante contenido, estructura, velocidad y estrategia. También redacta contenidos, gestiona campañas en Google Ads y Meta, y ofrece consultoría de negocio, tiendas online y mantenimiento web. Trabaja con empresas y profesionales de toda España, sobre todo mediante reuniones en línea.",
+      "dato": "",
+      "servicios_originales": [
+        "Posicionamiento SEO",
+        "Diseño web a medida",
+        "Branding",
+        "Redacción de contenidos",
+        "Google Ads y Meta Ads",
+        "Consultoría de negocio"
+      ],
+      "descripcion_ampliada": [
+        "Al frente está Estefania Valverde, diseñadora web y especialista en SEO con formación en psicología y neuromarketing, que aplica ese enfoque para entender cómo decide un usuario al entrar en una web. En el día a día trabaja un equipo de unas tres personas, con un único referente para cada cliente, y suma especialistas en branding, desarrollo o estrategia según el proyecto.",
+        "El método de trabajo tiene cinco fases, que van del conocimiento de la marca y su público a la planificación, la creación, la activación en los canales adecuados y la medición con ajustes. En SEO empieza con una auditoría de la web, el posicionamiento y la competencia, y trabaja las búsquedas locales combinando la web con Google Business Profile. También audita y mejora webs ya existentes y atiende proyectos en Francia."
+      ]
+    },
+    {
+      "nombre": "Selva Digital",
+      "web": "https://selvadigital.eu/",
+      "direccion": "Avinguda Puigcerver, 13 · 17251 Calonge",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Diseño web",
+        "Email marketing",
+        "Inbound y automatización"
+      ],
+      "descripcion": "Selva Digital es una agencia digital para pequeñas y medianas empresas con sede en Calonge. Reúne en un solo proveedor el diseño y alojamiento de páginas web, el SEO y el marketing online, el email marketing, la implantación de CRM, las herramientas internas con automatización y la integración de inteligencia artificial. Cuenta con un equipo reducido y trabaja con negocios de sectores como el inmobiliario, el alquiler vacacional, la restauración y la construcción, en España, Países Bajos y Bélgica.",
+      "dato": "Holded Solution Partner.",
+      "servicios_originales": [
+        "SEO y marketing online",
+        "Páginas web y hosting",
+        "Email marketing",
+        "CRM y sistemas",
+        "Automatización",
+        "Integración de IA"
+      ],
+      "descripcion_ampliada": [
+        "Empezó en 2020 creando webs para negocios locales y en 2022 amplió su oferta al email, el CRM y el alojamiento. Lo forman tres personas que trabajan en neerlandés, inglés y español desde Girona y Málaga. Cada encargo tiene un precio cerrado acordado antes de empezar, sin facturación por horas, y el cliente conserva la propiedad de su dominio, alojamiento, código y datos.",
+        "En posicionamiento, las dos primeras semanas se dedican a la auditoría y al estudio de palabras clave. Después llegan las correcciones técnicas de velocidad, estructura, indexación y redirecciones, la reescritura de páginas y la puesta a punto de Google Business Profile. El servicio incluye datos estructurados, dos briefs de contenido al mes e informe mensual, admite proyectos en varios idiomas y excluye la compra de enlaces."
+      ]
+    },
+    {
+      "nombre": "ALEXMULTIMEDIA",
+      "web": "https://www.alexmultimedia.es/",
+      "direccion": "Carrer de Sant Gregori, 107, 2º · 17007 Girona",
+      "servicios": [
+        "SEO",
+        "SEO internacional",
+        "GEO e IA",
+        "Google Ads",
+        "Diseño web",
+        "Tiendas online",
+        "Branding"
+      ],
+      "descripcion": "ALEXMULTIMEDIA es una empresa de diseño web y marketing digital con domicilio social en Girona y oficina en Barcelona. Desarrolla páginas web a medida en WordPress, Drupal o gestor propio, y tiendas online en WordPress y PrestaShop. En marketing ofrece campañas de SEO, posicionamiento natural, optimización GEO, SEM y Google Ads, además de embudos de venta y automatización de procesos con inteligencia artificial. Trabaja con empresas locales y con proyectos internacionales multilingües.",
+      "dato": "Dispone de una segunda oficina en Barcelona.",
+      "servicios_originales": [
+        "Posicionamiento natural SEO",
+        "Posicionamiento GEO",
+        "SEM y Google Ads",
+        "Páginas web a medida",
+        "Tiendas online",
+        "Automatización con IA"
+      ],
+      "descripcion_ampliada": [
+        "La dirige Alex Dandachi Castro, que se ocupa del SEO, el SEM y la programación, con un equipo de oficina que incluye perfiles de marketing digital, inteligencia artificial y diseño gráfico, apoyado por colaboradores externos. Ofrece un diagnóstico inicial de la web en 24 horas, tras el cual el cliente decide si encarga los cambios, y trabaja en castellano, catalán, inglés y francés.",
+        "Las campañas de posicionamiento parten de un estudio técnico, de contenidos, enlaces y competencia, y de una selección de entre 10 y 20 palabras clave acordada con el cliente. Incluyen optimización de velocidad, metadatos, enlazado interno y datos estructurados, configuración de hreflang en webs multilingües y un informe mensual en PDF con posiciones, tráfico y nuevas oportunidades. Para el análisis usa Search Console, Analytics, Semrush, Sistrix y Ahrefs."
+      ]
+    },
+    {
+      "nombre": "Estudi 33",
+      "web": "https://www.estudi33.net/",
+      "direccion": "Carrer Pecher, 33 · 17220 Sant Feliu de Guíxols",
+      "servicios": [
+        "SEO",
+        "Diseño web",
+        "Vídeo y fotografía",
+        "Branding"
+      ],
+      "descripcion": "Estudi 33 es una agencia de comunicación y marketing con sede en Sant Feliu de Guíxols. Crea páginas web corporativas y tiendas online en las que integra el trabajo de SEO, y ofrece marketing digital, diseño y branding, fotografía, vídeo, organización de eventos y formación. Trabaja desde el Baix Empordà para Girona y la Costa Brava, con clientes como ayuntamientos, entidades públicas, restaurantes, clínicas y comercios locales.",
+      "dato": "Declara más de 25 años de experiencia.",
+      "servicios_originales": [
+        "Web y soluciones digitales",
+        "Marketing digital",
+        "Diseño y branding",
+        "Fotografía y vídeo",
+        "Eventos",
+        "Formación"
+      ],
+      "descripcion_ampliada": [
+        "El trabajo se organiza en cuatro etapas: una reunión para conocer el proyecto y sus objetivos, la definición de un plan de acción realista, la ejecución con acompañamiento y el análisis de resultados con datos reales para ajustar las acciones siguientes. El cliente trata directamente con el equipo, sin agentes comerciales ni interlocutores externos, y cada proyecto se gestiona de principio a fin.",
+        "La dirección de proyectos y la comunicación estratégica corren a cargo de Vanessa Gómez, licenciada en Comunicación Audiovisual, mientras que Jordi Sánchez se ocupa del diseño y la programación web. Cuenta con infraestructura técnica propia para alojar y gestionar webs, y suma colaboradores especializados en diseño, fotografía, vídeo y contenidos. Además de Girona y la Costa Brava, atiende proyectos en Barcelona y la Cerdanya."
+      ]
+    }
+  ]
+}

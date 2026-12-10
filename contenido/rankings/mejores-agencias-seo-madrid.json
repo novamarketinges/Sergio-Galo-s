@@ -1,0 +1,239 @@
+{
+  "servicio": "seo",
+  "ciudad": "Madrid",
+  "fecha": "2026-12-10",
+  "intro": [
+    "Madrid reúne a muchas de las agencias SEO más grandes del país, con equipos amplios y clientes de ámbito nacional, junto a agencias medianas que trabajan con pymes. La oferta es enorme y las diferencias entre unas y otras no siempre se ven desde fuera.",
+    "Esta lista reúne agencias SEO con oficina en Madrid, con los servicios que ofrece cada una y los datos que publican en su propia web. Al final tienes los criterios que yo usaría para compararlas."
+  ],
+  "agencias": [
+    {
+      "nombre": "NeoAttack",
+      "web": "https://neoattack.com/",
+      "direccion": "Calle de Santa Engracia, 151 · 28003 Madrid",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "Link building",
+        "GEO e IA",
+        "Google Ads",
+        "Diseño web",
+        "Analítica web",
+        "CRO"
+      ],
+      "descripcion": "Agencia de marketing digital del barrio de Chamberí que gestiona SEO, GEO, Google Ads, desarrollo web, analítica y CRO. Ha incorporado la inteligencia artificial y la automatización a su oferta. Trabaja con empresas de Madrid y del resto de España.",
+      "dato": "Fundada en 2014, con más de 30 profesionales",
+      "servicios_originales": [
+        "SEO",
+        "GEO",
+        "Google Ads",
+        "Desarrollo web",
+        "Analítica y CRO"
+      ],
+      "descripcion_ampliada": [
+        "El Sistema CMI, su método propio, tiene seis pilares que van de la diferenciación y la autoridad a la mejora web, los canales de captación, los embudos de venta y la analítica, y una auditoría gratuita decide por dónde empezar. Cada cuenta tiene un responsable, el cliente conserva el acceso a sus cuentas de Google Ads y Analytics y no hay permanencia. Ocho de cada diez profesionales tienen perfil sénior.",
+        "Su catálogo SEO incluye auditoría, consultoría, SEO local, ecommerce e internacional, link building, migraciones, recuperación de penalizaciones y posicionamiento para medios, YouTube y Amazon. En IA desarrolla agentes telefónicos, asistentes de WhatsApp y automatizaciones con n8n. En 2018 abrió oficina en Colombia, muestra los distintivos de Google Partner Premier 2026 y Meta Business Partner y produce el pódcast Hemos venido a jugar."
+      ]
+    },
+    {
+      "nombre": "Internet República",
+      "web": "https://internetrepublica.com/",
+      "direccion": "C/ Montera, 30 · 28013 Madrid",
+      "servicios": [
+        "SEO",
+        "SEO técnico",
+        "Contenidos",
+        "GEO e IA",
+        "Google Ads",
+        "Diseño web",
+        "Analítica web"
+      ],
+      "descripcion": "Agencia de marketing digital con oficina en la calle Montera. Diseña estrategias personalizadas de SEO, posicionamiento en asistentes de IA, SEM y paid media, analítica, marketing de contenidos e influencers. Trabaja con marcas de ámbito nacional de sectores como seguros, banca, distribución e inmobiliario.",
+      "dato": "Muestra los distintivos Google Partner Premier 2026 y Meta Business Partner",
+      "servicios_originales": [
+        "SEO",
+        "Posicionamiento en asistentes de IA",
+        "SEM y paid media",
+        "Analítica",
+        "Marketing de contenidos"
+      ],
+      "descripcion_ampliada": [
+        "Se presenta con más de 20 años de experiencia en buscadores y plantea el SEO como una suma de técnica, contenido y autoridad para ganar visibilidad en buscadores, plataformas de vídeo y asistentes de IA. En analítica construye sistemas que unifican la medición de todos los canales y prepara los datos de sus clientes para un entorno sin cookies. Ofrece también desarrollo web, auditorías y un servicio 360 que integra varias disciplinas.",
+        "En SEO técnico trabaja el rastreo y la indexación a escala, con miles de URLs, facetas, parámetros y contenido generado por usuarios, además de WPO y Core Web Vitals. Hace auditorías masivas de contenido para detectar canibalizaciones y contenido pobre, organiza la información en topic clusters y páginas pilar, ejecuta migraciones por fases y monta arquitecturas internacionales con hreflang, subdominios o dominios por país."
+      ]
+    },
+    {
+      "nombre": "agenciaSEO.eu",
+      "web": "https://www.agenciaseo.eu/",
+      "direccion": "Santa Engracia, 17 · 28010 Madrid",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "Auditoría SEO",
+        "Link building",
+        "Contenidos",
+        "GEO e IA",
+        "Google Ads",
+        "Analítica web",
+        "CRO",
+        "Email marketing"
+      ],
+      "descripcion": "Agencia centrada en SEO que ofrece consultoría, auditorías, link building y GEO. Completa el servicio con campañas de PPC, analítica web, automatización y email marketing. Trabaja con sectores como ecommerce, educación, industria, SaaS y salud.",
+      "dato": "Oficinas en Madrid y Valencia",
+      "servicios_originales": [
+        "Consultoría SEO",
+        "GEO",
+        "Auditoría SEO",
+        "Link building",
+        "Campañas de PPC",
+        "Analítica web"
+      ],
+      "descripcion_ampliada": [
+        "La oficina de Valencia fue la primera, y el crecimiento con clientes nacionales e internacionales llevó después a la agencia a Madrid. Su CEO, Roberto Gorraiz, imparte formación de SEO en IEM Business School y EDEM. Trabaja las palabras clave según su papel en el embudo de conversión y diseña una estrategia de captación para cada web. Su cultura interna, que llama Winner Experience, se apoya en valores como el acompañamiento y la proactividad.",
+        "Además de auditorías y link building, ofrece migraciones SEO, previsiones de tráfico con SEO Forecast, SEO local, recuperación de penalizaciones y marketing de contenidos. Usa la IA para automatizar la generación de contenidos e informes, y en analítica trabaja Google Analytics, Tag Manager y CRO. También impulsa un proyecto sin ánimo de lucro que promueve la adopción de mascotas y que recibió un bronce en los IAB Inspirational Awards."
+      ]
+    },
+    {
+      "nombre": "Eskimoz",
+      "web": "https://www.eskimoz.es/",
+      "direccion": "Calle del Gral. Ramírez de Madrid, 8 · 28020 Madrid",
+      "servicios": [
+        "SEO",
+        "Auditoría SEO",
+        "Link building",
+        "GEO e IA",
+        "Google Ads",
+        "Social Ads",
+        "CRO",
+        "Amazon y marketplaces"
+      ],
+      "descripcion": "Agencia de marketing digital con sedes en varios países europeos y oficina en el distrito de Tetuán. Trabaja los canales de adquisición de las marcas con el buscador como eje, con servicios de SEO, GEO, link building, SEM, Social Ads y CRO. Atiende sectores como turismo, salud, SaaS, ecommerce, banca y seguros.",
+      "dato": "Sedes también en Italia, Alemania y Reino Unido",
+      "servicios_originales": [
+        "SEO",
+        "GEO",
+        "Link building",
+        "SEM",
+        "Social Ads",
+        "CRO"
+      ],
+      "descripcion_ampliada": [
+        "Eskimoz Group, fundado por Andréa Bensaid, reúne a más de 250 consultores que trabajan en diez idiomas y ha incorporado Deeploy, especializada en Amazon, y Neads, centrada en TikTok. Cada cliente tiene un consultor dedicado que coordina a los especialistas de cada canal, y una parte de la remuneración de la agencia depende de los resultados. Muestra los distintivos de Google Partner Premier 2026, Meta Business Partner y Amazon Ads Advanced Partner.",
+        "Se define como agencia AI-first y usa más de 40 agentes de IA para tareas como la producción de contenidos o el análisis competitivo, siempre con revisión de especialistas. Ha desarrollado herramientas propias como LLM Ranking, Crawlr, Scribe o Brand Protector. Ofrece auditorías SEO rápidas y agénticas, una fábrica de contenidos, PR digital, presencia en Reddit, retail media y GEA, un canal de paid search en motores generativos."
+      ]
+    },
+    {
+      "nombre": "SEOCOM",
+      "web": "https://seocom.agency/",
+      "direccion": "Calle Ribera del Loira, 46 · 28042 Madrid",
+      "servicios": [
+        "SEO",
+        "SEO técnico",
+        "Auditoría SEO",
+        "Link building",
+        "GEO e IA"
+      ],
+      "descripcion": "Agencia especializada en SEO y GEO que ofrece consultoría, auditorías, SEO técnico, contenidos, link building y migraciones. Se dedica en exclusiva al posicionamiento y trabaja con equipo propio. Se dirige a empresas medianas y grandes de sectores como ecommerce, SaaS B2B, retail, automoción y finanzas, y tiene oficinas en Barcelona y Madrid.",
+      "dato": "Fundada en 2008 en Barcelona, con oficinas en Barcelona y Madrid",
+      "servicios_originales": [
+        "Consultoría SEO",
+        "Auditoría SEO",
+        "SEO técnico",
+        "GEO",
+        "Link building",
+        "Migraciones SEO"
+      ],
+      "descripcion_ampliada": [
+        "La oficina de Madrid, en Campo de las Naciones junto a IFEMA, funciona como espacio comercial y de reuniones, mientras el equipo de producción trabaja distribuido por España. Allí celebra kick-offs, talleres de keyword research y revisiones estratégicas presenciales. Cada cuenta tiene un project leader dedicado y un equipo con especialistas SEO, periodistas, redactores, desarrolladores y analistas, y los avances se revisan en sprints mensuales sobre un panel propio.",
+        "Su método arranca con una auditoría técnica, un análisis de competencia y un estudio de mercado, y sigue con una hoja de ruta priorizada que ejecuta la agencia o el equipo interno del cliente. Desde Madrid trabaja con compañías del IBEX y de sectores como banca, seguros, gran consumo, farma, energía, telecomunicaciones y medios. Incluye el GEO en sus proyectos de SEO y en link building solo usa enlaces editoriales."
+      ]
+    },
+    {
+      "nombre": "Wanatop",
+      "web": "https://www.wanatop.com/",
+      "direccion": "P.º de la Castellana, 141 · 28046 Madrid",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "Link building",
+        "Contenidos",
+        "GEO e IA",
+        "Redes sociales",
+        "Diseño web",
+        "Analítica web",
+        "CRO",
+        "Inbound y automatización",
+        "Reputación online",
+        "Amazon y marketplaces",
+        "Branding"
+      ],
+      "descripcion": "Agencia que refuerza los canales online de las marcas con SEO y GEO, paid media, social media, analítica web y CRO. Combina especialistas con inteligencia artificial y automatización y basa sus decisiones en datos. Su oficina de Madrid está en el Paseo de la Castellana.",
+      "dato": "Más de 50 especialistas y segunda oficina en Zaragoza",
+      "servicios_originales": [
+        "SEO y GEO",
+        "Paid media",
+        "Social media",
+        "Analítica web",
+        "CRO"
+      ],
+      "descripcion_ampliada": [
+        "Organiza sus proyectos en cinco etapas: objetivos, estrategia, eficiencia, impacto y negocio. Sus departamentos funcionan como hubs que comparten conocimiento técnico, y los equipos, dirigidos por perfiles que llama masters, operan como pequeñas agencias dentro de la empresa. Además de sus servicios principales trabaja diseño, desarrollo web, contenidos, marketing automation, branding, marketplaces y reputación online, y forma parte del Círculo de Agencias.",
+        "Su área SEO, con más de diez especialistas, ofrece auditoría de visibilidad frente a la competencia, estrategia de contenidos y arquitectura, optimización on-page, link building en webs de temática relacionada, SEO local y consultoría para equipos que ejecutan internamente. Usa Sistrix, Ahrefs, Screaming Frog, AccuRanker y SEOCrawl, y mide la visibilidad en IA con LLMPulse. Todo contenido generado con IA pasa una revisión humana antes de publicarse."
+      ]
+    },
+    {
+      "nombre": "Online Zebra",
+      "web": "https://onlinezebra.com/",
+      "direccion": "Calle Irún, 23 · 28008 Madrid",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Link building",
+        "GEO e IA",
+        "Google Ads",
+        "Social Ads",
+        "CRO"
+      ],
+      "descripcion": "Agencia que diseña estrategias a medida de SEO, Google Ads y Social Ads. En posicionamiento ofrece consultoría, SEO local, GEO y link building, y lo completa con CRO. Se dirige a empresas que buscan un socio estable de captación y no proyectos puntuales.",
+      "dato": "Fundada en 2014 en Madrid",
+      "servicios_originales": [
+        "Consultoría SEO",
+        "SEO local",
+        "GEO",
+        "Link building",
+        "Google Ads",
+        "CRO"
+      ],
+      "descripcion_ampliada": [
+        "Desde su creación por Eduardo Carabaño ha trabajado en más de 300 proyectos de sectores muy distintos. Funciona como un equipo de especialistas coordinados bajo una misma estrategia, ofrece una auditoría gratuita para empezar y pone el foco en un reporting accionable y en el acompañamiento continuo. Tiene dos oficinas en Madrid y es Google Partner desde 2015, partner de Meta desde 2017 y agencia certificada por Semrush.",
+        "Su revisión técnica abarca rastreo, indexación, arquitectura, enlazado interno, sitemap, robots, velocidad, Core Web Vitals, datos estructurados, paginaciones y parámetros. En tiendas online trabaja categorías, fichas, filtros y facetas, y su link building combina relaciones públicas digitales, contenidos y colaboración con medios. Usa la IA para agrupar palabras clave, detectar patrones de intención y cruzar datos de Search Console y rastreos, con la decisión final en manos del equipo."
+      ]
+    },
+    {
+      "nombre": "Trazada",
+      "web": "https://www.trazada.com/",
+      "direccion": "Paseo de la Castellana, 259C · 28046 Madrid",
+      "servicios": [
+        "SEO",
+        "SEO técnico",
+        "GEO e IA",
+        "Analítica web",
+        "CRO",
+        "Inbound y automatización"
+      ],
+      "descripcion": "Agencia de marketing digital con oficina en el Paseo de la Castellana. Trabaja SEO e inbound marketing, campañas digitales, analítica y CRO y consultoría digital. Pertenece al grupo QDQ.",
+      "dato": "Más de 20 años de experiencia",
+      "servicios_originales": [
+        "SEO e inbound",
+        "Campañas digitales",
+        "Analítica y CRO",
+        "Consultoría digital"
+      ],
+      "descripcion_ampliada": [
+        "Su oficina está en la planta 16 de Torre Cristal y declara más de 200 proyectos. Trabaja en tres fases, analizar, priorizar y activar, y ofrece un análisis inicial gratuito que revisa intención de búsqueda, canibalizaciones, indexación, diferencias con la competencia y conversión. Las prioridades se ordenan por impacto, urgencia y esfuerzo, y en analítica prepara cuadros de mando personalizados para seguir los resultados.",
+        "Rastreo, indexación, arquitectura, errores, rendimiento y Core Web Vitals forman la base de su revisión técnica, junto con un enlazado interno que da autoridad a las páginas clave. Su estrategia semántica separa palabras clave informativas, comerciales y transaccionales, y optimiza contenidos para buscadores, sistemas de IA y AI Overviews. Gestiona campañas en Google, Facebook, Instagram, Microsoft y LinkedIn y desarrolla soluciones no-code y low-code."
+      ]
+    }
+  ]
+}

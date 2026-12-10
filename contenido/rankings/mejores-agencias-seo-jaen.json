@@ -1,0 +1,93 @@
+{
+  "servicio": "seo",
+  "ciudad": "Jaén",
+  "consultor": "jaen",
+  "fecha": "2027-01-09",
+  "intro": [
+    "En Jaén las agencias se reparten entre la capital, Linares y Úbeda, con clientes del sector del aceite de oliva, comercio y turismo de interior.",
+    "Esta lista reúne agencias SEO con oficina en la provincia de Jaén, con los servicios que ofrece cada una y los datos que publican en su propia web. Al final tienes los criterios que yo usaría para compararlas."
+  ],
+  "agencias": [
+    {
+      "nombre": "XYZ Comunicación",
+      "web": "https://www.xyzcomunicacion.com/",
+      "direccion": "C/ Henry Dunant, 2, 1º B · 23009 Jaén",
+      "servicios": [
+        "SEO",
+        "SEO técnico",
+        "Link building",
+        "Contenidos",
+        "Google Ads",
+        "Diseño web",
+        "Tiendas online",
+        "Analítica web",
+        "CRO",
+        "Email marketing"
+      ],
+      "descripcion": "XYZ Comunicación es una agencia de marketing digital con oficina en Jaén. Organiza sus servicios por fases del embudo, con SEO, marketing de contenidos y SEM para la captación, y analítica, optimización de la conversión y email marketing para el cierre y la fidelización. Diseña y programa páginas web y tiendas online y ofrece consultoría con reuniones periódicas. Entre sus proyectos figuran comercios electrónicos, empresas del aceite de oliva y agroalimentarias y clínicas.",
+      "dato": "",
+      "servicios_originales": [
+        "SEO",
+        "SEM",
+        "Marketing de contenidos",
+        "Diseño web",
+        "Tiendas online",
+        "Email marketing"
+      ],
+      "descripcion_ampliada": [
+        "El trabajo de posicionamiento comienza con una auditoría que analiza la estructura y el contenido del sitio, las palabras clave del sector, la presencia de los competidores, los enlaces entrantes y los problemas técnicos, incluidos los Core Web Vitals. A partir de ahí selecciona términos según volumen, intención y competencia, optimiza contenidos, corrige errores técnicos y desarrolla una estrategia de link building centrada en enlaces de calidad.",
+        "Cada proyecto define antes el buyer persona y cuenta con un gestor de cuenta como interlocutor, con informes trimestrales de tráfico, conversiones y posiciones. En el área SEO trabajan un especialista en SEO y SEM y un perfil de desarrollo web y SEO técnico, apoyados por diseñadores y programadores. Indica que las mejoras suelen notarse entre tres y seis meses y que no garantiza posiciones concretas en Google."
+      ]
+    },
+    {
+      "nombre": "Nexo Virtual",
+      "web": "https://nexovirtual.net/",
+      "direccion": "Pasaje del Comercio, 10 · 23700 Linares",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "GEO e IA",
+        "Diseño web",
+        "Tiendas online"
+      ],
+      "descripcion": "Nexo Virtual es una agencia de diseño web y marketing digital con oficina en Linares. Ofrece posicionamiento web SEO, SEO local en Jaén y Linares y optimización para buscadores generativos. Diseña páginas web y tiendas online, mantiene sitios en WordPress, desarrolla aplicaciones web a medida y gestiona el Kit Digital. Trabaja con pymes, comercios y empresas de Jaén, Andalucía y el resto de España, en sectores como la energía solar o la maquinaria agrícola.",
+      "dato": "Declara más de 20 años de experiencia.",
+      "servicios_originales": [
+        "Posicionamiento web SEO",
+        "SEO local",
+        "GEO",
+        "Diseño web",
+        "Tiendas online",
+        "Mantenimiento WordPress"
+      ],
+      "descripcion_ampliada": [
+        "El posicionamiento sigue seis pasos: auditoría inicial, estrategia personalizada, SEO on page, SEO local, seguimiento analítico y mejora continua. La investigación de palabras clave prioriza las búsquedas con intención de compra, y el trabajo on page abarca optimización técnica, contenidos, enlazado interno y experiencia de usuario. Mide tráfico, posiciones y conversiones con Search Console, Analytics y plataformas de seguimiento, y entrega informes redactados sin tecnicismos.",
+        "Antes de proponer nada analiza el proyecto y escucha las necesidades del cliente para fijar objetivos concretos, y trabaja sin permanencias ni paquetes cerrados. Ofrece un análisis web gratuito y un servicio de mantenimiento de WordPress con copias de seguridad, actualizaciones y seguridad. La sociedad que está detrás es Nexo Virtual Network S.L., y entre sus proyectos figuran una asociación empresarial de Linares y una marca de aceite de oliva."
+      ]
+    },
+    {
+      "nombre": "Keycont",
+      "web": "https://www.keycont.es/",
+      "direccion": "Calle de Sefarad, 5, 1º · 23005 Jaén",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "Redes sociales",
+        "Diseño web",
+        "Email marketing",
+        "Vídeo y fotografía"
+      ],
+      "descripcion": "Keycont es una agencia digital de Jaén que ofrece servicios de diseño web y posicionamiento SEO desde 2016. Su actividad se centra en estas dos áreas y se acompaña de un blog con artículos sobre SEO y de un diccionario de marketing digital. Keycont es una marca registrada cuyo titular es un profesional autónomo. No detalla sectores ni tipo de clientes y el contacto se realiza mediante formulario y redes sociales.",
+      "dato": "Activa desde 2016.",
+      "servicios_originales": [
+        "Posicionamiento SEO",
+        "Diseño web"
+      ],
+      "descripcion_ampliada": [
+        "En su enfoque del SEO, Keycont analiza primero el contenido de la web, optimiza después las palabras clave y sugiere otras nuevas, y entrega un informe sobre cómo influyen en el tráfico. Trabaja también el desarrollo de enlaces y la estructura de enlazado interno, y adapta los sitios a los móviles. El primer contacto incluye una consulta gratuita con un análisis de la web y una valoración de los cambios propuestos.",
+        "Presenta el posicionamiento como un trabajo a largo plazo basado en el análisis de palabras clave, la segmentación del público y la revisión periódica de resultados. Su blog aborda además temas como la seguridad de WordPress, el posicionamiento en Google Maps, el vídeo marketing, la externalización del marketing digital o las llamadas a la acción. Mantiene también la newsletter Ecomnoiz y perfiles en YouTube, GitHub y WordPress.org."
+      ]
+    }
+  ]
+}

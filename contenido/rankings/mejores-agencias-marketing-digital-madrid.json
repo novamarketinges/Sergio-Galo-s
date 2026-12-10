@@ -1,0 +1,240 @@
+{
+  "servicio": "marketing-digital",
+  "ciudad": "Madrid",
+  "fecha": "2026-12-10",
+  "intro": [
+    "Madrid es la plaza con más agencias de marketing digital de España y también la más variada. Conviven consultoras con cientos de empleados y presencia internacional con agencias pensadas para empresas medianas, y no todas sirven para el mismo tipo de proyecto.",
+    "Esta lista reúne agencias de marketing digital con oficina en Madrid, con los servicios que ofrece cada una y los datos que publican en su propia web. Al final tienes los criterios para compararlas."
+  ],
+  "agencias": [
+    {
+      "nombre": "Good Rebels",
+      "web": "https://www.goodrebels.com/es/",
+      "direccion": "Gta. Quevedo, 6 · 28015 Madrid",
+      "servicios": [
+        "SEO",
+        "Google Ads",
+        "Redes sociales",
+        "Analítica web",
+        "CRO",
+        "Amazon y marketplaces"
+      ],
+      "descripcion": "Agencia digital que cubre estrategia e investigación, diseño de experiencia, social media, medios de performance, datos y reputación. Trabaja con la dirección de las empresas en procesos de transformación y crecimiento a través de canales digitales. Está orientada a grandes marcas y tiene oficinas en varias ciudades de España, Reino Unido y México.",
+      "dato": "Oficinas en Madrid, Barcelona, Bilbao, Brighton y Ciudad de México",
+      "servicios_originales": [
+        "Estrategia e investigación",
+        "Experiencia y diseño",
+        "Social media",
+        "Performance y medios",
+        "Datos y analítica"
+      ],
+      "descripcion_ampliada": [
+        "El grupo, con más de cien profesionales, se organiza en marcas. Good Rebels Creative cubre publicidad, social media y experiencias de marca, Muskae el diseño estratégico y el producto digital, Kuantik las soluciones de crecimiento con IA y Aukera la analítica y la visualización de datos. Nordia se ocupa de la estrategia de medios, y la agencia produce el pódcast Rebel Intel y participa en el Foro IA.",
+        "Su unidad estudio34 lleva el SEO, el SEM y el CRO. Diseña estrategias coordinadas de búsqueda orgánica y de pago para web, shopping, imágenes, voz y resultados locales, crea los contenidos necesarios y trabaja la popularidad de cada sitio. La misma área cubre campañas en redes sociales, compra programática con optimización de pujas, marketplaces como Amazon y analítica con modelos de atribución y cuadros de mando."
+      ]
+    },
+    {
+      "nombre": "Redegal",
+      "web": "https://www.redegal.com/es/",
+      "direccion": "Paseo de la Castellana, 163 · 28046 Madrid",
+      "servicios": [
+        "SEO",
+        "GEO e IA",
+        "Tiendas online",
+        "Analítica web",
+        "CRO",
+        "Inbound y automatización"
+      ],
+      "descripcion": "Compañía digital que une estrategia, tecnología, datos, inteligencia artificial y marketing. Ofrece consultoría digital, desarrollo de ecommerce, web y apps, analítica y automatización, SEO y GEO, paid media, CRM y CRO. Su trabajo está orientado a que las empresas capten clientes, aumenten ventas y mejoren su rentabilidad.",
+      "dato": "Cotiza en BME Growth y declara más de 130 profesionales",
+      "servicios_originales": [
+        "Consultoría digital",
+        "Ecommerce, web y apps",
+        "Analítica y automatización",
+        "SEO y GEO",
+        "Paid media",
+        "CRM y CRO"
+      ],
+      "descripcion_ampliada": [
+        "La compañía se fundó en 2004 y tiene su sede central en Ourense, con oficinas también en A Coruña, Madrid, Barcelona y Ciudad de México. Sus proyectos siguen tres fases. ASSESS sirve para entender y priorizar, BUILD para diseñar y ejecutar y RUN para medir y evolucionar. Puede acompañar todo el proceso o empezar por un reto concreto, y trabaja con empresas de distintos sectores y tamaños.",
+        "Ha desarrollado productos propios como Binnacle Data y Boostic.cloud, orientados a la venta y la toma de decisiones, además de OunIA para el acceso gobernado a datos con IA y Ergia para el desarrollo asistido. Muestra acreditaciones de Google Partner Premier 2026, Meta Business Partner, Shopify, BigCommerce, Adobe y Salesforce, y entre sus casos de marketing figuran migraciones SEO."
+      ]
+    },
+    {
+      "nombre": "Torres y Carrera",
+      "web": "https://torresycarrera.com/",
+      "direccion": "C/ Velázquez, 109 · 28006 Madrid",
+      "servicios": [
+        "SEO",
+        "Auditoría SEO",
+        "Contenidos",
+        "Google Ads",
+        "Social Ads",
+        "Redes sociales",
+        "Analítica web",
+        "CRO",
+        "Email marketing",
+        "Inbound y automatización"
+      ],
+      "descripcion": "Consultora de comunicación estratégica y marketing digital con oficina en la calle Velázquez. Ofrece comunicación corporativa, marketing digital, branded content, diseño y creatividad, eventos y gestión de crisis. Trabaja con clientes nacionales e internacionales que necesitan unir reputación y presencia digital.",
+      "dato": "Fundada en 2003, con más de 60 profesionales",
+      "servicios_originales": [
+        "Comunicación estratégica",
+        "Marketing digital",
+        "Branded content",
+        "Diseño y creatividad",
+        "Eventos"
+      ],
+      "descripcion_ampliada": [
+        "Paula Carrera y Xurxo Torres fundaron la consultora, que hoy tiene oficinas en Madrid, Vigo, Barcelona, Valencia, Lisboa y Ciudad de México. En 2016 impulsó COMbyCOM, un grupo iberoamericano de comunicación con agencias en España, Portugal, Brasil, México y Argentina. Organiza parte de su trabajo en áreas de salud, consumo y corporativo, y ofrece también public affairs, asesoría ESG y formación de portavoces.",
+        "Su área de marketing digital abarca consultoría y planificación estratégica, auditorías de posicionamiento, social media, social CRM, marketing de influencers y PR digital. Incluye además posicionamiento SEO, Google Ads y social ads, marketing de contenidos e inbound, email marketing, producción web, analítica, CRM y CRO, junto con formación digital in company. Gestiona su acción social a través de la Fundación Alba Torres Carrera, creada en 2004."
+      ]
+    },
+    {
+      "nombre": "Making Science",
+      "web": "https://www.makingscience.com/es/",
+      "direccion": "Calle López de Hoyos, 135 · 28002 Madrid",
+      "servicios": [
+        "SEO",
+        "Contenidos",
+        "GEO e IA",
+        "Analítica web",
+        "Amazon y marketplaces"
+      ],
+      "descripcion": "Consultora de tecnología y marketing que ayuda a las empresas a acelerar sus capacidades digitales con inteligencia artificial. Organiza sus servicios en tecnología e IA, creatividad y contenido, medición, y medios y personalización. Trabaja con grandes marcas de sectores como retail y energía.",
+      "dato": "Declara más de 800 empleados y oficinas en 18 países",
+      "servicios_originales": [
+        "Tecnología e IA",
+        "Creatividad y contenido",
+        "Medición",
+        "Medios y personalización"
+      ],
+      "descripcion_ampliada": [
+        "Creada en España en 2016, empezó a cotizar en BME Growth y Euronext en 2020. Su modelo de inteligencia híbrida combina la ejecución con IA y el criterio de sus especialistas, con más de 400 ingenieros en plantilla. Ha desarrollado ad-machina, una plataforma de agentes de IA que cubre análisis, contenido, activación y optimización. Es Google Full Stack Sales Partner y muestra insignias de Meta, Amazon Ads y TikTok.",
+        "Dentro de medios y personalización incluye SEO y GEO, con un marco de tres pilares para ganar visibilidad, reforzar la marca y controlar el relato en las respuestas de IA, tanto en Google como en LLMs y búsqueda social. Esa área trabaja en cuatro pasos, conocer, crear, activar y optimizar, y suma paid media, televisión conectada y lineal y automatización. Sus oficinas de Madrid y Chicago tienen certificación ISO 9001, 14001 y 27001."
+      ]
+    },
+    {
+      "nombre": "t2ó",
+      "web": "https://www.t2o.com/",
+      "direccion": "Edificio Eurocentro, Poeta Joan Maragall, 1 · 28020 Madrid",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "Link building",
+        "Contenidos",
+        "Social Ads",
+        "Tiendas online",
+        "Analítica web",
+        "CRO",
+        "Amazon y marketplaces"
+      ],
+      "descripcion": "Compañía de marketing digital y tecnología que busca acelerar los resultados de negocio de sus clientes. Ofrece SEO, paid search, paid social, analítica, ecommerce y marketplaces y CRO. Se integra con los equipos de cada cliente y sitúa a las audiencias en el centro de la estrategia.",
+      "dato": "Oficinas en Madrid, Barcelona, Ciudad de México, Houston, Trento y Milán",
+      "servicios_originales": [
+        "SEO",
+        "Paid search",
+        "Paid social",
+        "Analítica",
+        "Ecommerce y marketplaces",
+        "CRO"
+      ],
+      "descripcion_ampliada": [
+        "Pertenece al grupo t2ó ONE, que reúne a más de 500 personas en diez países. Trabaja con el marco Connect, Convert, Grow, que ordena cada proyecto en cuatro capas: arquitectura de audiencias, de canales, de contenidos y mensajes, y de datos y tecnología. Sus proyectos los llevan equipos pequeños de investigadores, diseñadores, estrategas y perfiles técnicos sénior. Muestra insignias de Google Partner Premier, Google Sales Partner y Meta Business Partner.",
+        "En SEO se centra en la visibilidad de marca y el crecimiento del tráfico orgánico, con estrategia de palabras clave, link building, social strategy y SEO local. Su oferta incluye además martech, compra programática, creatividad para display, email y vídeo, programas de generación de demanda con SDR, estrategia de contenidos, campañas en medios convencionales y afiliación. También desarrolla customIQ, un proyecto de IA aplicada al marketing digital."
+      ]
+    },
+    {
+      "nombre": "Dobuss",
+      "web": "https://www.dobuss.es/",
+      "direccion": "C. del Carmen, 4 · 28013 Madrid",
+      "servicios": [
+        "SEO",
+        "SEO técnico",
+        "SEO internacional",
+        "Link building",
+        "GEO e IA",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online",
+        "Analítica web",
+        "Amazon y marketplaces"
+      ],
+      "descripcion": "Agencia de marketing digital que cubre SEO, paid media, redes sociales, diseño web, ecommerce y marketplaces y analítica digital. Indica que trabaja con empresas de gran tamaño, marcas consolidadas y proyectos complejos. Su oficina de Madrid está en la calle del Carmen.",
+      "dato": "Sede en Córdoba y oficinas en varias ciudades españolas",
+      "servicios_originales": [
+        "SEO",
+        "Paid media",
+        "Redes sociales",
+        "Diseño web",
+        "Ecommerce y marketplaces",
+        "Analítica digital"
+      ],
+      "descripcion_ampliada": [
+        "Resume su forma de trabajar en la idea IA-Powered + Human-Led, en la que la IA apoya los procesos y los especialistas toman las decisiones. Cada cliente tiene un project manager como contacto directo, que prioriza y coordina, y un equipo técnico por especialidad que ejecuta las optimizaciones. Declara más de 90 especialistas y oficinas en trece ciudades, y muestra insignias de Google Partner, Meta Business Partner, Amazon Ads Advanced Partner y PrestaShop.",
+        "El proceso SEO tiene cuatro pasos: briefing inicial, auditoría, hoja de ruta priorizada por impacto y seguimiento con informes y reuniones de revisión. Incluye SEO técnico y migraciones, link building en medios del sector con revisión del perfil de enlaces, GEO para aparecer en ChatGPT, Gemini o Perplexity, SEO para tiendas en Shopify, PrestaShop, WordPress o Magento y SEO internacional con hreflang y enlaces locales en cada país."
+      ]
+    },
+    {
+      "nombre": "Azurally",
+      "web": "https://azurally.com/",
+      "direccion": "C/ Orense, 70 · Madrid",
+      "servicios": [
+        "SEO",
+        "SEO técnico",
+        "Auditoría SEO",
+        "SEO internacional",
+        "GEO e IA",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online",
+        "Analítica web",
+        "Amazon y marketplaces"
+      ],
+      "descripcion": "Agencia que combina marketing digital, inteligencia artificial y desarrollo. Ofrece estrategia de marketing, SEO, paid media, social media y desarrollo web para negocios de distintos tamaños. Su oficina de Madrid está en la calle Orense.",
+      "dato": "Oficinas en varias ciudades de España, Portugal y Latinoamérica",
+      "servicios_originales": [
+        "Estrategia de marketing",
+        "SEO",
+        "Paid media",
+        "Social media",
+        "Inteligencia artificial",
+        "Desarrollo web"
+      ],
+      "descripcion_ampliada": [
+        "Madrid es su sede central, y desde 2011 acompaña a empresas en sus proyectos digitales. Reúne un equipo multidisciplinar y multilingüe con perfiles de desarrollo, social media y PR, datos, paid media, creatividad y UX, y puede trabajar en 33 idiomas. Desarrolla sobre Sitecore, Drupal, Magento, WordPress, Salesforce o Strapi, y en 2026 obtuvo la certificación de Vercel Solution Partner.",
+        "Dentro del SEO ofrece estrategia, auditorías técnicas, contenidos, migraciones web y nuevas webs preparadas para posicionar. Su línea de GEO trabaja la presencia en ChatGPT, Perplexity, Gemini y los AI Overviews de Google, y la amplía con comercio agéntico y webs preparadas para agentes de IA. También optimiza la visibilidad en tiendas de aplicaciones, YouTube, TikTok y marketplaces como Amazon, y diseña cuadros de mando a medida."
+      ]
+    },
+    {
+      "nombre": "Cyberclick",
+      "web": "https://www.cyberclick.es/",
+      "direccion": "Rodríguez San Pedro, 2 · 28015 Madrid",
+      "servicios": [
+        "SEO",
+        "SEO técnico",
+        "GEO e IA",
+        "Social Ads",
+        "Analítica web",
+        "CRO",
+        "Email marketing",
+        "Inbound y automatización",
+        "Amazon y marketplaces"
+      ],
+      "descripcion": "Agencia de marketing digital, ventas e inteligencia artificial que agrupa sus servicios en contenido, datos, tecnología, medios y asesoría digital. Ofrece inbound marketing, paid media, Social Ads, email marketing, analítica y CRO. Muestra casos de marcas de alimentación, retail, educación y turismo, y tiene oficinas en Barcelona y Madrid.",
+      "dato": "Oficinas en Barcelona y Madrid",
+      "servicios_originales": [
+        "Inbound marketing",
+        "Paid media",
+        "Social Ads",
+        "Data analytics",
+        "CRM",
+        "Email marketing"
+      ],
+      "descripcion_ampliada": [
+        "Con más de 25 años de recorrido, hoy está integrada en el grupo europeo Siloy. Su metodología Funnel Advertising invierte el embudo de conversión para buscar resultados desde el arranque de las campañas, y People-Led Marketing orienta el crecimiento de las marcas a los cambios en su relación con el consumidor. Trabaja con HubSpot desde 2012 y tiene acreditaciones de Google, Meta, TikTok, Microsoft Advertising y Amazon Ads.",
+        "Plantea el GEO como complemento del SEO tradicional para que la marca aparezca citada en ChatGPT, Gemini, Claude y Perplexity. Incluye auditoría con comparativa frente a competidores, plan de contenidos informativos y transaccionales, SEO técnico y arquitectura web, estudios propios y otros contenidos citables, menciones en medios y monitorización de prompts con informes. Su área de asesoría digital suma growth marketing, auditorías digitales y formación in company."
+      ]
+    }
+  ]
+}

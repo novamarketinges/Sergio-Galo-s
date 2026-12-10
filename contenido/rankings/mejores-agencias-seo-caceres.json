@@ -1,0 +1,188 @@
+{
+  "servicio": "seo",
+  "ciudad": "Cáceres",
+  "consultor": "caceres",
+  "fecha": "2027-01-11",
+  "intro": [
+    "En Cáceres las agencias se reparten entre la capital y Plasencia, con clientes de turismo rural, hostelería, comercio y sector agroalimentario.",
+    "Esta lista reúne agencias SEO con oficina en la provincia de Cáceres, con los servicios que ofrece cada una y los datos que publican en su propia web. Al final tienes los criterios que yo usaría para compararlas."
+  ],
+  "agencias": [
+    {
+      "nombre": "Netbulb",
+      "web": "https://agenciaseonetbulb.com/",
+      "direccion": "Calle Segovia, 10 · 10005 Cáceres",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Auditoría SEO",
+        "Link building",
+        "Contenidos",
+        "GEO e IA",
+        "Google Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Analítica web",
+        "CRO"
+      ],
+      "descripcion": "Netbulb es una agencia de marketing digital especializada en SEO con oficinas en Cáceres y Madrid. Ofrece SEO avanzado, optimización para motores generativos, campañas SEM, marketing de contenidos, automatización, analítica de datos y CRO. También realiza diseño web, estrategia de marca, gestión de redes sociales y proyectos de inteligencia artificial. Trabaja con empresas medianas, corporaciones y scale-ups, además de autónomos y startups, en sectores como salud, tecnología, industria o turismo.",
+      "dato": "En activo desde 2015, con otra oficina en Madrid.",
+      "servicios_originales": [
+        "SEO",
+        "GEO",
+        "SEM",
+        "Marketing de contenidos",
+        "Diseño web",
+        "Analítica y CRO"
+      ],
+      "descripcion_ampliada": [
+        "Trabaja en cinco etapas: auditoría técnica SEO con análisis de competidores y mapa de palabras clave, plan con objetivos medibles y hoja de ruta trimestral por sprints, ejecución, medición con paneles de Looker Studio y atribución de ingresos, y optimización con revisiones semanales y pruebas A/B. Cada cliente trata con el responsable de cada canal, y la agencia recomienda un mínimo de seis meses en los proyectos SEO.",
+        "El área SEO abarca auditorías técnicas, estrategia de palabras clave, link building, Core Web Vitals, SEO local, datos estructurados, SEO programático e internacional. Para buscadores generativos trabaja la citabilidad, AEO, AI Overviews, el rastreo de bots de IA, llms.txt y la medición de menciones de marca en respuestas de IA. Ha creado herramientas gratuitas como la extensión SEOwer para Chrome y muestra el distintivo Google Premier Partner."
+      ]
+    },
+    {
+      "nombre": "Mediaprogramas",
+      "web": "https://www.mediaprogramas.com/",
+      "direccion": "C/ María Auxiliadora, 1 · 10002 Cáceres",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "Link building",
+        "Contenidos",
+        "Google Ads",
+        "Redes sociales",
+        "Analítica web",
+        "Branding"
+      ],
+      "descripcion": "Mediaprogramas es una agencia de marketing de contenidos con oficina en Cáceres. En su área de analítica y tráfico ofrece consultoría y optimización SEO, SEO local, linkbuilding, Google Discover y publicidad digital. Trabaja también la arquitectura y redacción de contenidos web, la gestión de redes sociales, el diseño de imagen de marca y el marketing gastronómico. Atiende a marcas de alimentación, hostelería e instituciones, y es agente digitalizador del programa Kit Consulting.",
+      "dato": "Crea contenidos desde 2004.",
+      "servicios_originales": [
+        "Consultoría y optimización SEO",
+        "SEO local",
+        "Linkbuilding",
+        "Contenidos web y redes sociales",
+        "Diseño e imagen de marca"
+      ],
+      "descripcion_ampliada": [
+        "Cada proyecto parte de una auditoría previa para centrar el trabajo en los servicios que realmente necesita el cliente. El área de posicionamiento incluye estudio de palabras clave, edición de contenidos SEO, analítica web y de SERP, optimización de métricas y campañas de SEM y paid media, y en SEO local trabaja para acercar los productos de cada negocio a su público cercano.",
+        "Entre los perfiles que presenta hay marketing y ventas, diseño gráfico y web, community management y estrategia, y redacción SEO con gestión de redes sociales. Su división gastronómica diseña campañas, cubre eventos en directo, edita recetarios y produce fotografía y vídeo de producto y de recetas. También elabora contenidos de afiliación, textos creativos y eslóganes, dosieres de marca y webs en varios idiomas."
+      ]
+    },
+    {
+      "nombre": "TOPE digital",
+      "web": "https://topedigital.com/",
+      "direccion": "Plaza de la Concepción, 8 · 10003 Cáceres",
+      "servicios": [
+        "SEO",
+        "Auditoría SEO",
+        "Contenidos",
+        "GEO e IA",
+        "Google Ads",
+        "Social Ads",
+        "Redes sociales",
+        "Diseño web"
+      ],
+      "descripcion": "TOPE digital es una agencia de marketing digital con oficina en el centro de Cáceres. Ofrece SEO y GEO como servicio propio y lo incluye en sus planes de posicionamiento y de web. Sus demás servicios son diseño y desarrollo web, optimización de redes sociales, campañas en Google Ads y Meta Ads y aplicaciones personalizadas. Organiza su oferta en planes cerrados para negocios que buscan visibilidad y alcance.",
+      "dato": "",
+      "servicios_originales": [
+        "SEO y GEO",
+        "Diseño y desarrollo web",
+        "Redes sociales",
+        "Google Ads y Meta Ads",
+        "Aplicaciones personalizadas"
+      ],
+      "descripcion_ampliada": [
+        "Su método se divide en cuatro etapas: estrategia, diseño, desarrollo y soporte. El plan de posicionamiento incluye mantenimiento web, SEO, GEO y optimización del perfil de empresa en Google, y el plan web suma diseño, desarrollo y mantenimiento con SEO y GEO incorporados. Otros planes combinan Google Ads y Meta Ads con publicidad en pantallas, o la optimización de redes sociales con el mantenimiento de la web.",
+        "Como servicio independiente ofrece una auditoría SEO completa que busca los factores que limitan la visibilidad, analiza el comportamiento de los usuarios cuando las visitas no generan resultados y evalúa la presencia online para optimizar recursos. Propone también un análisis web gratuito, un pack de marketing 360° gestionado por especialistas y un servicio de creación de contenido para bodas."
+      ]
+    },
+    {
+      "nombre": "Somosecommerce",
+      "web": "https://somosecommerce.es/",
+      "direccion": "Av. Dolores Ibárruri, 34, despacho 4 · 10600 Plasencia (Cáceres)",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "SEO para ecommerce",
+        "GEO e IA",
+        "Google Ads",
+        "Social Ads",
+        "Diseño web",
+        "Tiendas online",
+        "Analítica web",
+        "Email marketing",
+        "Amazon y marketplaces"
+      ],
+      "descripcion": "Somosecommerce es una agencia de marketing y diseño web con oficina en Plasencia, orientada al comercio electrónico. Ofrece SEO para tiendas online, SEO local y posicionamiento en las respuestas de asistentes de inteligencia artificial. Diseña tiendas en WooCommerce, Shopify y PrestaShop, crea academias online y gestiona campañas en Google Ads, Meta Ads y TikTok Ads, además de analítica y email marketing. Trabaja con tiendas online de toda España, pymes y autónomos.",
+      "dato": "Muestra el distintivo Google Partner.",
+      "servicios_originales": [
+        "SEO para ecommerce",
+        "SEO local",
+        "Tiendas online",
+        "Diseño web",
+        "Google Ads y Meta Ads",
+        "Email marketing"
+      ],
+      "descripcion_ampliada": [
+        "El trabajo se organiza en cuatro pasos: auditoría de la tienda, el posicionamiento y las campañas, plan con prioridades y objetivos medibles, ejecución por un mismo equipo sin intermediarios e informes mensuales con ajustes según los datos. En SEO para tiendas online trabaja la arquitectura de categorías, las fichas de producto, el contenido y el SEO técnico. Ofrece además consultoría con auditoría y plan de acción para tiendas que ya venden.",
+        "Al frente está su fundador, ingeniero técnico en informática que declara más de 16 años en el comercio electrónico, atiende directamente a cada cliente y revisa cada decisión y cada texto aunque utilice IA. Muestra formación en Google Ads, Google Shopping, SEO y GEO e inteligencia artificial. Gestiona también la venta en marketplaces como Amazon, Miravia y TikTok Shop, junto con mantenimiento, hosting y servidores."
+      ]
+    },
+    {
+      "nombre": "PANORAMAWEB",
+      "web": "https://panoramaweb.es/",
+      "direccion": "Avenida de París, 10 · 10005 Cáceres",
+      "servicios": [
+        "SEO",
+        "Google Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online",
+        "Branding"
+      ],
+      "descripcion": "PANORAMAWEB es una empresa de desarrollo web y marketing digital con oficina en Cáceres. Ofrece servicios de SEO y SEM, con posicionamiento orientado a Cáceres y Badajoz, junto con marketing digital y gestión de redes sociales. Desarrolla páginas web, tiendas online y aplicaciones para iOS y Android, y trabaja el diseño gráfico, la realidad virtual y la adaptación a la normativa de protección de datos. Entre sus clientes hay empresas, fundaciones e instituciones públicas.",
+      "dato": "Actúa como agente digitalizador del Kit Digital.",
+      "servicios_originales": [
+        "SEO y SEM",
+        "Desarrollo web y tiendas online",
+        "Marketing digital y redes sociales",
+        "Aplicaciones móviles",
+        "Diseño gráfico"
+      ],
+      "descripcion_ampliada": [
+        "Cada cliente trata directamente con la persona responsable de su proyecto, desde el primer boceto hasta la entrega, y la empresa adapta sus horarios a los de sus clientes. Para el posicionamiento ofrece un estudio SEO de la marca y tres niveles de servicio (básico, mejorado y plus), con páginas específicas para Cáceres y Badajoz. Las webs se construyen con gestores de contenido o con código a medida.",
+        "Entre sus otros trabajos figuran la gestión de inscripciones y acreditaciones para eventos, con impresión de credenciales en el propio acto, y la producción de contenidos en 360° y realidad virtual con cámaras profesionales y drones. En diseño gráfico cubre desde el boceto hasta la impresión. Muestra el logotipo de la Cámara de Comercio de Cáceres y figura en el catálogo de diseño de Extremadura Empresarial."
+      ]
+    },
+    {
+      "nombre": "Navalmoral Digital",
+      "web": "https://www.navalmoral.digital/",
+      "direccion": "C/ Encinas, 1 (bajo) · 10520 Casatejada (Cáceres)",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Auditoría SEO",
+        "SEO internacional",
+        "Link building",
+        "Google Ads",
+        "Redes sociales",
+        "Diseño web"
+      ],
+      "descripcion": "Navalmoral Digital es una agencia de marketing digital con oficina en Casatejada, en la comarca de Navalmoral de la Mata. El SEO es uno de sus servicios principales, orientado a captar clientes a través de Google. Ofrece también diseño web, gestión de redes sociales y campañas SEM en Google Ads gestionadas por consultores certificados. Trabaja con tiendas online y pequeñas empresas de distintos sectores.",
+      "dato": "",
+      "servicios_originales": [
+        "SEO",
+        "Diseño web",
+        "Redes sociales",
+        "SEM y Google Ads"
+      ],
+      "descripcion_ampliada": [
+        "La auditoría SEO revisa la velocidad de carga, la estructura del sitio, la calidad del contenido y los enlaces entrantes. A partir de ella optimiza metaetiquetas, imágenes, contenidos y experiencia de usuario, desarrolla link building y gestiona la ficha de Google Business Profile para aparecer en el paquete local. También ofrece SEO internacional, con la estrategia adaptada a los buscadores y particularidades culturales de cada país.",
+        "En redes sociales analiza el proyecto y a la competencia para definir una estrategia sectorial con seguimiento posterior, y en SEM entrega informes mensuales y ajusta las campañas según los resultados. Las webs que diseña son a medida, adaptables a móviles y preparadas para SEO y conversión. Indica que trabaja con empresas de distintas ciudades españolas y que sus profesionales se forman de manera continua."
+      ]
+    }
+  ]
+}

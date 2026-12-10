@@ -1,0 +1,185 @@
+{
+  "servicio": "seo",
+  "ciudad": "Castellón",
+  "consultor": "castellon",
+  "fecha": "2026-12-29",
+  "intro": [
+    "En Castellón la oferta se concentra en la capital y en Vila-real, con agencias que conocen bien el sector cerámico, el turismo y el comercio.",
+    "Esta lista reúne agencias SEO con oficina en la provincia de Castellón, con los servicios que ofrece cada una y los datos que publican en su propia web. Al final tienes los criterios que yo usaría para compararlas."
+  ],
+  "agencias": [
+    {
+      "nombre": "Castellón Digital",
+      "web": "https://castellondigital.com/",
+      "direccion": "Avenida Rey Don Jaime I, 94, entresuelo 2 · 12001 Castellón de la Plana",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Contenidos",
+        "GEO e IA",
+        "Google Ads",
+        "Social Ads",
+        "Branding"
+      ],
+      "descripcion": "Castellón Digital es una agencia con oficina en la avenida Rey Don Jaime I de Castellón de la Plana. Su servicio de SEO combina optimización técnica y de contenidos, SEO local, mejora de Google Business Profile, enlazado interno y análisis de palabras clave y de la competencia local. Trabaja también la visibilidad en respuestas generadas por inteligencia artificial e informa sobre tráfico orgánico y contactos. Se dirige a inmobiliarias, negocios locales y empresas de construcción y reformas.",
+      "dato": "",
+      "servicios_originales": [
+        "SEO técnico",
+        "SEO local",
+        "Google Business Profile",
+        "Contenidos",
+        "Visibilidad en IA"
+      ],
+      "descripcion_ampliada": [
+        "Leonardo Cuevas Torres dirige la estrategia y un equipo que reúne diseño y maquetación web, redacción publicitaria y cuentas, y realización y edición audiovisual. El servicio de posicionamiento sigue tres pasos: diagnóstico de la web y de las búsquedas para priorizar el trabajo, implementación de mejoras técnicas, de contenido y de presencia local, y seguimiento con ajustes, comparando clics orgánicos con solicitudes de presupuesto.",
+        "Además del SEO, la agencia gestiona Google Ads y Meta Ads, diseño gráfico y editorial, publicidad exterior y automatizaciones con inteligencia artificial para WhatsApp, Instagram y TikTok. Ofrece también un área de cumplimiento digital con factura electrónica, ciberseguridad y protección de datos, y muestra el distintivo de partner autorizado de STEL Order. El primer paso de cualquier proyecto es un diagnóstico gratuito."
+      ]
+    },
+    {
+      "nombre": "SEO Web Castellón",
+      "web": "https://seowebcastellon.es/",
+      "direccion": "Calle San Luis, 167, local · 12550 Almazora",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "Auditoría SEO",
+        "GEO e IA",
+        "Diseño web"
+      ],
+      "descripcion": "SEO Web Castellón es la oficina en la provincia de la agencia SEO Web Sevilla, situada en Almazora. Ofrece posicionamiento web, consultoría y auditoría SEO y SEO local, además de servicios GEO como SEO para inteligencia artificial, auditoría y seguimiento de menciones. También diseña y mantiene páginas web. Sus sectores principales son clínicas, inmobiliarias, alojamientos turísticos, industria cerámica, empresas de reformas y restaurantes, aunque trabaja con cualquier pequeña o mediana empresa.",
+      "dato": "Es la oficina en Castellón de la agencia SEO Web Sevilla.",
+      "servicios_originales": [
+        "Posicionamiento web",
+        "Consultoría SEO",
+        "Auditoría SEO",
+        "SEO local",
+        "SEO para IA",
+        "Diseño web"
+      ],
+      "descripcion_ampliada": [
+        "Javier Pérez, que trabaja en SEO y diseño web desde 2012, atiende a cada cliente desde la primera llamada, mientras que Raúl Sánchez, fundador de la empresa, participa en la estrategia y revisa los proyectos antes de entregarlos. El método empieza con una revisión de búsquedas, competencia y web, sigue con un plan por escrito y presupuesto cerrado y aplica los cambios con aprobación del cliente.",
+        "Cada mes entrega un informe con posiciones, llamadas y formularios recibidos, y en GEO comprueba si asistentes como ChatGPT, Gemini o Copilot nombran al negocio. Para Google Maps trabaja la ficha, las reseñas y páginas propias por municipio. La auditoría gratuita revisa errores técnicos, títulos, textos, estructura y velocidad en móvil. Trabaja en toda la provincia, de la Plana al Alto Palancia y la costa norte."
+      ]
+    },
+    {
+      "nombre": "Digitus",
+      "web": "https://digitus.tv/",
+      "direccion": "Avinguda Sos Baynat, Espaitec 1 · 12006 Castelló de la Plana",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO internacional",
+        "Contenidos",
+        "GEO e IA",
+        "Google Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Inbound y automatización",
+        "Branding"
+      ],
+      "descripcion": "Digitus es una agencia de marketing B2B e industrial con estudio en Espaitec, en Castelló de la Plana. Ofrece posicionamiento orgánico en buscadores y posicionamiento en inteligencia artificial, junto con diseño web, branding, Google Ads, LinkedIn y redes sociales, CRM y automatización y consultoría de marketing. Trabaja con empresas industriales de maquinaria, metal, envase, instalaciones, energía, química e ingeniería, y con compañías que venden a otras empresas en la Comunitat Valenciana y el resto de España.",
+      "dato": "En activo desde 2005.",
+      "servicios_originales": [
+        "SEO",
+        "Posicionamiento en IA",
+        "Diseño web",
+        "Google Ads",
+        "CRM y automatización",
+        "Consultoría de marketing"
+      ],
+      "descripcion_ampliada": [
+        "Funciona como departamento de marketing externo, con un modelo de proyecto inicial, sea una web, una marca o una campaña, seguido de una cuota mensual y un único interlocutor. Su equipo de siete personas incluye perfiles de SEO, SEM y GEO, gestión de redes y estrategia de contenidos, diseño web y UX y diseño gráfico. Es partner oficial de Clientify y desarrolla webs accesibles según WCAG pensadas para licitaciones públicas.",
+        "El SEO arranca con una auditoría gratuita de la web y la competencia y un primer mes de puesta a punto técnica, ficha de Google Business y datos estructurados. Después optimiza páginas clave cada mes, corrige incidencias y sigue posiciones, con un informe mensual de una página sin tecnicismos. Los planes superiores añaden artículos, enlaces, SEO multilingüe y reunión mensual, y la visibilidad en IA se contrata aparte."
+      ]
+    },
+    {
+      "nombre": "Actúa Marketing Digital",
+      "web": "https://www.actua.es/",
+      "direccion": "Avda. Ferrandis Salvador, 50 · 12100 Grau de Castellón",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Auditoría SEO",
+        "SEO internacional",
+        "Link building",
+        "Google Ads",
+        "Diseño web",
+        "Tiendas online",
+        "Branding"
+      ],
+      "descripcion": "Actúa Marketing Digital es una agencia de publicidad y marketing con oficina en el Grau de Castellón. Su servicio de SEO y SEO local busca mejorar la visibilidad en buscadores con contenido original, incluidas las búsquedas locales y los resultados generados por inteligencia artificial. Gestiona campañas de Google Ads en búsqueda, display y vídeo, y diseña páginas web y tiendas online. También ofrece diseño gráfico, hosting y gestión de dominios. Trabaja con empresas y pymes.",
+      "dato": "Agencia Google Partner.",
+      "servicios_originales": [
+        "SEO y SEO local",
+        "Google Ads",
+        "Diseño web",
+        "Tiendas online",
+        "Diseño gráfico",
+        "Hosting"
+      ],
+      "descripcion_ampliada": [
+        "La auditoría SEO revisa indexación, rendimiento, arquitectura, contenidos, enlaces y posiciones, y entrega los problemas ordenados por impacto con un plan de resolución, a partir del cual se elabora el presupuesto. La estrategia separa búsquedas informativas y comerciales y agrupa las palabras clave en clústeres asignados a páginas concretas. Para tiendas online trabaja categorías, filtros, fichas de producto y datos estructurados de producto.",
+        "El linkbuilding se apoya en medios, directorios locales, asociaciones sectoriales y prensa provincial, sin granjas de enlaces. En SEO local configura Google Business Profile, define una estrategia de reseñas y aplica datos estructurados LocalBusiness. Los informes mensuales recogen palabras clave, tráfico orgánico, contactos y seguimiento en el mapa, y para fabricantes que exportan ofrece SEO internacional con arquitectura multiidioma."
+      ]
+    },
+    {
+      "nombre": "App Vinaròs",
+      "web": "https://appvinaros.com/",
+      "direccion": "Carrer del Molí, 2, entresuelo 13-14 · 12500 Vinaròs",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Google Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online"
+      ],
+      "descripcion": "App Vinaròs es una agencia de marketing digital con oficina en Vinaròs y tiendas en Vinaròs y Benicarló. Trabaja el SEO local para aparecer en Google y Google Maps en la provincia, con una auditoría inicial de la web, las palabras clave y la competencia, y lo combina con Google Ads. Además diseña páginas web y tiendas online, gestiona redes sociales, desarrolla software a medida y ofrece hosting. Atiende a hostelería, turismo, inmobiliarias, industria y servicios profesionales.",
+      "dato": "Tiene tiendas en Vinaròs y Benicarló.",
+      "servicios_originales": [
+        "SEO local",
+        "Google Ads",
+        "Diseño web",
+        "Tiendas online",
+        "Redes sociales",
+        "Software a medida"
+      ],
+      "descripcion_ampliada": [
+        "Además del trabajo digital funciona como tienda de informática, con reparación y venta de ordenadores, telefonía y gaming. Su equipo reúne perfiles de diseño y desarrollo web, SEO y SEM, redes sociales, desarrollo de aplicaciones, soporte técnico y formación. Desarrolla CRM y programas de facturación electrónica, incluido un TPV adaptado a VeriFactu, y ofrece hosting también para otras agencias.",
+        "El servicio de SEO y SEM sigue cuatro pasos: definición de objetivos, asesoramiento sobre la estrategia, puesta en marcha de las optimizaciones y campañas y seguimiento con comunicación continua. Incluye optimización técnica y de contenidos de la web, puesta a punto de Google Business Profile y campañas en Google Ads, Facebook e Instagram con informes de resultados. Las tiendas online se crean en WooCommerce o PrestaShop."
+      ]
+    },
+    {
+      "nombre": "La Nueva Fábrica",
+      "web": "https://lanuevafabrica.com/",
+      "direccion": "Av. Mallorca, 5 - 23 · 12593 Moncofa",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "Google Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Email marketing",
+        "Inbound y automatización",
+        "Branding"
+      ],
+      "descripcion": "La Nueva Fábrica es una agencia de marketing digital con oficina en Moncofa. Ofrece posicionamiento SEO para mejorar la posición de una web en buscadores como Google o Bing, que suele combinar con campañas SEM. Su catálogo incluye también diseño web, gestión de redes sociales, diseño gráfico, optimización de la ficha de Google Maps y publicidad en Facebook, Instagram y Google Ads. Trabaja con negocios locales de Castellón como restaurantes, inmobiliarias, gimnasios, clínicas y comercios.",
+      "dato": "",
+      "servicios_originales": [
+        "SEO",
+        "SEM",
+        "Diseño web",
+        "Redes sociales",
+        "Diseño gráfico",
+        "Fichas de Google Maps"
+      ],
+      "descripcion_ampliada": [
+        "Sus webs son responsive, incluyen botones directos para llamar o escribir por WhatsApp y se alojan en un servidor que administra la propia agencia, con el dominio registrado a nombre del cliente. Cada proyecto incluye un año de mantenimiento, el plazo medio de una web profesional ronda las tres o cuatro semanas y, tras el lanzamiento, ofrece planes opcionales de SEO y SEM.",
+        "En redes sociales trabaja con Facebook, Instagram, Threads, LinkedIn y YouTube, programa las publicaciones con Buffer, Metricool o Facebook Business Suite e incluye un análisis mensual de rendimiento, en planes sin permanencia. También crea campañas de inbound marketing con landing pages y email marketing en Mailchimp, y su área de branding abarca manual de marca, papelería, catálogos, rotulación y merchandising."
+      ]
+    }
+  ]
+}

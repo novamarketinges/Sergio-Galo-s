@@ -1,0 +1,199 @@
+{
+  "servicio": "seo",
+  "ciudad": "Valencia",
+  "consultor": "valencia",
+  "fecha": "2026-12-10",
+  "intro": [
+    "Valencia es uno de los mayores mercados de marketing digital del país, con agencias de todos los tamaños que trabajan para pymes, ecommerce y grandes cuentas.",
+    "Esta lista reúne agencias SEO con oficina en la provincia de Valencia, con los servicios que ofrece cada una y los datos que publican en su propia web. Al final tienes los criterios que yo usaría para compararlas."
+  ],
+  "agencias": [
+    {
+      "nombre": "agenciaSEO.eu",
+      "web": "https://agenciaseo.eu/",
+      "direccion": "Avenida del Puerto, 49, 2º · 46021 Valencia",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "Auditoría SEO",
+        "Link building",
+        "Contenidos",
+        "GEO e IA",
+        "Google Ads",
+        "Analítica web",
+        "Email marketing",
+        "Inbound y automatización"
+      ],
+      "descripcion": "agenciaSEO.eu es una agencia especializada en posicionamiento con oficinas en Valencia y Madrid. Su oferta SEO incluye auditorías, migraciones, previsiones de tráfico, SEO local, link building, consultoría, marketing de contenidos, recuperación de penalizaciones y GEO. La completa con campañas PPC, analítica web, automatización del marketing, email marketing e inteligencia artificial. Trabaja con empresas B2B y B2C de sectores como ecommerce, educación, industria, software y salud, en proyectos nacionales e internacionales.",
+      "dato": "Tiene una segunda oficina en Madrid.",
+      "servicios_originales": [
+        "Posicionamiento SEO",
+        "Auditoría SEO",
+        "Migraciones SEO",
+        "Link building",
+        "SEO local",
+        "Campañas PPC"
+      ],
+      "descripcion_ampliada": [
+        "Trabaja sin paquetes cerrados y prepara cada propuesta según la inversión y las necesidades del proyecto. El proceso tiene cuatro fases. Un análisis inicial revisa la web desde lo básico hasta los detalles técnicos, junto con la competencia y una propuesta de palabras clave. Después se aplican las mejoras on page con control mensual, se desarrolla el link building con desautorización de enlaces dañinos y se ajusta la estrategia según los resultados.",
+        "Elige las palabras clave según la etapa del embudo de conversión, con prioridad para las búsquedas que generan negocio frente al tráfico sin más. Además de Valencia y Madrid, atiende proyectos en Barcelona, Sevilla, Zaragoza y otras provincias. Muestra un distintivo de partner de ActiveCampaign y aplica la inteligencia artificial a la captación, la ejecución de campañas, la generación de contenido y la elaboración de informes."
+      ]
+    },
+    {
+      "nombre": "Softalian",
+      "web": "https://www.softalian.com/",
+      "direccion": "Calle de Uruguay, 13, pta. 504 · 46007 Valencia",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "Auditoría SEO",
+        "Link building",
+        "Contenidos",
+        "Google Ads",
+        "Diseño web",
+        "Analítica web"
+      ],
+      "descripcion": "Softalian es una agencia especializada en posicionamiento en buscadores con oficina en Valencia. Ofrece posicionamiento web, link building, consultoría SEO, auditoría on page, SEO local y recuperación de penalizaciones. También desarrolla tiendas online y webs corporativas y presta servicios de marketing online como PPC, SEM y analítica web. Gestiona además una red propia de portales temáticos. Trabaja con negocios de toda España, entre ellos tiendas online y webs corporativas.",
+      "dato": "En activo desde 2003.",
+      "servicios_originales": [
+        "Posicionamiento web",
+        "Link building",
+        "Consultoría SEO",
+        "Auditoría SEO",
+        "SEO local",
+        "Desarrollo web"
+      ],
+      "descripcion_ampliada": [
+        "Nacho Monterde dirige la agencia como CEO y director SEO y firma el blog SEO Azul, donde comparte métodos y casos de estudio. El equipo combina perfiles de SEO sénior, edición y creación de contenidos, dirección de arte, dirección técnica y desarrollo full stack. Su enfoque se declara white hat, con estrategias naturales y sin tácticas agresivas, y explica a cada cliente el objetivo y el resultado de cada acción.",
+        "Toda estrategia empieza con una auditoría SEO que detecta errores y posibles penalizaciones, seguida de una revisión técnica de títulos, encabezados, contenidos, enlaces internos y estructura HTML. Después llegan el análisis de palabras clave y de la competencia y, cuando el proyecto lo necesita, el link building con enlaces de webs temáticamente relacionadas y redacción de contenidos. Los informes mensuales recogen la situación de partida, las acciones realizadas y la evolución."
+      ]
+    },
+    {
+      "nombre": "Paco Rubén",
+      "web": "https://pacoruben.com/",
+      "direccion": "Calle Dénia, 73 · 46006 Valencia",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "SEO internacional",
+        "GEO e IA",
+        "Google Ads",
+        "Diseño web",
+        "Analítica web"
+      ],
+      "descripcion": "Paco Rubén es una agencia SEO con oficina en la calle Dénia de Valencia. Trabaja el posicionamiento en Google con SEO técnico, SEO local, autoridad y contenido estratégico, y el posicionamiento en inteligencia artificial mediante optimización AEO y GEO. Ofrece también Google Ads, analítica digital, diseño web y gestión de fichas de Google Maps. Atiende a clínicas privadas, inmobiliarias, despachos de abogados, empresas de energía e industria, centros de formación, ecommerce y negocios locales.",
+      "dato": "",
+      "servicios_originales": [
+        "Posicionamiento SEO",
+        "Posicionamiento en IA",
+        "Google Ads",
+        "Analítica digital",
+        "Diseño web",
+        "Fichas de Google Maps"
+      ],
+      "descripcion_ampliada": [
+        "Trabaja con un método propio, Rank-IA, que encadena cuatro pasos, una auditoría de la web, el mercado y la competencia, la optimización para buscadores y motores generativos, la captación con Google Ads y una medición que incluye tráfico, conversiones, resultados en IA y retorno de la inversión. Limita su cartera a un máximo de quince clientes activos y asigna a cada uno un responsable sénior directo con apoyo del resto del equipo.",
+        "Junto a Paco Rubén, que se ocupa de SEO, IA, Google Ads y analítica, el equipo incluye consultores de SEO e IA con perfiles de gestión de proyectos, SEO internacional y técnico, GEO y AEO, y diseñadoras especializadas en WordPress, conversión y ecommerce. El contenido se crea pensando tanto en los buscadores tradicionales como en los motores de IA, y el seguimiento se ofrece con paneles de analítica y contacto directo por WhatsApp."
+      ]
+    },
+    {
+      "nombre": "Esparta Digital",
+      "web": "https://espartadigital.com/",
+      "direccion": "C/ Convento Santa Clara, 1, pta. 12 · 46002 Valencia",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Auditoría SEO",
+        "SEO internacional",
+        "Link building",
+        "Contenidos",
+        "GEO e IA",
+        "Google Ads",
+        "Social Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online",
+        "Analítica web",
+        "CRO",
+        "Inbound y automatización",
+        "Reputación online",
+        "Amazon y marketplaces"
+      ],
+      "descripcion": "Esparta Digital es una agencia de marketing digital con sede principal en Valencia y una segunda oficina en Paterna. Su oferta reúne SEO y optimización para buscadores de inteligencia artificial, SEM, Social Ads, publicidad programática, redes sociales, contenidos, automatización del marketing, CRO, analítica y diseño y desarrollo web. Organiza el trabajo en equipos de especialistas de distintas disciplinas. Trabaja con empresas industriales y con marcas de restauración, vino y sector químico y farmacéutico.",
+      "dato": "Google Partner y HubSpot Gold Partner, con segunda oficina en Paterna.",
+      "servicios_originales": [
+        "SEO y GEO",
+        "SEM",
+        "Social Ads",
+        "CRO",
+        "Diseño y desarrollo web",
+        "Automatización del marketing"
+      ],
+      "descripcion_ampliada": [
+        "El servicio SEO sigue cinco fases. Arranca con un análisis inicial que incluye auditoría técnica, investigación de palabras clave y estudio de la competencia, continúa con la optimización on page de arquitectura, contenidos, velocidad y experiencia de usuario, y sigue con la estrategia de contenidos, la construcción de autoridad mediante enlaces y reputación digital y una última fase de monitorización con informes y mejora continua.",
+        "Su catálogo SEO cubre también el posicionamiento local, el de tiendas online y el internacional, con estrategias multilingües y multirregión. En GEO adapta el contenido y la estructura de cada web para que los sistemas de inteligencia artificial identifiquen y recomienden la marca. Trabaja con Semrush, Search Console, Ahrefs, Screaming Frog y SE Ranking, y muestra además distintivos de partner de Amazon Ads y de Shopify."
+      ]
+    },
+    {
+      "nombre": "Xufa Estudio",
+      "web": "https://xufa.es/",
+      "direccion": "Avenida del Oeste, 23, P3 · 46001 Valencia",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "Auditoría SEO",
+        "Link building",
+        "Google Ads",
+        "Diseño web",
+        "Tiendas online",
+        "Analítica web",
+        "Branding"
+      ],
+      "descripcion": "Xufa Estudio es una agencia de marketing digital, diseño web y posicionamiento SEO con oficina en Valencia. Su servicio de SEO parte de una auditoría inicial y continúa con estudio de palabras clave y competencia, SEO on page, link building, SEO local en Google Maps y seguimiento con Google Analytics, Search Console y Ahrefs. Ofrece además diseño web, tiendas online, SEM, UX/UI, software a medida y visibilidad en chats de inteligencia artificial. Trabaja con negocios locales de Valencia y Castellón.",
+      "dato": "",
+      "servicios_originales": [
+        "Auditoría SEO",
+        "SEO on page y off page",
+        "SEO local",
+        "Diseño web",
+        "Tiendas online",
+        "SEM"
+      ],
+      "descripcion_ampliada": [
+        "Jaime y Ayrton cofundaron el estudio, que reúne perfiles de diseño UX/UI, diseño gráfico, desarrollo frontend y fullstack y WordPress, con parte del equipo como colaboradores. Los proyectos web empiezan con una reunión o videollamada para conocer el encargo, siguen con una propuesta de diseño y estructura interna y se desarrollan con un calendario de entregas por semanas una vez validado el diseño.",
+        "Al entregar cada web da de alta los contenidos en Search Console, instala Analytics, configura un plugin de SEO, añade las páginas legales y forma al cliente para gestionarla, con una cuota de mantenimiento opcional. En tiendas WooCommerce configura la pasarela de pago y los envíos. Entre sus proyectos hay joyerías, estudios de arquitectura, escuelas de arte, clínicas dentales y administraciones públicas. Figura como socio de AJEV y ADCV."
+      ]
+    },
+    {
+      "nombre": "SEO Solutions",
+      "web": "https://seosolutions.es/",
+      "direccion": "Valencia",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Auditoría SEO",
+        "Link building",
+        "GEO e IA",
+        "Google Ads",
+        "Diseño web",
+        "CRO"
+      ],
+      "descripcion": "SEO Solutions es una agencia de marketing online con sede central en Valencia. Su estrategia de posicionamiento combina SEO on page y off page, SEO local con Google Business Profile y optimización para buscadores de inteligencia artificial mediante datos estructurados. También gestiona campañas de Google Ads, diseña webs orientadas a velocidad y experiencia de usuario y ofrece hosting gestionado, ciberseguridad y mantenimiento técnico. Atiende a negocios locales de Valencia y a empresas que se expanden a otras zonas.",
+      "dato": "Google Partner en Google Ads.",
+      "servicios_originales": [
+        "SEO y GEO",
+        "SEO local",
+        "Google Ads",
+        "Diseño web",
+        "Hosting y mantenimiento"
+      ],
+      "descripcion_ampliada": [
+        "Su método, que llama Tríada de Crecimiento, une SEO, optimización de la conversión y rendimiento web. En la parte técnica trabaja el presupuesto de rastreo, las Core Web Vitals, el tiempo de respuesta del servidor y la indexación mobile first, y en contenidos organiza clústeres temáticos, elimina canibalizaciones y orienta cada página a la intención de búsqueda. El SEO local incluye también la adaptación a las búsquedas por voz.",
+        "El primer paso es una auditoría SEO en la que el equipo revisa el caso y explica qué haría y con qué prioridad. La estructura interna combina un departamento técnico, de ingeniería y de marketing digital con un equipo de cuentas que deriva cada asunto al especialista adecuado. Ofrece además publicidad en chatbots y buscadores generativos, servidores VPS gestionados y copias de seguridad externas diarias, y no exige permanencia."
+      ]
+    }
+  ]
+}

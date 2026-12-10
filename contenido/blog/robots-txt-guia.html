@@ -1,0 +1,151 @@
+<!--
+{
+  "titulo": "Robots.txt: qué es, para qué sirve y errores que conviene evitar",
+  "metaTitulo": "Robots.txt explicado con ejemplos y errores comunes | Sergio Galo's",
+  "descripcion": "Qué hace el archivo robots.txt, qué no puede hacer, cómo se escribe y los errores que más veo al revisar webs de pequeñas empresas, con ejemplos listos para adaptar.",
+  "extracto": "Un archivo de pocas líneas que decide qué puede rastrear Google en tu web. Cómo se escribe, qué límites tiene y los fallos que más se repiten.",
+  "tema": "SEO técnico",
+  "fecha": "2026-12-12",
+  "resumen": [
+    "El robots.txt controla qué URLs pueden visitar los rastreadores. No controla qué páginas aparecen en Google.",
+    "Para sacar una página de los resultados se usa la etiqueta noindex, y para que Google pueda leerla esa página no debe estar bloqueada en robots.txt.",
+    "La mayoría de webs pequeñas necesita un archivo muy corto. Cuantas más reglas tiene, más fácil es bloquear algo importante sin darse cuenta."
+  ],
+  "faq": [
+    { "p": "¿Es obligatorio tener un archivo robots.txt?", "r": "No. Si el archivo no existe, los buscadores entienden que pueden rastrear toda la web. Aun así conviene tenerlo, aunque solo sea para indicar dónde está el sitemap y para que el servidor no devuelva un error cada vez que un rastreador lo pide." },
+    { "p": "¿Puedo usar robots.txt para que una página no salga en Google?", "r": "No es la herramienta adecuada. Una URL bloqueada puede seguir apareciendo en los resultados si otras páginas la enlazan, normalmente sin descripción. Para que no aparezca hay que permitir el rastreo y añadir una etiqueta noindex, o proteger la página con contraseña." },
+    { "p": "¿Cuánto tarda Google en ver los cambios del archivo?", "r": "Google guarda una copia del archivo y la renueva con frecuencia, por lo general en torno a un día. Desde el informe de robots.txt de Search Console puedes pedir que lo vuelva a leer si has corregido un error urgente." },
+    { "p": "¿Sirve para bloquear a los rastreadores de inteligencia artificial?", "r": "Sirve con los que declaran respetarlo. Varias empresas de inteligencia artificial publican el nombre de su rastreador para que puedas bloquearlo con una regla propia. El archivo es una petición y no una barrera técnica, de modo que un robot que decida ignorarlo podrá entrar igualmente." }
+  ]
+}
+-->
+
+<!-- portada -->
+<svg viewBox="0 0 400 240">
+  <rect class="cv-panel" x="56" y="26" width="288" height="188" rx="14"/>
+  <text x="74" y="53">robots.txt · raíz del dominio</text>
+  <rect class="cv-soft" x="72" y="64" width="256" height="29" rx="8"/>
+  <text class="cv-t-ink" x="84" y="82">User-agent: *</text>
+  <rect class="cv-soft" x="72" y="99" width="256" height="29" rx="8"/>
+  <text class="cv-t-ink" x="84" y="117">Disallow: /carrito/</text>
+  <rect class="cv-err-bg" x="258" y="105" width="60" height="17" rx="8.5"/><text class="cv-t-err" x="288" y="117" text-anchor="middle">bloquea</text>
+  <rect class="cv-soft" x="72" y="134" width="256" height="29" rx="8"/>
+  <text class="cv-t-ink" x="84" y="152">Disallow: /*?orden=</text>
+  <rect class="cv-err-bg" x="258" y="140" width="60" height="17" rx="8.5"/><text class="cv-t-err" x="288" y="152" text-anchor="middle">bloquea</text>
+  <rect class="cv-soft" x="72" y="169" width="256" height="29" rx="8"/>
+  <text class="cv-t-ink" x="84" y="187">Allow: /</text>
+  <rect class="cv-ok-bg" x="258" y="175" width="60" height="17" rx="8.5"/><text class="cv-t-ok" x="288" y="187" text-anchor="middle">permite</text>
+</svg>
+
+<!-- contenido -->
+<p>El robots.txt es un archivo de texto que vive en la raíz de tu dominio y les indica a los rastreadores qué partes de la web pueden visitar. Suele tener menos de diez líneas, casi nadie lo abre después de publicar la web y una sola línea mal puesta puede dejar todo el sitio fuera del alcance de Google. Por eso es lo primero que miro cuando una web ha perdido tráfico de golpe.</p>
+
+<p>En esta guía explico qué hace, qué límites tiene y cómo escribirlo sin sustos. No hace falta saber programar para entenderlo.</p>
+
+<h2>Qué es y dónde se encuentra</h2>
+
+<p>Cuando un rastreador como Googlebot llega a tu web, antes de pedir ninguna página busca el archivo en una dirección fija, que es el dominio seguido de <code>/robots.txt</code>. Si lo encuentra, lee las reglas y decide qué URLs puede solicitar. Si no existe, entiende que no hay restricciones.</p>
+
+<p>Hay tres detalles que conviene tener claros desde el principio.</p>
+
+<ul>
+  <li><strong>Solo vale en la raíz.</strong> Un robots.txt colocado dentro de una carpeta no tiene ningún efecto.</li>
+  <li><strong>Cada subdominio tiene el suyo.</strong> El archivo de <code>www.example.com</code> no se aplica a <code>tienda.example.com</code> ni al revés.</li>
+  <li><strong>Es público.</strong> Cualquiera puede leerlo escribiendo la dirección en el navegador. Puedes ver el tuyo ahora mismo.</li>
+</ul>
+
+<h2>Las directivas que vas a usar</h2>
+
+<p>El archivo se organiza en grupos. Cada grupo empieza indicando a qué rastreador se dirige y sigue con las rutas que ese rastreador puede o no puede visitar.</p>
+
+<table>
+  <thead>
+    <tr><th>Directiva</th><th>Qué hace</th><th>Ejemplo</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>User-agent</td><td>Indica a qué rastreador se aplican las reglas que vienen debajo. El asterisco significa todos</td><td><code>User-agent: *</code></td></tr>
+    <tr><td>Disallow</td><td>Pide que no se rastreen las URLs que empiezan por esa ruta</td><td><code>Disallow: /carrito/</code></td></tr>
+    <tr><td>Allow</td><td>Abre una excepción dentro de una ruta bloqueada</td><td><code>Allow: /wp-admin/admin-ajax.php</code></td></tr>
+    <tr><td>Sitemap</td><td>Señala la dirección completa del sitemap XML</td><td><code>Sitemap: https://www.example.com/sitemap.xml</code></td></tr>
+  </tbody>
+</table>
+
+<p>Google admite además dos comodines. El asterisco equivale a cualquier secuencia de caracteres y el símbolo del dólar marca el final de la URL. Con ellos se pueden escribir reglas como <code>Disallow: /*?orden=</code>, que afecta a cualquier dirección que contenga ese parámetro, o <code>Disallow: /*.pdf$</code>, que afecta a las que terminan en esa extensión.</p>
+
+<p>Cuando dos reglas se contradicen, Google aplica la más específica, que en la práctica es la que tiene la ruta más larga. El orden de las líneas dentro del grupo no cambia el resultado. Las rutas distinguen entre mayúsculas y minúsculas, así que <code>/Blog/</code> y <code>/blog/</code> son direcciones distintas para el archivo.</p>
+
+<h2>Lo que robots.txt no puede hacer</h2>
+
+<p>La mayor parte de los problemas que encuentro nacen de pedirle al archivo algo para lo que no sirve.</p>
+
+<h3>No saca páginas de Google</h3>
+<p>Bloquear el rastreo de una URL impide que Google lea su contenido, pero no impide que la indexe. Si otras páginas la enlazan, puede aparecer en los resultados con la dirección y poco más. Para retirar una página del índice se usa la etiqueta meta robots con el valor <code>noindex</code>, y aquí viene la trampa. Google solo ve esa etiqueta si puede entrar en la página. Si bloqueas la URL en robots.txt y además le pones noindex, nunca llegará a leer la segunda instrucción.</p>
+
+<h3>No protege información</h3>
+<p>El archivo es una petición de buena conducta. Los buscadores serios la respetan, pero no hay nada técnico que impida el acceso. Además, al ser público, listar en él carpetas privadas equivale a publicar un mapa de lo que quieres esconder. Lo que no debe verse se protege con contraseña o se retira del servidor.</p>
+
+<h3>No admite todas las instrucciones que circulan por ahí</h3>
+<p>Google dejó de admitir hace años la directiva noindex dentro de robots.txt y tampoco hace caso de <code>Crawl-delay</code>, que otros buscadores sí interpretan. Si copias un archivo de un tutorial antiguo, es probable que lleve líneas que hoy no hacen nada.</p>
+
+<div class="callout">
+  <span class="callout-title">La regla para no equivocarse</span>
+  Robots.txt decide qué se rastrea. La etiqueta noindex decide qué se indexa. Son dos herramientas distintas y casi nunca deben aplicarse a la vez sobre la misma URL.
+</div>
+
+<h2>Ejemplos que puedes adaptar</h2>
+
+<p>Para una web corporativa sin zonas privadas ni buscador interno, el archivo puede ser así de corto. Un <code>Disallow</code> vacío significa que no se bloquea nada.</p>
+
+<pre><code>User-agent: *
+Disallow:
+
+Sitemap: https://www.example.com/sitemap.xml</code></pre>
+
+<p>En una tienda online tiene sentido evitar que los rastreadores pierdan tiempo en el carrito, la cuenta de cliente y las combinaciones de ordenación de los listados.</p>
+
+<pre><code>User-agent: *
+Disallow: /carrito/
+Disallow: /mi-cuenta/
+Disallow: /*?orden=
+
+Sitemap: https://www.example.com/sitemap.xml</code></pre>
+
+<p>Y este es el que WordPress genera por defecto, que bloquea el panel de administración y deja abierta la única dirección de esa carpeta que la parte pública necesita.</p>
+
+<pre><code>User-agent: *
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php</code></pre>
+
+<p>Las rutas de los ejemplos son orientativas. Antes de copiar nada, comprueba cómo se llaman esas secciones en tu web, porque cada plataforma usa sus propias direcciones.</p>
+
+<h2>Errores que encuentro con más frecuencia</h2>
+
+<ol>
+  <li><strong>El bloqueo total heredado del desarrollo.</strong> Mientras se construye una web es habitual cerrarla con <code>Disallow: /</code>. Si esa línea llega a la versión publicada, Google deja de rastrear todas las páginas. Es el error más grave y también el más fácil de comprobar.</li>
+  <li><strong>Bloquear CSS y JavaScript.</strong> Google necesita esos archivos para ver la página como la ve un usuario. Si las carpetas de recursos del tema o de los plugins están bloqueadas, puede interpretar mal el contenido o la versión móvil.</li>
+  <li><strong>Bloquear páginas que tienen noindex.</strong> Lo he explicado arriba. La página se queda indexada porque Google no puede leer la orden de retirarla.</li>
+  <li><strong>Reglas demasiado amplias.</strong> Una línea como <code>Disallow: /p</code> no bloquea solo una carpeta. Bloquea todo lo que empiece por esa letra, incluidas <code>/productos/</code> y <code>/precios/</code>. Termina siempre las carpetas con una barra.</li>
+  <li><strong>Olvidar que cada subdominio va aparte.</strong> Tras una migración a un subdominio nuevo, el archivo antiguo no viaja con el contenido.</li>
+  <li><strong>Un servidor que falla al entregar el archivo.</strong> Si la dirección del robots.txt devuelve un error de servidor, Google puede frenar el rastreo de toda la web hasta que vuelva a responder. Que el archivo no exista no es un problema. Que dé error sí lo es.</li>
+</ol>
+
+<div class="callout callout-warn">
+  <span class="callout-title">Antes de publicar un rediseño</span>
+  Abre el robots.txt de la web nueva en el navegador el mismo día del lanzamiento. Se tarda diez segundos y evita el fallo que más tráfico hace perder en un cambio de web.
+</div>
+
+<h2>Cómo comprobar que funciona</h2>
+
+<p>Search Console tiene un informe de robots.txt dentro de los ajustes de la propiedad. Muestra qué archivos ha encontrado Google en tu dominio, cuándo los leyó por última vez y si detectó errores o avisos al interpretarlos. Desde ahí también puedes pedir una nueva lectura cuando hayas hecho un cambio.</p>
+
+<p>Para saber si una página concreta está afectada, usa la inspección de URLs. Pega la dirección y mira el apartado de rastreo. Si el archivo la bloquea, lo indica de forma expresa. El informe de páginas también agrupa las URLs afectadas bajo el motivo de bloqueo por robots.txt, y merece la pena repasar esa lista de vez en cuando por si se ha colado alguna página que te interesa posicionar.</p>
+
+<p>Una última comprobación útil es rastrear la web con una herramienta como Screaming Frog, que marca cada URL bloqueada y la línea exacta que la bloquea. Es uno de los puntos que reviso en el segundo paso de una <a href="/blog/auditoria-seo-paso-a-paso/">auditoría SEO</a>.</p>
+
+<h2>Cuándo merece la pena tocarlo</h2>
+
+<p>En una web de servicios con unas decenas de páginas, casi nunca. El archivo por defecto de tu gestor de contenidos más la línea del sitemap es suficiente, y cada regla añadida es una oportunidad de equivocarse.</p>
+
+<p>La cosa cambia en webs grandes. Tiendas con filtros que generan miles de combinaciones, buscadores internos o calendarios con páginas infinitas hacen que Google dedique su tiempo a URLs sin valor. Ahí el robots.txt es la forma más directa de orientar el rastreo hacia lo que importa, siempre después de analizar qué se está rastreando de verdad.</p>
+
+<p>Si no tienes claro qué está bloqueando el tuyo o sospechas que una caída de tráfico viene de ahí, lo reviso dentro de mi servicio de <a href="/consultor-seo-tecnico/">SEO técnico</a>.</p>

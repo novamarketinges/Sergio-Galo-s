@@ -1,0 +1,158 @@
+<!--
+{
+  "titulo": "Cómo migrar o rediseñar una web sin perder posicionamiento",
+  "metaTitulo": "Migración web sin perder SEO. Guía paso a paso | Sergio Galo's",
+  "descripcion": "Qué hacer antes, durante y después de cambiar de web, de dominio o de plataforma para conservar el tráfico de Google. Inventario, redirecciones 301 y comprobaciones.",
+  "extracto": "Cambiar de diseño, de plataforma o de dominio es el momento en que más tráfico se pierde por descuidos evitables. El orden que sigo para que no ocurra.",
+  "tema": "SEO técnico",
+  "fecha": "2027-01-02",
+  "resumen": [
+    "Antes de tocar nada se hace un inventario de todas las URLs actuales y se guarda una copia de los datos de tráfico y posiciones.",
+    "Cada URL antigua que cambie de dirección necesita una redirección 301 hacia su página equivalente. Redirigir todo a la portada no sirve.",
+    "El día del lanzamiento se comprueban redirecciones, robots.txt, etiquetas noindex y sitemap, y durante las semanas siguientes se vigila Search Console."
+  ],
+  "faq": [
+    { "p": "¿Es normal perder tráfico después de una migración?", "r": "Es normal ver altibajos durante unas semanas mientras Google rastrea las direcciones nuevas y procesa las redirecciones. Una caída fuerte que no se recupera pasado ese tiempo suele indicar un fallo concreto, como redirecciones que faltan, páginas con noindex o contenido que se eliminó en el cambio." },
+    { "p": "¿Cuánto tiempo hay que mantener las redirecciones?", "r": "Cuanto más, mejor. Google recomienda mantenerlas como mínimo un año, y yo aconsejo no quitarlas mientras sigas controlando el dominio antiguo o mientras existan enlaces externos apuntando a las direcciones viejas." },
+    { "p": "¿Un rediseño sin cambiar las URLs también tiene riesgo?", "r": "Sí, aunque menor. Al cambiar la plantilla pueden desaparecer textos, encabezados, enlaces internos o datos estructurados que ayudaban a posicionar, y la velocidad de carga puede empeorar. Conviene comparar las páginas principales antes y después." },
+    { "p": "¿Cuál es el mejor momento para migrar?", "r": "La época de menos actividad de tu negocio. Si vendes sobre todo en Navidad o en verano, evita esas fechas y las semanas previas. También ayuda no lanzar un viernes, para tener días laborables por delante si hay que corregir algo." }
+  ]
+}
+-->
+
+<!-- portada -->
+<svg viewBox="0 0 400 240">
+  <rect class="cv-panel" x="56" y="26" width="288" height="188" rx="14"/>
+  <text x="74" y="53">mapa de redirecciones</text>
+  <rect class="cv-soft" x="72" y="64" width="256" height="29" rx="8"/>
+  <text class="cv-t-ink" x="82" y="82">/servicios.php</text><text class="cv-t-blue" x="172" y="82">→</text><text class="cv-t-ink" x="186" y="82">/servicios/</text>
+  <rect class="cv-ok-bg" x="276" y="70" width="42" height="17" rx="8.5"/><text class="cv-t-ok" x="297" y="82" text-anchor="middle">301</text>
+  <rect class="cv-soft" x="72" y="99" width="256" height="29" rx="8"/>
+  <text class="cv-t-ink" x="82" y="117">/empresa.html</text><text class="cv-t-blue" x="172" y="117">→</text><text class="cv-t-ink" x="186" y="117">/sobre-mi/</text>
+  <rect class="cv-ok-bg" x="276" y="105" width="42" height="17" rx="8.5"/><text class="cv-t-ok" x="297" y="117" text-anchor="middle">301</text>
+  <rect class="cv-soft" x="72" y="134" width="256" height="29" rx="8"/>
+  <text class="cv-t-ink" x="82" y="152">/blog/?p=42</text><text class="cv-t-blue" x="172" y="152">→</text><text class="cv-t-ink" x="186" y="152">/blog/guia/</text>
+  <rect class="cv-ok-bg" x="276" y="140" width="42" height="17" rx="8.5"/><text class="cv-t-ok" x="297" y="152" text-anchor="middle">301</text>
+  <rect class="cv-soft" x="72" y="169" width="256" height="29" rx="8"/>
+  <text class="cv-t-ink" x="82" y="187">/tarifas.html</text><text class="cv-t-blue" x="172" y="187">→</text><text class="cv-t-err" x="186" y="187">sin destino</text>
+  <rect class="cv-err-bg" x="276" y="175" width="42" height="17" rx="8.5"/><text class="cv-t-err" x="297" y="187" text-anchor="middle">404</text>
+</svg>
+
+<!-- contenido -->
+<p>Una migración es cualquier cambio que altera de forma importante las direcciones, la estructura o la tecnología de una web. Pasar de un dominio a otro, cambiar de gestor de contenidos, reorganizar las categorías o estrenar diseño con URLs nuevas. Todos tienen algo en común, que es que Google debe volver a entender una web que ya conocía, y cualquier pista que se pierda por el camino se paga en tráfico.</p>
+
+<p>La buena noticia es que casi todas las pérdidas tienen causas conocidas y se evitan con método. Este es el que aplico, dividido en lo que se hace antes, durante y después del cambio.</p>
+
+<h2>Qué tipo de cambio vas a hacer</h2>
+
+<p>No todos los cambios tienen el mismo riesgo, y saber en cuál estás ayuda a medir el trabajo.</p>
+
+<table>
+  <thead>
+    <tr><th>Cambio</th><th>Qué se altera</th><th>Riesgo</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Rediseño con las mismas URLs</td><td>Plantillas, textos, enlazado interno</td><td>Bajo si se conserva el contenido</td></tr>
+    <tr><td>Cambio de plataforma</td><td>Estructura de URLs, plantillas, velocidad</td><td>Medio o alto</td></tr>
+    <tr><td>Reorganización de secciones</td><td>URLs y jerarquía de la web</td><td>Medio</td></tr>
+    <tr><td>Cambio de dominio</td><td>Todas las direcciones</td><td>Alto</td></tr>
+    <tr><td>Varios de los anteriores a la vez</td><td>Todo</td><td>El más alto</td></tr>
+  </tbody>
+</table>
+
+<p>Si puedes elegir, separa los cambios. Cambiar de dominio, de plataforma y de contenidos el mismo día hace muy difícil saber qué ha fallado cuando algo falla.</p>
+
+<h2>Antes de migrar. El inventario</h2>
+
+<p>El trabajo más importante se hace semanas antes del lanzamiento, y consiste en saber con exactitud qué tienes hoy.</p>
+
+<h3>Reúne todas las URLs actuales</h3>
+<p>Ninguna fuente por sí sola te da la lista completa, así que hay que combinar varias.</p>
+
+<ul>
+  <li><strong>Un rastreo de la web actual</strong> con una herramienta como Screaming Frog, que recoge todo lo que está enlazado.</li>
+  <li><strong>El sitemap XML</strong>, que puede contener páginas que ya no se enlazan desde ningún sitio.</li>
+  <li><strong>Search Console</strong>, exportando las páginas con clics o impresiones del informe de rendimiento.</li>
+  <li><strong>Tu analítica</strong>, con las páginas de entrada de los últimos doce meses.</li>
+  <li><strong>Las páginas con enlaces externos</strong>, que aparecen en el informe de enlaces de Search Console o en herramientas como Ahrefs y Semrush.</li>
+</ul>
+
+<p>Junta todo en una hoja de cálculo y elimina duplicados. Esa lista es la base de todo lo demás.</p>
+
+<h3>Marca las páginas que no pueden fallar</h3>
+<p>Añade a cada URL sus clics, sus conversiones y el número de dominios que la enlazan. Las que concentran el tráfico, las ventas o los enlaces son las que vas a comprobar a mano una por una. En la mayoría de webs son unas pocas decenas, aunque el total de direcciones sea de miles.</p>
+
+<h3>Guarda una copia del punto de partida</h3>
+<p>Exporta los datos de rendimiento de Search Console, las posiciones de tus palabras clave principales y el rastreo completo, con títulos, descripciones, encabezados y etiquetas canonical. Cuando alguien pregunte dentro de dos meses si se ha perdido algo, tendrás con qué comparar.</p>
+
+<h2>El mapa de redirecciones</h2>
+
+<p>Una redirección 301 le dice al navegador y a Google que una página se ha trasladado de forma permanente a otra dirección. Es el mecanismo que permite que la página nueva herede las señales acumuladas por la antigua, incluidos los enlaces que recibía.</p>
+
+<p>El mapa de redirecciones es una tabla con dos columnas, la URL antigua y la URL nueva que la sustituye. Hay cuatro normas que conviene respetar al construirlo.</p>
+
+<ol>
+  <li><strong>Cada página va a su equivalente.</strong> La ficha antigua de un servicio redirige a la ficha nueva de ese servicio. Si el contenido ya no existe, se envía a la página más cercana en temática, por ejemplo su categoría.</li>
+  <li><strong>No se redirige todo a la portada.</strong> Es el atajo más habitual y el que peor funciona. Google puede tratar una redirección hacia una página que no guarda relación con la original como si fuera un error, y el valor de la página antigua se pierde.</li>
+  <li><strong>Sin cadenas.</strong> Cada URL antigua debe llegar a su destino en un solo salto. Si la web ya tenía redirecciones de una migración anterior, actualízalas para que apunten al destino definitivo.</li>
+  <li><strong>Lo que desaparece de verdad puede devolver un 404.</strong> Una página sin tráfico, sin enlaces y sin equivalente no necesita redirección. Forzarla solo añade ruido.</li>
+</ol>
+
+<div class="callout">
+  <span class="callout-title">Si las URLs siguen un patrón</span>
+  Cuando el cambio es regular, por ejemplo todas las direcciones pierden la extensión .html, basta una regla en el servidor para cubrirlas todas. Deja el trabajo manual para las páginas que cambian de nombre o de sección.
+</div>
+
+<h2>Qué revisar en la web nueva antes de publicarla</h2>
+
+<p>La web nueva se construye en un entorno de pruebas que no debe ser accesible para Google. Lo más seguro es protegerlo con contraseña. Sobre ese entorno compruebo lo siguiente.</p>
+
+<ul>
+  <li><strong>Contenido.</strong> Las páginas importantes conservan sus textos, sus encabezados y sus imágenes. Los rediseños tienden a recortar texto para que quede más limpio, y con él se van las búsquedas por las que la página aparecía.</li>
+  <li><strong>Títulos y descripciones.</strong> Se han trasladado y no han quedado los valores por defecto de la plantilla.</li>
+  <li><strong>Etiquetas canonical.</strong> Apuntan a las direcciones definitivas y no al dominio de pruebas.</li>
+  <li><strong>Enlaces internos.</strong> El menú, el pie y los enlaces dentro del texto llevan a las URLs nuevas de forma directa, sin pasar por redirecciones.</li>
+  <li><strong>Datos estructurados y etiquetas de medición.</strong> Siguen presentes en las plantillas que los tenían.</li>
+  <li><strong>Velocidad.</strong> La plantilla nueva no carga peor que la anterior en móvil. Si quieres saber qué mirar, lo cuento en el artículo sobre <a href="/blog/core-web-vitals/">Core Web Vitals</a>.</li>
+</ul>
+
+<p>También pruebo el mapa de redirecciones completo en ese entorno siempre que la configuración lo permite. Descubrir que una regla falla es mucho más barato antes del lanzamiento que después.</p>
+
+<h2>El día del lanzamiento</h2>
+
+<p>Con la web publicada, hago estas comprobaciones en este orden.</p>
+
+<ol>
+  <li><strong>Robots.txt.</strong> Lo abro en el navegador para confirmar que no ha quedado el bloqueo total del entorno de pruebas.</li>
+  <li><strong>Etiquetas noindex.</strong> Reviso el código de la portada y de varias páginas clave. Un noindex heredado del desarrollo es la causa más frecuente de desastres en un rediseño.</li>
+  <li><strong>Redirecciones.</strong> Paso la lista completa de URLs antiguas por el rastreador y verifico que cada una responde con un 301 y termina en una página con respuesta 200.</li>
+  <li><strong>Rastreo de la web nueva.</strong> Busco enlaces rotos, canonicals erróneas y páginas que hayan quedado sin enlazar.</li>
+  <li><strong>Sitemap.</strong> Envío en Search Console el sitemap con las direcciones nuevas.</li>
+  <li><strong>Cambio de dirección.</strong> Si ha cambiado el dominio, verifico el nuevo en Search Console y uso la herramienta de cambio de dirección desde la propiedad antigua. Esa herramienta solo se aplica a cambios de dominio.</li>
+  <li><strong>Medición.</strong> Compruebo que la analítica registra visitas y que los formularios y las conversiones siguen funcionando.</li>
+</ol>
+
+<div class="callout callout-warn">
+  <span class="callout-title">No apagues el dominio antiguo</span>
+  En un cambio de dominio, el antiguo debe seguir registrado y con su servidor respondiendo para que las redirecciones funcionen. Si caduca o se da de baja el alojamiento, todas las direcciones viejas dejan de llevar a alguna parte.
+</div>
+
+<h2>Las semanas siguientes</h2>
+
+<p>Google no procesa una migración de un día para otro. Va rastreando las direcciones antiguas, encuentra las redirecciones y sustituye poco a poco unas por otras en su índice. Durante ese periodo es habitual ver movimientos en las posiciones.</p>
+
+<p>Lo que vigilo en ese tiempo es lo siguiente.</p>
+
+<ul>
+  <li><strong>El informe de páginas de Search Console.</strong> Las URLs nuevas indexadas deben ir subiendo mientras las antiguas pasan al grupo de páginas con redirección. Presta atención a los errores 404 que aparezcan, porque señalan direcciones que se quedaron fuera del mapa.</li>
+  <li><strong>El rendimiento de las páginas clave.</strong> Comparo los clics de cada una con los de su versión anterior usando la copia que guardé al principio.</li>
+  <li><strong>Los enlaces externos más valiosos.</strong> Si hay medios o sitios relevantes que enlazan a direcciones antiguas, merece la pena pedirles que actualicen el enlace. La redirección funciona, pero un enlace directo es más limpio.</li>
+</ul>
+
+<p>Si pasadas unas semanas hay páginas que no recuperan su tráfico, el orden de revisión es siempre el mismo. Primero que la redirección exista y lleve a la página correcta, después que la página nueva sea indexable y por último que conserve el contenido que tenía la antigua.</p>
+
+<h2>Cuándo pedir ayuda</h2>
+
+<p>Una web pequeña que cambia de diseño y mantiene sus direcciones se puede migrar con esta lista y algo de cuidado. Cuando hay cambio de dominio, miles de URLs o una tienda con ventas diarias, el coste de un error crece mucho y conviene que alguien con experiencia prepare el mapa de redirecciones y supervise el lanzamiento.</p>
+
+<p>Es un trabajo que hago a menudo dentro de mis servicios de <a href="/consultor-seo-tecnico/">SEO técnico</a>. Si tienes una migración en el calendario, lo mejor es hablar antes de que empiece el desarrollo. Puedes escribirme desde la página de <a href="/contacto/">contacto</a>.</p>

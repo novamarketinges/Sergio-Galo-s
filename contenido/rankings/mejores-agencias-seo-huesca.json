@@ -1,0 +1,126 @@
+{
+  "servicio": "seo",
+  "ciudad": "Huesca",
+  "consultor": "huesca",
+  "fecha": "2027-01-16",
+  "intro": [
+    "Huesca tiene una oferta corta de agencias, repartidas entre la capital, Barbastro y Monzón, con clientes de turismo de montaña, agroalimentación y comercio.",
+    "Esta lista reúne agencias SEO con oficina en la provincia de Huesca, con los servicios que ofrece cada una y los datos que publican en su propia web. Al final tienes los criterios que yo usaría para compararlas."
+  ],
+  "agencias": [
+    {
+      "nombre": "Marketing Divertido",
+      "web": "https://www.marketingdivertido.es/",
+      "direccion": "Plaza Alfonso el Batallador, 1 · 22002 Huesca",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO para ecommerce",
+        "GEO e IA",
+        "Google Ads",
+        "Social Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Amazon y marketplaces",
+        "Branding"
+      ],
+      "descripcion": "Marketing Divertido es una agencia de marketing digital de Huesca. Su área de posicionamiento reúne SEO omnicanal, SEO local, SEO para ecommerce, SEO en redes sociales y optimización para inteligencias artificiales. También ofrece branding, desarrollo web y de aplicaciones, campañas de Google Ads y Social Ads, chatbots con IA, gestión de redes sociales, campañas con influencers y promoción de eventos y territorios. Trabaja con instituciones públicas, marcas turísticas, empresas agroalimentarias, comercios y hoteles.",
+      "dato": "",
+      "servicios_originales": [
+        "SEO omnicanal",
+        "SEO local",
+        "SEO para ecommerce",
+        "Google Ads y Social Ads",
+        "Desarrollo web",
+        "Redes sociales"
+      ],
+      "descripcion_ampliada": [
+        "Para el posicionamiento en asistentes como ChatGPT, Perplexity, Gemini, Claude o Copilot sigue un proceso de seis fases que empieza con el estudio del público y el análisis de las consultas por intención. Después audita cómo aparece la marca en cada asistente, trabaja datos estructurados, semántica y velocidad de la web y crea contenido citable, con preguntas frecuentes y artículos de autoridad. El seguimiento se recoge en un informe mensual de visibilidad.",
+        "El SEO omnicanal que plantea abarca, además de Google, las búsquedas en Instagram, TikTok, YouTube, Bing, Pinterest y marketplaces. En cada proyecto intervienen especialistas en SEO, contenido, técnica y estrategia, que tratan el GEO y el SEO clásico de forma conjunta. Declara veinte años de experiencia en marketing digital, y varias campañas suyas para clientes han recibido Premios Agripina, entre ellos el de mejor campaña con IA en 2025."
+      ]
+    },
+    {
+      "nombre": "Marketing Point",
+      "web": "https://marketingpoint.es/",
+      "direccion": "Pl. Pico de Guara, 1, local D · 22004 Huesca",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "Link building",
+        "Redes sociales",
+        "Diseño web",
+        "Branding"
+      ],
+      "descripcion": "Marketing Point es una agencia de Huesca que se presenta como departamento de marketing externo para empresas de Aragón. Entre sus servicios figura el de agencia SEO en Huesca, junto con desarrollo web orientado a la conversión, gestión de redes sociales e identidad de marca. Completa su oferta con automatización de marketing y ventas mediante flujos y chatbots con inteligencia artificial, y con embudos de venta enfocados a clientes recurrentes y retorno de la inversión.",
+      "dato": "",
+      "servicios_originales": [
+        "SEO",
+        "Desarrollo web",
+        "Automatización de marketing",
+        "Embudos de venta",
+        "Branding",
+        "Community management"
+      ],
+      "descripcion_ampliada": [
+        "Su servicio de SEO parte del análisis de palabras clave y de la competencia, y continúa con la optimización de las páginas, la mejora de los contenidos y la obtención de enlaces externos. Además de Huesca capital, tiene páginas de servicio dirigidas a empresas de Barbastro y Jaca, y en su blog ha tratado la importancia del SEO local para los negocios oscenses.",
+        "Lo forman seis personas con perfiles de estrategia, creatividad y construcción de sistemas, que se presentan más como una tripulación que como una agencia al uso. Escuchan y analizan la situación de cada negocio para proponer una estructura que planifique, automatice y convierta, y acompañan al cliente con un trabajo semanal. Priorizan la estrategia a largo plazo frente a las modas."
+      ]
+    },
+    {
+      "nombre": "Pirineum",
+      "web": "https://www.pirineum.es/",
+      "direccion": "C/ 7 de febrero, 2, local · 22700 Jaca",
+      "servicios": [
+        "SEO",
+        "SEO internacional",
+        "Contenidos",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online",
+        "Branding"
+      ],
+      "descripcion": "Pirineum es una empresa de diseño y comunicación global con sede en Jaca, en el Pirineo aragonés. Diseña páginas web, tiendas online y portales institucionales, y ofrece posicionamiento en buscadores y gestión de redes sociales. También realiza diseño gráfico, trabajo editorial, creación de contenidos, fotografía, gabinetes de prensa y formación. Trabaja con empresas privadas, fundaciones e instituciones públicas, con presencia destacada de proyectos turísticos y negocios locales.",
+      "dato": "Sello de Responsabilidad Social de Aragón 2024.",
+      "servicios_originales": [
+        "Posicionamiento en buscadores",
+        "Diseño web",
+        "Redes sociales",
+        "Diseño gráfico",
+        "Gabinete de prensa",
+        "Edición de publicaciones"
+      ],
+      "descripcion_ampliada": [
+        "En posicionamiento y redes sociales diseña junto al cliente una estrategia, un calendario y los contenidos que se van a difundir, y después se encarga de todo el proceso. Este acompañamiento incluye el mantenimiento de la web y de los perfiles sociales, que puede contratarse como cuota mensual o como bono prepago con acceso también a diseño gráfico y redacción de contenidos. Cuando hace falta, realiza también las fotografías.",
+        "Trabaja principalmente con WordPress, con WooCommerce para las tiendas, y también con PrestaShop o desarrollos propios. Su catálogo va desde minisites para pequeños negocios que apenas necesitan actualizaciones hasta webs municipales y grandes portales multilingües con actualización constante. Afirma llevar unos veinte años diseñando webs turísticas con diseñadores y profesionales de la gestión turística, y forma a sus clientes en el manejo de WordPress."
+      ]
+    },
+    {
+      "nombre": "ecomputer",
+      "web": "https://www.ecomputer.es/",
+      "direccion": "Parque Tecnológico Walqa, Edificio 5 · 22197 Cuarte (Huesca)",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Auditoría SEO",
+        "Google Ads",
+        "Redes sociales",
+        "Email marketing"
+      ],
+      "descripcion": "Ecomputer es una empresa de informática con sede en el Parque Tecnológico Walqa de Huesca. Dentro de su área de digitalización ofrece posicionamiento SEO orgánico, campañas SEM en Google Ads, SEO local y auditoría técnica SEO, además de diseño y mantenimiento web, gestión de redes sociales y automatización de procesos. Su actividad incluye también equipamiento, ciberseguridad, soporte técnico y consultoría. Atiende a profesionales, comercio, educación, hostelería, administración pública e industria.",
+      "dato": "Nació en 1994 con el nombre de Computer Huesca.",
+      "servicios_originales": [
+        "SEO y SEM",
+        "SEO local",
+        "Diseño y mantenimiento web",
+        "Gestión de redes sociales",
+        "Ciberseguridad",
+        "Soporte informático"
+      ],
+      "descripcion_ampliada": [
+        "Se plantea como interlocutor único para las necesidades tecnológicas de cada cliente, de modo que el trabajo en buscadores convive con su propio ERP, Pirineos, el envío de newsletters y la automatización de procesos. La estrategia en buscadores puede ser solo orgánica, solo de pago o integral. La ciberseguridad se ofrece bajo una marca aparte, con auditorías de vulnerabilidades y peritaje informático.",
+        "En 1998 abrió su primera tienda fuera de Huesca, en Zaragoza, en 2001 empezó a crecer mediante franquicias y en 2004 trasladó su sede al parque tecnológico. Es distribuidor autorizado de Apple desde 2012 y cuenta con el certificado de conformidad con el Esquema Nacional de Seguridad. Ha participado en el programa Kit Digital y tiene tiendas franquiciadas en otras localidades, como Barbastro o Tarazona."
+      ]
+    }
+  ]
+}

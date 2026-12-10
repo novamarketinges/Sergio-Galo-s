@@ -1,0 +1,59 @@
+{
+  "nova-marketing": {
+    "nombre": "Nova Marketing",
+    "marca": "nova.",
+    "web": "https://novamarketing.es/",
+    "enlaces": {
+      "seo": "https://novamarketing.es/agencia-seo-para-pymes/",
+      "marketing-digital": "https://novamarketing.es/"
+    },
+    "telefono": "644 73 82 70",
+    "servicios": [
+      "SEO",
+      "SEO local",
+      "Auditoría SEO",
+      "GEO e IA",
+      "Google Ads",
+      "Diseño web"
+    ],
+    "descripcion": {
+      "seo": "Agencia de marketing digital especializada en pymes, con oficinas en Sabadell y Barcelona. En SEO trabaja la ficha de Google Business Profile, la web y los contenidos, y lo combina con Google Ads, diseño web y posicionamiento en asistentes de IA como ChatGPT o Gemini cuando el proyecto lo necesita. Trabaja con un número limitado de clientes y cada cuenta la lleva directamente el consultor que fundó la agencia, sin permanencia y con informes centrados en contactos y ventas. Tiene experiencia en sectores como ecommerce, salud, despachos profesionales y empresas industriales B2B.",
+      "marketing-digital": "Agencia de marketing digital especializada en pymes, con oficinas en Sabadell y Barcelona. Combina SEO, Google Ads, diseño web y posicionamiento en asistentes de IA como ChatGPT o Gemini, y empieza cada proyecto con una auditoría y un plan priorizado. Trabaja con un número limitado de clientes y cada cuenta la lleva directamente el consultor que fundó la agencia, sin permanencia y con informes centrados en contactos y ventas. Tiene experiencia en sectores como ecommerce, salud, despachos profesionales y empresas industriales B2B."
+    },
+    "puntos": [
+      [
+        "Sin permanencia",
+        "trabajo mes a mes"
+      ],
+      [
+        "Trato directo",
+        "con el consultor que lleva tu cuenta"
+      ],
+      [
+        "Para pymes",
+        "y autónomos de cualquier sector"
+      ]
+    ],
+    "sedes": {
+      "sabadell": {
+        "direccion": "Carrer de Bilbao, 1 · 08202 Sabadell",
+        "resenas": "5,0 en Google · 16 reseñas en la ficha de Sabadell"
+      },
+      "barcelona": {
+        "direccion": "Carrer del General Mendoza, 10 · 08035 Barcelona",
+        "resenas": "5,0 en Google · 12 reseñas en la ficha de Barcelona",
+        "maps": {
+          "nombre": "Nova Marketing | Agencia de marketing digital en Barcelona",
+          "direccion": "Carrer del General Mendoza, 10, Gràcia, 08035 Barcelona",
+          "telefono": "644738270",
+          "web": "https://novamarketing.es/",
+          "url": "https://maps.app.goo.gl/pTbychcPyTncQb4m8",
+          "coincide": true,
+          "manual": true,
+          "consultado": "2026-12-10"
+        }
+      }
+    },
+    "relacion": "Nova Marketing es la agencia que dirige Sergio, el autor de este blog."
+  }
+}

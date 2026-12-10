@@ -1,0 +1,178 @@
+{
+  "servicio": "marketing-digital",
+  "ciudad": "Sabadell",
+  "fecha": "2026-12-10",
+  "patrocinador": "nova-marketing",
+  "intro": [
+    "Para una pyme de Sabadell, trabajar con una agencia de marketing de la ciudad tiene una ventaja práctica. Conoce el mercado del Vallès, puede sentarse contigo en persona y entiende a qué clientes te diriges.",
+    "Esta lista reúne agencias de marketing digital con oficina en Sabadell, con los servicios que ofrece cada una y los datos que publican en su propia web. Al final tienes los criterios para compararlas antes de pedir presupuesto."
+  ],
+  "agencias": [
+    {
+      "nombre": "Èmfasi",
+      "web": "https://www.emfasi.com/",
+      "direccion": "Rambla, 62 · 08201 Sabadell",
+      "servicios": [
+        "SEO",
+        "GEO e IA",
+        "Google Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Analítica web"
+      ],
+      "descripcion": "Agencia de marketing digital para pymes con oficina en la Rambla de Sabadell. Parte de una estrategia digital y un plan de crecimiento y los ejecuta con posicionamiento SEO, publicidad en Google, gestión de redes sociales, desarrollo web y analítica. Se dirige a pymes consolidadas que quieren ordenar su marketing con un plan a medio plazo.",
+      "dato": "Muestra las insignias de Google Partner y Semrush Partner Agency",
+      "servicios_originales": [
+        "Estrategia digital",
+        "Posicionamiento SEO",
+        "Publicidad en Google",
+        "Redes sociales",
+        "Desarrollo web",
+        "Analítica web"
+      ],
+      "descripcion_ampliada": [
+        "Lleva 26 años en el sector y trabaja con un método de cinco fases: entender el problema real, priorizar, ejecutar, medir y mejorar. Ofrece un diagnóstico digital con plan de acción a 90 o 180 días y una estrategia de crecimiento con hoja de ruta para 6 a 12 meses. Reúne perfiles de cuentas, marketing, desarrollo full stack y diseño UX/UI, y 18 de sus clientes llevan más de diez años con la agencia.",
+        "En posicionamiento mejora la estructura, los contenidos y la visibilidad orgánica de cada web, y ha llevado migraciones SEO de catálogos de producto. Su servicio de GEO busca que la información de la empresa resulte clara y verificable para los buscadores con IA. Diseña, desarrolla y mantiene webs y tiendas online, gestiona anuncios en ChatGPT y es partner de Brevo y Mailchimp. Tiene además una línea de marketing para empresas industriales B2B."
+      ]
+    },
+    {
+      "nombre": "Idearium",
+      "web": "https://idearium.es/",
+      "direccion": "Ronda Zamenhof, 145 · 08201 Sabadell",
+      "servicios": [
+        "SEO",
+        "GEO e IA",
+        "Redes sociales",
+        "Diseño web",
+        "Inbound y automatización",
+        "Branding"
+      ],
+      "descripcion": "Agencia creativa de Sabadell que trabaja branding, marketing, programación web e inteligencia artificial. Ofrece gestión de redes sociales, inbound marketing, diseño web y consultoría de IA. Tiene una línea especializada en marketing para el sector farmacéutico y de la salud.",
+      "dato": "Más de 15 años de experiencia",
+      "servicios_originales": [
+        "Branding",
+        "Marketing farmacéutico y de salud",
+        "Redes sociales",
+        "Inbound marketing",
+        "Diseño web"
+      ],
+      "descripcion_ampliada": [
+        "Se suma a los equipos de sus clientes para definir, activar y medir planes de branding, marketing y etrade. En salud trabaja con clínicas ginecológicas, dentales y de fisioterapia y con marcas de dermocosmética, crea avatares con IA para la industria farmacéutica y publica estudios del sector. Muestra distintivos de experto en email de IQVIA OCE y Veeva, y es partner de ActiveCampaign, Zendesk y Mailchimp.",
+        "Su servicio de Content SEO y GEO combina el SEO tradicional con la optimización para ChatGPT, Gemini o Perplexity. Empieza con una auditoría de contenidos y un mapa de intención de búsqueda, define temas y long tail, redacta artículos con datos estructurados y formato de preguntas frecuentes y entrega informes de posiciones, CTR y citas en IA. En programación desarrolla plugins de WordPress e integraciones a medida."
+      ]
+    },
+    {
+      "nombre": "Brunet Publicitat",
+      "web": "https://brunetpublicitat.com/",
+      "direccion": "Sant Oleguer, 77C · 08202 Sabadell",
+      "servicios": [
+        "SEO",
+        "SEO técnico",
+        "Auditoría SEO",
+        "Contenidos",
+        "Google Ads",
+        "Redes sociales",
+        "Branding"
+      ],
+      "descripcion": "Agencia de marketing y publicidad de Sabadell que combina marketing digital, diseño, branding y web con publicidad exterior y otros soportes offline. En digital ofrece posicionamiento SEO, Google Ads y social media. Trabaja sobre todo con pymes del Vallès y con empresas B2B e industriales.",
+      "dato": "Más de 30 años de experiencia",
+      "servicios_originales": [
+        "Marketing digital",
+        "Posicionamiento SEO",
+        "Google Ads",
+        "Social media",
+        "Branding",
+        "Marketing offline"
+      ],
+      "descripcion_ampliada": [
+        "Sus orígenes están en el marketing tradicional y la publicidad exterior, y todavía gestiona vallas, autobuses, mupis, marquesinas y anuncios en cines de la zona. Cada proyecto arranca con una reunión para conocer la empresa, seguida de una propuesta con presupuesto cerrado, y el cliente tiene un único interlocutor durante todo el trabajo. El equipo incluye diseño gráfico, estrategia de contenidos, redes sociales, gestión de cuentas y marketing digital y web.",
+        "Para el SEO sigue un proceso de ocho pasos que empieza con el análisis del negocio y la competencia, la auditoría técnica y el estudio de palabras clave. Organiza las webs con su Arquitectura SEO Transaccional, con una página por servicio y, cuando encaja, por zona. Optimiza el Perfil de Empresa de Google, trabaja enlaces y menciones y entrega informes de clics, posiciones y contactos que llegan desde el buscador."
+      ]
+    },
+    {
+      "nombre": "AmesB",
+      "web": "https://amesb.es/",
+      "direccion": "Carrer de Gurrea, 73 · 08202 Sabadell",
+      "servicios": [
+        "SEO",
+        "SEO técnico",
+        "Link building",
+        "Google Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online",
+        "CRO",
+        "Inbound y automatización",
+        "Vídeo y fotografía"
+      ],
+      "descripcion": "Agencia de marketing digital de Sabadell que ofrece diseño web, comercio electrónico, SEO, SEM, gestión de redes sociales e inbound marketing. Tiene servicios de entrada, como la web con SEO básico, y planes avanzados de posicionamiento y publicidad. Trabaja con clientes de toda España.",
+      "dato": "Fundada en 2006",
+      "servicios_originales": [
+        "Diseño web",
+        "Tienda online",
+        "Redes sociales",
+        "SEO",
+        "SEM",
+        "Inbound marketing"
+      ],
+      "descripcion_ampliada": [
+        "Sergi Brau, su fundador, ejerce de analista y director de proyectos y suma más de 200 proyectos web. La agencia empezó en Sabadell y extendió su actividad a Barcelona, Terrassa y Granollers. Orienta su trabajo a captar leads cualificados y llevarlos por el embudo de ventas, y puede trabajar con su propio equipo o con el del cliente. Ofrece además diseño de apps, agentes de IA, vídeo marketing y growth hacking con CRO.",
+        "El plan de SEO avanzado parte de una auditoría de estructura, contenidos y rendimiento técnico y de un estudio de la competencia. Trabaja la velocidad de carga, la adaptación a móvil y la arquitectura de la web, optimiza títulos, metadescripciones, encabezados y URLs y gestiona el blog del cliente. Elige las palabras clave según el embudo de ventas, combina link building y linkbaiting y sigue el tráfico orgánico, las posiciones y la conversión."
+      ]
+    },
+    {
+      "nombre": "SBD SocialMedia",
+      "web": "https://sbdsocialmedia.cat/",
+      "direccion": "Carrer del Sol, 62 · 08201 Sabadell",
+      "servicios": [
+        "SEO",
+        "Google Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Branding"
+      ],
+      "descripcion": "Agencia de marketing digital de Sabadell centrada en la gestión de redes sociales, la creación de páginas web, la publicidad digital y el diseño gráfico. Entre sus clientes hay negocios locales de Sabadell.",
+      "dato": "",
+      "servicios_originales": [
+        "Gestión de redes sociales",
+        "Creación de páginas web",
+        "Publicidad digital",
+        "Diseño gráfico"
+      ],
+      "descripcion_ampliada": [
+        "Trabaja con un equipo multidisciplinar y empieza cada proyecto con una reunión inicial para analizar el negocio del cliente. En redes sociales planifica y crea el contenido, gestiona los perfiles y los optimiza para ganar interacción. Sus informes recogen clics, conversiones, alcance, impresiones y retorno de la inversión, con análisis y recomendaciones. Ha trabajado para clínicas de fisioterapia, salones de fiestas infantiles, empresas de limpieza y asesorías financieras.",
+        "Diseña webs adaptadas a móvil y se ocupa de su mantenimiento. Plantea el SEO como un trabajo a largo plazo basado en optimizar contenidos, estructura del sitio y enlaces, y lo combina con campañas de Google Ads para obtener resultados a corto plazo, desde la selección de palabras clave hasta el análisis de resultados. En diseño gráfico prepara logotipos, banners e infografías."
+      ]
+    },
+    {
+      "nombre": "Koa Agency",
+      "web": "https://koa.agency/",
+      "direccion": "Carrer de Sallarès i Marra, 3 · 08203 Sabadell",
+      "servicios": [
+        "SEO",
+        "SEO técnico",
+        "Link building",
+        "Contenidos",
+        "Google Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Email marketing",
+        "Branding"
+      ],
+      "descripcion": "Agencia de marketing digital de Sabadell que ofrece páginas web y tiendas online, SEO, SEM, gestión de redes sociales, email marketing y diseño gráfico. Cubre con un mismo equipo la creación de la web y la captación posterior, tanto orgánica como de pago.",
+      "dato": "Se presenta como partner oficial de Google",
+      "servicios_originales": [
+        "Páginas web",
+        "SEO",
+        "SEM",
+        "Redes sociales",
+        "Email marketing",
+        "Diseño gráfico"
+      ],
+      "descripcion_ampliada": [
+        "Su método tiene cuatro etapas. Primero investiga el sector, la competencia y los valores del cliente, después fija objetivos y una hoja de ruta, luego ejecuta las acciones y por último evalúa cada estrategia con métricas concretas. El equipo reúne perfiles de comunicación, análisis de datos y compra de audiencias, y en publicidad digital pone el foco en la compra programática. También ofrece consultoría de publicidad y trabaja con el programa Kit Digital.",
+        "El servicio de posicionamiento empieza con una auditoría que revisa desde la estructura de la web hasta las palabras clave. Incluye link building, mejora de los tiempos de carga, optimización del crawl budget para facilitar la indexación y redacción de textos para blogs y anuncios. Para negocios de la zona hace investigación de palabras clave localizadas y optimiza la presencia en los resultados de búsqueda local."
+      ]
+    }
+  ]
+}

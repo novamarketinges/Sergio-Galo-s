@@ -1,0 +1,145 @@
+<!--
+{
+  "titulo": "Canibalización de palabras clave: cómo detectarla y qué hacer con ella",
+  "metaTitulo": "Canibalización de palabras clave en SEO | Sergio Galo's",
+  "descripcion": "Qué es la canibalización de keywords, cómo detectarla paso a paso con Google Search Console y qué opciones tienes para resolverla según cada caso.",
+  "extracto": "Cuando dos páginas de tu web compiten por la misma búsqueda, lo normal es que ninguna llegue arriba. Cómo comprobarlo en Search Console y cómo decidir qué hacer con cada una.",
+  "tema": "SEO On Page",
+  "fecha": "2027-01-04",
+  "resumen": [
+    "Hay canibalización cuando varias páginas de la misma web responden a la misma búsqueda con la misma intención y Google no sabe cuál mostrar.",
+    "Se detecta en el informe de rendimiento de Search Console, filtrando por una consulta y mirando qué páginas reciben impresiones.",
+    "Que aparezcan dos URLs para una búsqueda no siempre es un problema. Lo es cuando se alternan, ninguna sube o posiciona la que no vende.",
+    "Las soluciones habituales son fusionar con una redirección 301, diferenciar el enfoque de cada página o reforzar la correcta con enlaces internos."
+  ],
+  "faq": [
+    { "p": "¿Es malo tener dos páginas que posicionan para la misma búsqueda?", "r": "No siempre. Si las dos aparecen de forma estable en la primera página y cada una cubre una necesidad distinta, estás ocupando más espacio en los resultados. El problema aparece cuando las páginas se alternan, cuando ninguna pasa de la segunda página o cuando la que posiciona es un artículo y tú necesitas que aparezca el servicio." },
+    { "p": "¿Cuánto tarda en notarse el cambio tras fusionar dos páginas?", "r": "Google tiene que volver a rastrear las dos URLs, procesar la redirección y reevaluar la página resultante. En webs pequeñas suele verse en unas semanas, aunque no hay un plazo fijo. Durante ese tiempo es normal que las posiciones se muevan." },
+    { "p": "¿Puedo resolverlo con una etiqueta canonical en lugar de una redirección?", "r": "La canonical está pensada para páginas con contenido igual o casi igual que necesitas mantener visibles para los usuarios, como variantes de un producto. Google la trata como una indicación y puede no seguirla si las páginas son diferentes. Si la segunda página no tiene que existir para nadie, la redirección 301 es más clara." },
+    { "p": "¿Las etiquetas y categorías del blog provocan canibalización?", "r": "Pueden provocarla. En muchos blogs hay etiquetas con el mismo nombre que una categoría o que un servicio, y cada una genera una página de listado. Si esas páginas no aportan nada distinto, lo más limpio es reducir las etiquetas a las que de verdad se usan y sacar las demás del índice." }
+  ]
+}
+-->
+
+<!-- portada -->
+<svg viewBox="0 0 400 240">
+  <rect class="cv-panel" x="56" y="24" width="288" height="36" rx="18"/>
+  <circle cx="80" cy="42" r="6" fill="none" stroke="#5b6472" stroke-width="2"/><line x1="84.5" y1="46.5" x2="89" y2="51" stroke="#5b6472" stroke-width="2" stroke-linecap="round"/>
+  <text class="cv-t-ink" x="100" y="46" style="font-size:12px">reforma de baños precio</text>
+  <rect class="cv-panel" x="56" y="74" width="288" height="44" rx="10"/>
+  <text class="cv-t-ink" x="70" y="100">/reformas-de-banos/</text>
+  <rect class="cv-warn-bg" x="272" y="87" width="60" height="18" rx="9"/><text class="cv-t-warn" x="302" y="100" text-anchor="middle">pos. 11</text>
+  <rect class="cv-panel" x="56" y="124" width="288" height="44" rx="10"/>
+  <text class="cv-t-ink" x="70" y="150">/blog/precio-reforma-bano/</text>
+  <rect class="cv-warn-bg" x="272" y="137" width="60" height="18" rx="9"/><text class="cv-t-warn" x="302" y="150" text-anchor="middle">pos. 14</text>
+  <rect class="cv-err-bg" x="56" y="180" width="288" height="34" rx="10"/>
+  <text class="cv-t-err" x="200" y="201" text-anchor="middle">2 URLs · misma búsqueda</text>
+</svg>
+
+<!-- contenido -->
+<p>Hay webs que llevan años publicando y no consiguen pasar de la segunda página para la búsqueda que más les interesa. Al mirar los datos, muchas veces el motivo está dentro de casa. Tienen tres o cuatro páginas hablando de lo mismo y Google va probando una y otra sin decidirse por ninguna.</p>
+
+<p>A eso se le llama canibalización de palabras clave. Es un problema frecuente en webs con blog y, por suerte, se puede diagnosticar con una herramienta gratuita.</p>
+
+<h2>Qué es la canibalización</h2>
+
+<p>Hay canibalización cuando dos o más páginas de la misma web intentan responder a la misma búsqueda con la misma intención. Google tiene que elegir cuál mostrar y, como ninguna destaca con claridad sobre la otra, las señales se reparten. Los enlaces internos apuntan unas veces a una y otras veces a otra, y lo mismo ocurre con los enlaces externos y con los clics.</p>
+
+<p>El matiz importante está en la intención. Dos páginas pueden compartir palabras y no competir entre sí. Una página de servicio sobre reformas de baños y un artículo con ideas para baños pequeños usan un vocabulario parecido, pero una sirve a quien quiere contratar y la otra a quien busca inspiración. Si no tienes clara esta diferencia, te lo explico en el artículo sobre <a href="/blog/intencion-de-busqueda/">intención de búsqueda</a>.</p>
+
+<h2>Cuándo es un problema y cuándo no</h2>
+
+<p>Ver dos URLs de tu web para una misma consulta no significa automáticamente que algo vaya mal. Antes de tocar nada, comprueba en cuál de estas situaciones estás.</p>
+
+<table>
+  <thead>
+    <tr><th>Lo que ves</th><th>Lo que suele indicar</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Dos páginas estables en la primera página para la misma búsqueda</td><td>No es un problema. Ocupas más espacio</td></tr>
+    <tr><td>Varias URLs en búsquedas con el nombre de tu marca</td><td>Normal. Google muestra distintas secciones de la web</td></tr>
+    <tr><td>Dos páginas que se turnan según el día y ninguna sube</td><td>Canibalización</td></tr>
+    <tr><td>Posiciona un artículo donde debería estar el servicio</td><td>Canibalización con coste directo en ventas</td></tr>
+    <tr><td>Una página pierde posiciones justo al publicar otra parecida</td><td>Canibalización reciente</td></tr>
+  </tbody>
+</table>
+
+<h2>Por qué ocurre</h2>
+
+<p>Casi nunca es intencionado. Estas son las causas que veo más a menudo.</p>
+
+<ul>
+  <li><strong>Un blog con años de publicaciones.</strong> Se escribe sobre el mismo tema en 2021, en 2023 y en 2025, cada vez con un título ligeramente distinto.</li>
+  <li><strong>Un artículo que compite con un servicio.</strong> Se publica "Cuánto cuesta reformar un baño" y la página del servicio también habla de precios.</li>
+  <li><strong>Categorías y etiquetas duplicadas.</strong> La categoría "Reformas" y la etiqueta "reformas" generan dos listados casi iguales.</li>
+  <li><strong>Páginas por ciudad con el mismo texto.</strong> Diez páginas idénticas en las que solo cambia el nombre de la localidad.</li>
+  <li><strong>Productos casi iguales.</strong> Fichas separadas para cada color o talla con la misma descripción.</li>
+</ul>
+
+<h2>Cómo detectarla en Search Console</h2>
+
+<p>Google Search Console es la mejor fuente porque muestra qué URL ha enseñado Google de verdad para cada búsqueda. El proceso es este.</p>
+
+<ol>
+  <li><strong>Abre el informe de rendimiento</strong> de resultados de búsqueda y amplía el intervalo de fechas a los últimos tres o seis meses.</li>
+  <li><strong>Activa las cuatro métricas.</strong> Clics, impresiones, CTR y posición media.</li>
+  <li><strong>Filtra por consulta.</strong> Añade un filtro de consulta con la búsqueda que te interesa. Empieza por las que más negocio te traen.</li>
+  <li><strong>Cambia a la pestaña de páginas.</strong> Con el filtro puesto, verás todas las URLs de tu web que han aparecido para esa búsqueda.</li>
+  <li><strong>Interpreta el resultado.</strong> Si una URL concentra casi todas las impresiones, no hay conflicto. Si dos o más se reparten las impresiones con posiciones parecidas, tienes una candidata.</li>
+  <li><strong>Comprueba si se alternan.</strong> Usa la opción de comparar páginas y mira el gráfico por fechas. Cuando una sube los días en que la otra baja, Google está dudando entre las dos.</li>
+</ol>
+
+<p>También puedes hacerlo al revés. Filtra por una página concreta, mira sus consultas principales y repite la comprobación con cada una.</p>
+
+<div class="callout">
+  <span class="callout-title">Comprobación rápida</span>
+  Escribe en Google <code>site:tudominio.es reforma de baños</code>, con tu dominio y tu búsqueda. Las primeras URLs que aparecen son las que Google asocia con ese tema dentro de tu web. Si entre las tres primeras hay páginas que no esperabas, merece la pena mirarlo con calma en Search Console.
+</div>
+
+<p>Ten en cuenta que la posición media de Search Console es una media. Una URL que aparece pocas veces en posiciones muy bajas puede salir en la lista sin que eso signifique nada. Fíjate en las que acumulan un número relevante de impresiones.</p>
+
+<h2>Opciones para resolverla</h2>
+
+<p>No hay una solución única. Depende de si las dos páginas tienen que existir y de qué papel cumple cada una.</p>
+
+<table>
+  <thead>
+    <tr><th>Situación</th><th>Qué hacer</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Dos páginas con el mismo tema y la misma intención</td><td>Fusionarlas en una y redirigir la otra con un 301</td></tr>
+    <tr><td>Dos páginas que deben existir y se pisan</td><td>Diferenciar el enfoque de cada una</td></tr>
+    <tr><td>Posiciona la página equivocada</td><td>Reforzar la correcta con enlaces internos y ajustar la otra</td></tr>
+    <tr><td>Variantes casi idénticas que el usuario necesita ver</td><td>Etiqueta canonical hacia la versión principal</td></tr>
+    <tr><td>Página antigua sin valor ni visitas</td><td>Eliminarla y redirigir a la más parecida</td></tr>
+  </tbody>
+</table>
+
+<h3>Fusionar y redirigir</h3>
+
+<p>Es la opción que más utilizo. Elige como página definitiva la que tenga más clics, más enlaces entrantes o la URL más adecuada. Lleva a ella lo mejor del contenido de la otra, sin copiar párrafos repetidos. Después crea una redirección 301 desde la URL que desaparece hacia la que se queda y cambia los enlaces internos que apuntaban a la antigua.</p>
+
+<h3>Diferenciar</h3>
+
+<p>Si las dos páginas tienen sentido, haz que cada una responda a una búsqueda distinta. El servicio se centra en contratar, con precios orientativos, proceso y zona de trabajo. El artículo se centra en la duda concreta y enlaza al servicio. Revisa títulos, encabezados y primeros párrafos para que no digan lo mismo.</p>
+
+<h3>Reforzar la página correcta</h3>
+
+<p>Cuando Google muestra el artículo y tú quieres que muestre el servicio, revisa los enlaces internos. Es habitual que el artículo reciba más enlaces que el servicio y con un texto ancla más preciso. Enlaza desde el artículo al servicio usando la búsqueda principal como ancla y haz lo mismo desde otras páginas relacionadas.</p>
+
+<h3>Canonical</h3>
+
+<p>Sirve para contenido duplicado o casi duplicado que tiene que seguir visible, como un producto en varios colores. Google la interpreta como una sugerencia. Si las páginas son claramente distintas, puede ignorarla.</p>
+
+<div class="callout callout-warn">
+  <span class="callout-title">Antes de eliminar o redirigir</span>
+  Comprueba en Search Console si la página que vas a quitar recibe clics por otras búsquedas. Si los recibe, asegúrate de que la página de destino cubre también esos temas o perderás ese tráfico.
+</div>
+
+<h2>Cómo evitar que vuelva a pasar</h2>
+
+<p>La herramienta más útil es una hoja de cálculo con dos columnas. En una, cada URL importante de la web. En la otra, la búsqueda principal a la que responde. Cada búsqueda debería aparecer una sola vez.</p>
+
+<p>Antes de escribir una página nueva, consulta esa hoja. Si ya existe una página para ese tema, lo que toca es mejorarla y actualizarla. Publicar una segunda versión es el origen de casi todos los casos que he descrito.</p>
+
+<p>Revisa la hoja un par de veces al año, sobre todo si varias personas publican en la web. Ordenar qué página responde a cada búsqueda es una parte central del trabajo de <a href="/consultor-seo-on-page/">SEO On Page</a> y, cuando se hace bien, suele liberar posiciones sin escribir una sola línea de contenido nuevo.</p>

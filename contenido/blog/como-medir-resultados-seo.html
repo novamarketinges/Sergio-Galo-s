@@ -1,0 +1,147 @@
+<!--
+{
+  "titulo": "Cómo medir los resultados del SEO sin perderte en los datos",
+  "metaTitulo": "Cómo medir los resultados del SEO | Sergio Galo's",
+  "descripcion": "Qué métricas de Search Console y Google Analytics sirven para saber si el SEO funciona, cuáles puedes ignorar y cómo montar un informe mensual sencillo.",
+  "extracto": "Pocos indicadores bien elegidos dicen más que veinte páginas de gráficas. Estos son los que miro cada mes y los que dejo fuera del informe.",
+  "tema": "Estrategia",
+  "fecha": "2027-01-17",
+  "resumen": [
+    "Search Console mide lo que pasa en Google antes del clic. Analytics mide lo que pasa en tu web después. Hacen falta las dos.",
+    "El dato que más importa son los contactos o ventas que llegan desde la búsqueda orgánica, seguido de los clics de búsquedas que no incluyen tu marca.",
+    "Un informe mensual de una página, comparado con el mismo mes del año anterior, es suficiente para la mayoría de las pymes."
+  ],
+  "faq": [
+    { "p": "¿Por qué no coinciden los datos de Search Console y de Analytics?", "r": "Porque miden cosas distintas. Search Console cuenta clics en los resultados de Google y Analytics cuenta sesiones en tu web, y solo de los usuarios a los que puede medir según el consentimiento de cookies. Una diferencia entre ambas es normal. Lo que importa es que las dos se muevan en la misma dirección." },
+    { "p": "¿Cada cuánto debo revisar los datos?", "r": "Una vez al mes es suficiente para tomar decisiones. Las variaciones de un día o de una semana rara vez significan algo. La excepción es una caída brusca que se mantiene varios días, que conviene revisar cuanto antes." },
+    { "p": "¿Necesito herramientas de pago para medir el SEO?", "r": "Para saber si el SEO funciona, no. Search Console y Google Analytics son gratuitas y cubren lo esencial. Las herramientas de pago ayudan a analizar a la competencia y a seguir posiciones concretas con más detalle." },
+    { "p": "¿Qué hago si suben las impresiones pero no los clics?", "r": "Primero mira en qué posición apareces para esas búsquedas. Si estás en la segunda página, es normal y es una buena señal temprana. Si ya estás arriba, revisa el título y la descripción de la página y comprueba si la búsqueda se responde en la propia página de resultados." }
+  ]
+}
+-->
+
+<!-- portada -->
+<svg viewBox="0 0 400 240">
+  <rect class="cv-panel" x="48" y="28" width="304" height="184" rx="14"/>
+  <text x="66" y="52">informe mensual</text>
+  <rect class="cv-soft" x="66" y="64" width="128" height="62" rx="8"/>
+  <rect class="cv-soft" x="206" y="64" width="128" height="62" rx="8"/>
+  <rect class="cv-soft" x="66" y="134" width="128" height="62" rx="8"/>
+  <rect class="cv-ok-bg" x="206" y="134" width="128" height="62" rx="8"/>
+  <text class="cv-t-ink" x="78" y="84">clics</text>
+  <text class="cv-t-ink" x="218" y="84">impresiones</text>
+  <text class="cv-t-ink" x="78" y="154">posición</text>
+  <text class="cv-t-ok" x="218" y="154">contactos</text>
+  <path class="cv-stroke-blue" d="M78 114 L104 108 L130 110 L156 100 L182 94"/>
+  <path class="cv-stroke-blue" d="M218 116 L244 108 L270 104 L296 98 L322 92"/>
+  <path class="cv-stroke-blue" d="M78 182 L104 184 L130 174 L156 172 L182 166"/>
+  <g class="cv-ok">
+    <rect x="218" y="174" width="16" height="12" rx="3"/><rect x="240" y="170" width="16" height="16" rx="3"/><rect x="262" y="172" width="16" height="14" rx="3"/><rect x="284" y="164" width="16" height="22" rx="3"/><rect x="306" y="160" width="16" height="26" rx="3"/>
+  </g>
+</svg>
+
+<!-- contenido -->
+<p>He visto muchos informes de SEO con veinte páginas de gráficas y ninguna respuesta a la única pregunta que le importa al dueño del negocio, que es si el trabajo está trayendo clientes. Medir bien consiste en elegir pocos indicadores, entender qué dice cada uno y mirarlos con la frecuencia adecuada. Con dos herramientas gratuitas de Google tienes suficiente para empezar.</p>
+
+<h2>Dos herramientas y lo que mide cada una</h2>
+
+<p><strong>Google Search Console</strong> mide lo que ocurre en Google antes de que la visita llegue a tu web. Te dice para qué búsquedas apareces, en qué posición y cuántas veces hacen clic en tu resultado.</p>
+
+<p><strong>Google Analytics</strong> mide lo que ocurre después, dentro de la web. Te dice cuántas visitas llegan desde cada canal y qué hacen, incluidas las que acaban en un contacto o en una venta.</p>
+
+<p>Las cifras de una y otra nunca coinciden del todo, y es normal. Search Console cuenta clics y Analytics cuenta sesiones. Además, Analytics depende del consentimiento de cookies y puede no registrar a quienes las rechazan, algo que no afecta a Search Console. Para saber cuánto tráfico llega desde Google, la referencia más completa es Search Console. Para saber qué hace ese tráfico, Analytics.</p>
+
+<h2>Las métricas de Search Console que importan</h2>
+
+<p>El informe de rendimiento tiene cuatro métricas.</p>
+
+<ul>
+  <li><strong>Impresiones.</strong> Las veces que una página tuya se ha mostrado en los resultados. Es la primera señal que se mueve cuando el trabajo va bien.</li>
+  <li><strong>Clics.</strong> Las visitas que llegan desde Google. Es el dato central de la herramienta.</li>
+  <li><strong>CTR.</strong> El porcentaje de impresiones que acaba en clic. Sirve para comparar páginas en posiciones parecidas y detectar títulos poco atractivos.</li>
+  <li><strong>Posición media.</strong> El puesto medio en el que apareces. Solo tiene sentido mirarla para una búsqueda o una página concretas.</li>
+</ul>
+
+<p>Los totales dicen poco. El valor está en cómo filtras.</p>
+
+<ol>
+  <li><strong>Separa las búsquedas de marca.</strong> Quien busca el nombre de tu negocio ya te conocía. El efecto del SEO se ve en las búsquedas que no incluyen la marca, así que filtra las consultas para excluir tu nombre y sigue esa cifra aparte.</li>
+  <li><strong>Mira por página.</strong> Agrupa por URL para ver qué páginas crecen y cuáles pierden clics. Una caída en una página concreta se puede investigar. Una caída en el total no te dice dónde mirar.</li>
+  <li><strong>Compara con el mismo periodo del año anterior.</strong> Casi todos los negocios tienen estacionalidad. Comparar agosto con julio en una asesoría, o enero con diciembre en una tienda de regalos, lleva a conclusiones equivocadas.</li>
+  <li><strong>Revisa las búsquedas que rozan la primera página.</strong> Son las que están más cerca de traer tráfico y donde una mejora del contenido rinde antes.</li>
+</ol>
+
+<p>Search Console conserva dieciséis meses de datos, lo justo para comparar con el año anterior. Si quieres un histórico más largo, exporta los datos cada cierto tiempo.</p>
+
+<p>Aparte del rendimiento, conviene mirar una vez al mes el informe de indexación de páginas. Si una página importante aparece como no indexada, ningún otro dato importa hasta resolverlo.</p>
+
+<h2>Las métricas de Analytics que importan</h2>
+
+<p>En Google Analytics 4 la pregunta es qué hacen las visitas que llegan desde buscadores. Tres datos la responden.</p>
+
+<ul>
+  <li><strong>Sesiones del canal de búsqueda orgánica.</strong> En los informes de adquisición aparece como Organic Search. Es el volumen de visitas que llega desde buscadores.</li>
+  <li><strong>Eventos clave de ese canal.</strong> Son las acciones que tú defines como valiosas, que antes se llamaban conversiones. En una web de servicios suelen ser el envío del formulario, el clic en el teléfono y el clic en WhatsApp. En una tienda, la compra.</li>
+  <li><strong>Páginas de entrada.</strong> Por qué páginas entran las visitas orgánicas y cuáles de ellas generan contactos.</li>
+</ul>
+
+<p>Antes de fiarte de estos datos, comprueba que los eventos clave están bien configurados. Envía tú mismo un formulario de prueba, pulsa el teléfono desde el móvil y mira si se registran. Me encuentro a menudo con webs donde el formulario lleva meses sin medirse, o donde cada visita a la página de contacto cuenta como una conversión.</p>
+
+<div class="callout">
+  <span class="callout-title">Si tu negocio es local</span>
+  Una parte de los contactos no pasa por la web. El panel de rendimiento de tu ficha de Google muestra las llamadas, las solicitudes de ruta y los clics a la web que salen de la ficha. Inclúyelos en el informe o estarás viendo solo una parte del resultado.
+</div>
+
+<h2>El dato que cierra el círculo</h2>
+
+<p>Ni Search Console ni Analytics saben si un contacto acabó siendo cliente. Ese dato solo lo tienes tú. Apunta de dónde viene cada contacto nuevo, aunque sea en una hoja de cálculo, y pregunta a quien llama cómo te ha encontrado.</p>
+
+<p>Con el número de contactos, cuántos se convierten en clientes y cuánto factura de media cada uno, puedes comparar lo que inviertes en SEO con lo que devuelve. Es una cuenta aproximada, pero es la que permite decidir si seguir, ampliar o cambiar de rumbo.</p>
+
+<h2>Lo que puedes ignorar</h2>
+
+<table>
+  <thead>
+    <tr><th>Dato</th><th>Por qué no merece tu atención</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Autoridad de dominio (DA, DR y similares)</td><td>Son puntuaciones de herramientas externas que Google no utiliza. Valen como orientación al comparar webs y poco más</td></tr>
+    <tr><td>Número total de palabras clave posicionadas</td><td>Crece con búsquedas que nadie hace y con puestos que nadie ve</td></tr>
+    <tr><td>Posición media de toda la web</td><td>Mezcla búsquedas de marca en el primer puesto con otras muy lejanas. Puede empeorar justo cuando empiezas a aparecer en búsquedas nuevas</td></tr>
+    <tr><td>Posiciones comprobadas a mano cada día</td><td>Los resultados cambian según la ubicación y el dispositivo, y oscilan de un día para otro</td></tr>
+    <tr><td>Nota perfecta en las pruebas de velocidad</td><td>Importa que la web cargue bien para los usuarios reales. Perseguir el cien suele costar más de lo que aporta</td></tr>
+    <tr><td>Tasa de rebote por sí sola</td><td>Sin contexto no dice nada. Quien entra, encuentra el teléfono y llama ha hecho justo lo que querías</td></tr>
+  </tbody>
+</table>
+
+<p>Añado una advertencia sobre las impresiones. Con las respuestas generadas por IA y otros módulos de la página de resultados, hay búsquedas que se resuelven sin ningún clic. Las impresiones pueden subir mientras los clics se mantienen, así que conviene leerlas siempre junto a los clics y los contactos.</p>
+
+<h2>Un informe mensual sencillo</h2>
+
+<p>Un informe útil cabe en una página. Esta es la estructura que uso como base y que adapto a cada negocio.</p>
+
+<table>
+  <thead>
+    <tr><th>Bloque</th><th>Dato</th><th>Fuente</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Resultado</td><td>Contactos o ventas del canal orgánico y cuántos acabaron en cliente</td><td>Analytics y tu registro</td></tr>
+    <tr><td>Tráfico</td><td>Clics de búsquedas sin marca, frente al mismo mes del año anterior</td><td>Search Console</td></tr>
+    <tr><td>Visibilidad</td><td>Impresiones sin marca y posición de las búsquedas prioritarias</td><td>Search Console</td></tr>
+    <tr><td>Páginas</td><td>Las que más suben y las que más bajan</td><td>Search Console</td></tr>
+    <tr><td>Local</td><td>Llamadas, rutas y clics desde la ficha</td><td>Ficha de Google</td></tr>
+    <tr><td>Trabajo</td><td>Qué se hizo este mes y qué toca el siguiente</td><td>Plan de trabajo</td></tr>
+  </tbody>
+</table>
+
+<p>El último bloque es el que convierte los datos en decisiones. Cada cifra que baja debería ir acompañada de una hipótesis y de una acción. Cada cifra que sube, de una explicación de qué la ha movido.</p>
+
+<p>En cuanto a la frecuencia, una vez al mes es suficiente. Mirar los datos a diario lleva a decisiones precipitadas, porque las oscilaciones de una semana rara vez significan algo. La excepción es una caída brusca que se mantiene varios días, que sí merece una revisión inmediata.</p>
+
+<h2>Qué esperar según el momento del proyecto</h2>
+
+<p>Los indicadores no se mueven todos a la vez. Primero suben las impresiones, después mejoran las posiciones, luego llegan los clics y al final los contactos. En los primeros meses es razonable que el informe muestre avances en visibilidad y todavía pocos en ventas. Lo cuento con más detalle en <a href="/blog/cuanto-tarda-el-seo/">cuánto tarda el SEO en dar resultados</a>.</p>
+
+<p>Lo que no es razonable es que pasen los meses y ninguna de esas fases se mueva. Si ocurre, el informe debería decirlo con claridad y proponer un cambio de plan.</p>
+
+<p>Si trabajas con un consultor o con una agencia, pide que el informe empiece por los contactos y deje las posiciones para después. Y si quieres que revise cómo estás midiendo hoy o que te prepare un informe base, puedes <a href="/contacto/">contarme tu caso</a> o ver cómo trabajo en la página de <a href="/consultor-seo/">consultor SEO</a>.</p>

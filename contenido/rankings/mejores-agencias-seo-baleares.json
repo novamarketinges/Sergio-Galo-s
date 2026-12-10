@@ -1,0 +1,189 @@
+{
+  "servicio": "seo",
+  "ciudad": "Baleares",
+  "consultor": "baleares",
+  "fecha": "2026-12-14",
+  "intro": [
+    "En Baleares la mayoría de agencias están en Palma, con presencia también en Ibiza y Menorca, y un peso muy alto del turismo, la hostelería y la inmobiliaria.",
+    "Esta lista reúne agencias SEO con oficina en Baleares, con los servicios que ofrece cada una y los datos que publican en su propia web. Al final tienes los criterios que yo usaría para compararlas."
+  ],
+  "agencias": [
+    {
+      "nombre": "Yagle",
+      "web": "https://www.yagle.es/",
+      "direccion": "José Vargas Ponce, 34 · 07007 Palma de Mallorca",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "SEO internacional",
+        "GEO e IA",
+        "Google Ads",
+        "Diseño web"
+      ],
+      "descripcion": "Yagle es una agencia de Palma de Mallorca centrada en el posicionamiento en Google para búsquedas locales, nacionales e internacionales. Añade visibilidad en inteligencia artificial, campañas de Google Ads, publicidad en ChatGPT y mejoras de web y conversión. Desarrolla páginas a medida en código propio, sin plantillas ni gestores de contenido. Trabaja con clientes locales de Mallorca, con empresas del resto de España y con proyectos internacionales y multilingües.",
+      "dato": "",
+      "servicios_originales": [
+        "SEO",
+        "Visibilidad en IA",
+        "Google Ads",
+        "Publicidad en ChatGPT",
+        "Desarrollo web a medida"
+      ],
+      "descripcion_ampliada": [
+        "Antes de proponer canales revisa qué vende el negocio, cómo lo encuentran hoy sus clientes, qué competidores aparecen, en qué idiomas y mercados opera y qué contactos genera la web. En SEO técnico trabaja robots.txt, sitemaps, canónicas, redirecciones, duplicados y enlazado interno, y en SEO local cuida las páginas de servicio, las zonas atendidas y el Perfil de Empresa de Google, sin textos repetidos que solo cambian el municipio.",
+        "Firma exclusividad contractual, de modo que no posiciona a un competidor directo con la misma actividad, zona y búsquedas mientras dure el contrato, y deja esos límites por escrito antes de empezar. Sus informes, basados en Search Console y en el registro de contactos, explican qué se hizo, qué cambió y qué conviene hacer después. En proyectos multilingües estudia consultas, competencia y estructura por idioma, con mercados como Alemania o Reino Unido."
+      ]
+    },
+    {
+      "nombre": "islaNet",
+      "web": "https://www.islanetworks.com/",
+      "direccion": "Carrer de Can Martí Feliu, 4 · 07002 Palma",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "SEO internacional",
+        "Contenidos",
+        "GEO e IA",
+        "Diseño web",
+        "Analítica web"
+      ],
+      "descripcion": "islaNet es una agencia digital y empresa tecnológica con oficina en el centro de Palma. Su servicio de posicionamiento incluye estudio de palabras clave, SEO técnico, páginas de servicio y contenidos, arquitectura y enlazado interno, obtención de enlaces e informe mensual con reunión de seguimiento. Ofrece también SEO local, SEO para asistentes de inteligencia artificial y SEO en migraciones y webs multilingües. Atiende a pymes de Palma y Mallorca de hostelería, náutica, asesorías, clínicas dentales y tiendas online.",
+      "dato": "",
+      "servicios_originales": [
+        "SEO técnico",
+        "Contenidos SEO",
+        "SEO local",
+        "SEO para IA",
+        "Migraciones web",
+        "Desarrollo web"
+      ],
+      "descripcion_ampliada": [
+        "Su origen está en los servicios de sistemas informáticos que Jose Moreno empezó a prestar a empresas mallorquinas en 2000. La ciberseguridad llegó hacia 2010, la sociedad Islanetworks se constituyó en 2012, el marketing, el diseño y el desarrollo web se incorporaron en 2015 y la inteligencia artificial en 2023. Hoy trabaja en cinco áreas, cada una con su responsable, desde una única oficina en Palma.",
+        "Cada proyecto tiene un responsable que actúa como contacto principal y coordina a las áreas implicadas, y las cuentas de publicidad, analítica o dominios se abren a nombre del cliente. Colabora con las agencias o los técnicos que la empresa ya tenga en lugar de sustituirlos. Mantiene un centro de operaciones de seguridad propio en Palma y muestra distintivos de partner de Odoo, Microsoft, Google Cloud y AWS, entre otros."
+      ]
+    },
+    {
+      "nombre": "Refineria",
+      "web": "https://www.refineria.es/",
+      "direccion": "C/ Gremi de Passamaners, 6, 1r piso · 07009 Palma",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Auditoría SEO",
+        "Redes sociales",
+        "Diseño web",
+        "Analítica web",
+        "Email marketing",
+        "Inbound y automatización",
+        "Vídeo y fotografía"
+      ],
+      "descripcion": "Refineria es una agencia de marketing digital 360 con oficina en Palma y presencia en México. El SEO forma parte de su área de marketing digital, coordinado con la búsqueda orgánica y la presencia local en Google Maps. Su oferta incluye desarrollo y diseño web, analítica, redes sociales, paid media, CRM y email marketing, contenidos, producción audiovisual e inteligencia artificial. Trabaja con empresas de comercio, turismo, hostelería, inmobiliaria, servicios profesionales, industria, educación y tecnología.",
+      "dato": "Plantilla de más de 67 personas y oficina también en México.",
+      "servicios_originales": [
+        "SEO",
+        "Paid media",
+        "Desarrollo y diseño web",
+        "Analítica",
+        "Redes sociales",
+        "CRM y email marketing"
+      ],
+      "descripcion_ampliada": [
+        "En SEO aplica un proceso de cinco fases: presentación del negocio, auditoría de la web, la competencia y las palabras clave, optimización según las directrices de Google, control de posiciones tras aplicar los cambios y mantenimiento. La auditoría técnica revisa versiones idiomáticas, sitemap, robots.txt, duplicados, errores 404, redirecciones y velocidad de carga, y el análisis de enlaces estudia los dominios de referencia, los textos ancla y los tipos de enlace.",
+        "La plantilla se organiza en departamentos de diseño, desarrollo, producciones, marketing y consultoría. Puede actuar como equipo externo independiente, como extensión del departamento de marketing del cliente o en un modelo híbrido, con objetivos SMART y ajustes según los datos. Muestra los distintivos Google Partner Premier y Meta Business Partner, es agente digitalizador del Kit Digital y su sede mexicana está en la Riviera Maya."
+      ]
+    },
+    {
+      "nombre": "Ostend Digital",
+      "web": "https://ostend.digital/es/",
+      "direccion": "Avinguda de l'Argentina, 12 · 07011 Palma de Mallorca",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "SEO internacional",
+        "GEO e IA",
+        "Google Ads",
+        "Social Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Analítica web"
+      ],
+      "descripcion": "Ostend Digital es una agencia de SEO y marketing digital de origen alemán con oficina en Palma de Mallorca, donde atiende con cita previa. Trabaja SEO local y Google Business Profile, SEO técnico, SEO multilingüe en español, inglés y alemán, contenidos, relanzamientos de web y optimización para motores generativos. Ofrece también Google Ads, Meta Ads, redes sociales, vídeo y diseño web. En Mallorca se dirige a hoteles, inmobiliarias y empresas de servicios con clientela local e internacional.",
+      "dato": "Fundada en 2014 en Stuttgart, es Google Partner.",
+      "servicios_originales": [
+        "SEO local",
+        "SEO técnico",
+        "SEO multilingüe",
+        "GEO",
+        "Google Ads",
+        "Diseño web"
+      ],
+      "descripcion_ampliada": [
+        "En SEO local optimiza categorías, servicios, fotos, reseñas y datos de contacto del perfil de Google, y crea páginas por servicio y por zona. El SEO multilingüe parte de un estudio de palabras clave por idioma, con URL separadas y etiquetas hreflang. En los relanzamientos hace inventario de contenidos y redirige cada URL antigua. Sobre WordPress aplica las correcciones técnicas directamente, y en otros sistemas da instrucciones al equipo del cliente.",
+        "El equipo de SEO, campañas y desarrollo trabaja desde Stuttgart y se coordina con los clientes por videollamada, mientras que en Mallorca se producen fotos, vídeos con dron y visitas virtuales. Mide los resultados por consultas y reservas, no solo por posiciones, con GA4, Google Tag Manager, Consent Mode v2 y medición del lado del servidor. La dirige su fundador, Pascal Cabitza, y muestra los sellos Meta Business Partner y Semrush Certified Agency Partner."
+      ]
+    },
+    {
+      "nombre": "O2MAD",
+      "web": "https://o2mad.com/es/",
+      "direccion": "Gran Via Asima, 20, piso 3, local 38, Polígono Son Castelló · 07009 Palma de Mallorca",
+      "servicios": [
+        "SEO",
+        "SEO técnico",
+        "Contenidos",
+        "Google Ads",
+        "Social Ads",
+        "Redes sociales",
+        "Vídeo y fotografía",
+        "Branding"
+      ],
+      "descripcion": "O2MAD es una agencia con oficina en el Polígono Son Castelló de Palma de Mallorca. Su servicio de SEO comprende posicionamiento orgánico, estrategia de contenidos y optimización técnica, y lo integra desde el inicio en las webs y embudos de venta que construye. Ofrece además fotografía y vídeo, campañas en Meta Ads y Google Ads, gestión de redes sociales y branding. Trabaja con hoteles, restaurantes, clínicas, beach clubs, espacios para eventos y pymes de toda España.",
+      "dato": "",
+      "servicios_originales": [
+        "SEO",
+        "Paid media",
+        "Webs y embudos de venta",
+        "Foto y vídeo",
+        "Redes sociales",
+        "Branding"
+      ],
+      "descripcion_ampliada": [
+        "El servicio de SEO se organiza en cuatro fases: auditoría y estrategia, optimización técnica, contenidos y on page, y seguimiento semanal de posiciones, tráfico y conversiones. Busca palabras clave con intención de reserva directa en español, inglés, alemán y francés, revisa velocidad, Core Web Vitals, estructura de URL, marcado Schema, sitemap y robots.txt, y entrega un informe mensual con posiciones, tráfico orgánico y reservas o contactos.",
+        "Produce internamente la fotografía, el vídeo, la web y las campañas, con dirección creativa propia en estilos como lifestyle, gastronomía y arquitectura. Completa su oferta con naming e identidad visual, gestión editorial de Instagram, LinkedIn y TikTok y captación de contactos mediante CRM y WhatsApp automatizado. Tras una primera consulta gratuita entrega una propuesta concreta en 48 horas, y declara siete años de trabajo con negocios de hostelería y lifestyle."
+      ]
+    },
+    {
+      "nombre": "Gecko Studio",
+      "web": "https://geckostudio.es/",
+      "direccion": "Av. d'Isidor Macabich, 20 Bis, 3º 3ª · 07800 Eivissa",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "Auditoría SEO",
+        "Contenidos",
+        "GEO e IA",
+        "Google Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online"
+      ],
+      "descripcion": "Gecko Studio es una agencia de marketing digital con oficina en Ibiza que también trabaja en Mallorca y con clientes de toda España. En SEO ofrece posicionamiento en buscadores, SEO local, auditorías, consultoría y planes mensuales con seguimiento, contenidos e informes de solicitudes y llamadas generadas. Completa su catálogo con diseño web, Google Ads, mantenimiento de WordPress, marketing de contenidos y redes sociales. Atiende a negocios de temporada de Ibiza, como alojamientos, náutica y alquiler de vehículos.",
+      "dato": "Fundada en 2017.",
+      "servicios_originales": [
+        "Posicionamiento SEO",
+        "SEO local",
+        "Auditoría SEO",
+        "Google Ads",
+        "Diseño web",
+        "Mantenimiento WordPress"
+      ],
+      "descripcion_ampliada": [
+        "Trabaja en tres fases: análisis de la presencia digital del cliente, estrategia priorizada con indicadores y hoja de ruta, e implementación con optimización e informes. Sus auditorías SEO revisan 53 módulos y se entregan con informe técnico, plan de acción priorizado y presentación ejecutiva. Toma los datos de las cuentas del propio cliente, como Search Console y Analytics, y de herramientas como Ahrefs y Screaming Frog.",
+        "Los clientes disponen de un panel en tiempo real y de informes mensuales de tráfico, posiciones y conversiones. Además del SEO local con Google Business Profile y gestión de reseñas, trabaja la visibilidad en ChatGPT, Gemini y AI Overviews, y ofrece rediseño de tiendas online, webs en WordPress o Astro, marketing internacional y formación en inteligencia artificial. Tiene clientes en Cataluña, Madrid, Canarias y otras comunidades, además de fuera de España."
+      ]
+    }
+  ]
+}

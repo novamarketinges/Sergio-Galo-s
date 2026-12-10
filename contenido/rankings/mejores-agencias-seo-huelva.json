@@ -1,0 +1,97 @@
+{
+  "servicio": "seo",
+  "ciudad": "Huelva",
+  "consultor": "huelva",
+  "fecha": "2027-01-10",
+  "intro": [
+    "En Huelva la oferta se concentra en la capital, con agencias pequeñas que trabajan con sector agrícola, turismo de costa, comercio y servicios.",
+    "Esta lista reúne agencias SEO con oficina en la provincia de Huelva, con los servicios que ofrece cada una y los datos que publican en su propia web. Al final tienes los criterios que yo usaría para compararlas."
+  ],
+  "agencias": [
+    {
+      "nombre": "IP10",
+      "web": "https://www.ip10.es/",
+      "direccion": "C/ Rafael Alberti, 20 · 21870 Escacena del Campo",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO internacional",
+        "GEO e IA",
+        "Diseño web",
+        "Tiendas online"
+      ],
+      "descripcion": "IP10 es una agencia de servicios digitales de la provincia de Huelva que trabaja en remoto para clientes de toda España. Ofrece SEO local, nacional e internacional y optimización de la visibilidad en asistentes de inteligencia artificial. Diseña y mantiene páginas web y tiendas online, desarrolla agentes de IA y chatbots e imparte formación para empresas. Sus clientes son sobre todo cooperativas y empresas agroalimentarias, junto con comercios y entidades deportivas.",
+      "dato": "IONOS Agency Partner Premium.",
+      "servicios_originales": [
+        "SEO local, nacional e internacional",
+        "GEO",
+        "Diseño web",
+        "Tiendas online",
+        "Agentes de IA y chatbots",
+        "Formación en IA"
+      ],
+      "descripcion_ampliada": [
+        "Trabaja en cuatro fases: auditoría y diagnóstico, estrategia personalizada, implementación técnica y reporting con ajustes continuos. La auditoría inicial revisa la web, el posicionamiento en Google, la visibilidad en buscadores de inteligencia artificial y la competencia directa, y ordena las acciones por impacto. El servicio SEO incluye trabajo técnico y de contenidos, informes mensuales de posiciones y optimización de fichas de producto para tiendas online.",
+        "IP10 empezó a operar en 2021 con proyectos de diseño web y SEO para pymes locales de Huelva y después amplió su actividad a toda España, con tiendas en WooCommerce, Shopify y PrestaShop. Más tarde incorporó la visibilidad en ChatGPT, Gemini o Copilot, los chatbots para WhatsApp y los agentes de IA a medida. Afirma no subcontratar, trabaja sin permanencias y es agente digitalizador del Kit Digital."
+      ]
+    },
+    {
+      "nombre": "Grupo Élite",
+      "web": "https://elite.plus/",
+      "direccion": "C/ Galaroza, 12, planta 2, oficina 11 · 21006 Huelva",
+      "servicios": [
+        "SEO",
+        "Google Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online",
+        "Vídeo y fotografía",
+        "Branding"
+      ],
+      "descripcion": "Grupo Élite es una empresa onubense de marketing digital y comunicación corporativa. Su servicio de posicionamiento reúne la optimización de sitios web para buscadores y las campañas de pago en Google y redes sociales. Diseña páginas web y tiendas online, gestiona redes sociales y produce vídeo, diseño gráfico y fotografía. La firma también imparte formación, organiza eventos y trabaja con comercios, empresas, instituciones públicas y entidades deportivas.",
+      "dato": "Recibió en 2022 apoyo del programa InnoCámaras para su plan estratégico de marketing.",
+      "servicios_originales": [
+        "SEO y SEM",
+        "Diseño web y tiendas online",
+        "Redes sociales",
+        "Vídeo marketing",
+        "Diseño gráfico",
+        "Formación"
+      ],
+      "descripcion_ampliada": [
+        "El posicionamiento orgánico se plantea por fases. Primero estudia la presencia del sector en buscadores y las palabras clave, tanto genéricas como de cola larga, después diseña la web para que los buscadores la indexen bien junto con los perfiles sociales, y por último mantiene un trabajo constante con artículos de blog, contenido multimedia y actualización de páginas, con atención a las búsquedas locales de la provincia de Huelva.",
+        "En publicidad de pago investiga las palabras clave, diseña los anuncios de Google Ads y segmenta por zona geográfica, y en redes sociales prepara promociones con duración definida dirigidas por ubicación, edad, sexo e intereses. Las webs que desarrolla usan código propio y pueden incluir gestor autoadministrable, CRM y facturación electrónica. Constituida como sociedad cooperativa andaluza, ofrece también orientación laboral con preparación de currículos y entrevistas."
+      ]
+    },
+    {
+      "nombre": "Ekuanime",
+      "web": "https://ekuanime.com/",
+      "direccion": "C. Galaroza, 12 · 21006 Huelva",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Auditoría SEO",
+        "Link building",
+        "GEO e IA",
+        "Google Ads",
+        "Redes sociales",
+        "Diseño web"
+      ],
+      "descripcion": "Ekuanime combina consultoría tecnológica y marketing digital y cuenta con oficina en Huelva, en la calle Galaroza. En SEO ofrece posicionamiento web, SEO local, auditorías técnicas, link building, WPO y optimización para buscadores con inteligencia artificial. Añade diseño web, comercio electrónico, campañas publicitarias, redes sociales y servicios de automatización con IA. Trabaja con pymes, grandes empresas y startups de sectores como el industrial, el agrícola, el aeronáutico y los servicios.",
+      "dato": "Tiene además oficinas en La Rinconada (Sevilla), Córdoba y Madrid.",
+      "servicios_originales": [
+        "Posicionamiento web",
+        "SEO local",
+        "Auditorías técnicas SEO",
+        "Link building",
+        "Diseño web",
+        "Campañas publicitarias"
+      ],
+      "descripcion_ampliada": [
+        "Organiza los proyectos en cuatro fases (inmersión, estrategia, ejecución y seguimiento) con un enfoque modular, comunicación continua y reportes periódicos. Su plantilla combina desarrolladores, publicistas, diseñadores y técnicos, y parte de los servicios digitales se prestan a través de partners bajo la supervisión de ese equipo. Antes de ofrecer una solución a sus clientes, la prueba y ajusta en su propia empresa.",
+        "Dentro del SEO realiza auditorías SEO y SEM, auditorías técnicas de GEO y de velocidad de carga, y acompaña cambios de dominio para no perder posicionamiento. En consultoría tecnológica ofrece monitorización de la competencia, plataformas de canales de venta y de gestión comercial, el ERP de Sage, ciberseguridad y Google Workspace. Muestra distintivos como OpenAI Select Partner, Google Partner, Semrush Partner y socio de IONOS."
+      ]
+    }
+  ]
+}

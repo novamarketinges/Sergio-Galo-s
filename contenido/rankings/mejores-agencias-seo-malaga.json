@@ -1,0 +1,153 @@
+{
+  "servicio": "seo",
+  "ciudad": "Málaga",
+  "consultor": "malaga",
+  "fecha": "2026-12-11",
+  "intro": [
+    "Málaga es uno de los polos tecnológicos del país y su oferta lo refleja, con agencias en la capital y en la Costa del Sol que trabajan con turismo, inmobiliaria y tecnología.",
+    "Esta lista reúne agencias SEO con oficina en la provincia de Málaga, con los servicios que ofrece cada una y los datos que publican en su propia web. Al final tienes los criterios que yo usaría para compararlas."
+  ],
+  "agencias": [
+    {
+      "nombre": "SEO Málaga",
+      "web": "https://www.seomalaga.com/",
+      "direccion": "BIC Euronova, Av. Juan López de Peñalver, 21 · 29590 Campanillas, Málaga",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "GEO e IA",
+        "Google Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online",
+        "Analítica web"
+      ],
+      "descripcion": "SEO Málaga es una agencia con sede en el Parque Tecnológico de Andalucía especializada en posicionamiento. Trabaja SEO técnico, contenidos, SEO local, autoridad y consultoría con auditoría y hoja de ruta, además de optimización para motores de respuesta con inteligencia artificial. Ofrece también campañas en Google Ads, redes sociales, diseño web y tiendas online. Se dirige a negocios locales, profesionales y comercios de Málaga y la Costa del Sol, en sectores como turismo, hostelería e inmobiliaria.",
+      "dato": "Activa desde 2006.",
+      "servicios_originales": [
+        "SEO técnico",
+        "SEO local",
+        "Consultoría SEO",
+        "GEO y AEO",
+        "Google Ads",
+        "Diseño web"
+      ],
+      "descripcion_ampliada": [
+        "Antes de recomendar acciones o plazos analiza el punto de partida de cada proyecto. Su auditoría combina SEO y GEO y revisa la parte técnica y la indexación, la velocidad, la arquitectura, los contenidos y el enlazado, la visibilidad en Google y en respuestas de IA y la conversión, con un resultado que ordena problemas, oportunidades y acciones rápidas según su impacto. El cliente sabe en todo momento quién trabaja en su proyecto.",
+        "Distingue tres líneas de trabajo para la inteligencia artificial. El GEO cuida entidades, contenidos y señales de confianza para que ChatGPT o Gemini citen la marca, el AIO trabaja estructura y datos para los asistentes y el AEO se centra en respuestas directas, preguntas frecuentes y fragmentos destacados. En tiendas WooCommerce optimiza catálogo, categorías y fichas de producto, y trabaja con Semrush, Screaming Frog, Ahrefs y Looker Studio."
+      ]
+    },
+    {
+      "nombre": "STAMINA Marketing",
+      "web": "https://staminamarketing.com/",
+      "direccion": "C. Duquesa de Parcent, 10, 5º E · 29001 Málaga",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "GEO e IA",
+        "Google Ads",
+        "Diseño web",
+        "Analítica web",
+        "CRO"
+      ],
+      "descripcion": "STAMINA Marketing es una agencia con oficina en el centro de Málaga dedicada a SEO, Google Ads y diseño web. Su servicio de posicionamiento abarca estrategia, contenidos y autoridad, SEO local con Google Maps, gestión de reseñas y visibilidad en asistentes de inteligencia artificial. Realiza también rediseños web con migración controlada, analítica con Google Analytics 4 y optimización de la conversión. Entre sus casos figuran asesorías, clínicas, bodegas y despachos de abogados.",
+      "dato": "Agencia Google Partner.",
+      "servicios_originales": [
+        "Posicionamiento SEO",
+        "SEO local y Google Maps",
+        "Posicionamiento en IA",
+        "Google Ads",
+        "Diseño web",
+        "Analítica y CRO"
+      ],
+      "descripcion_ampliada": [
+        "Fundada y dirigida por Juanlu Pintor, cuenta con un equipo sénior que trabaja sin intermediarios ni subcontratas. El trabajo sigue un ciclo mensual. La primera semana se dedica al diagnóstico de objetivos, márgenes, cliente ideal, web, anuncios y competencia en Google, Maps y ChatGPT, la segunda a un plan de acción por canales con calendario y, desde el primer mes, cada canal lo ejecuta un equipo especializado.",
+        "Cada mes revisa contactos, ventas, coste por cliente, tráfico, posiciones y menciones en asistentes de IA, y entrega un informe acompañado de una reunión para fijar las prioridades siguientes. En Google Ads gestiona campañas de búsqueda, Performance Max, Shopping y Maps, y ofrece auditorías y consultoría para equipos internos. No exige permanencia y basta un preaviso de treinta días para cancelar el servicio."
+      ]
+    },
+    {
+      "nombre": "Wisea",
+      "web": "https://wisea.es/",
+      "direccion": "Av. Juan Sebastián Elcano, 24 · 29007 Málaga",
+      "servicios": [
+        "SEO",
+        "GEO e IA",
+        "Google Ads",
+        "Redes sociales",
+        "Diseño web"
+      ],
+      "descripcion": "Wisea es una agencia de marketing digital y diseño web con oficinas en Málaga y Düsseldorf. Ofrece optimización para buscadores, publicidad en Google Ads y un servicio de GEO orientado a asistentes como ChatGPT. Desarrolla páginas web adaptadas al público objetivo, asesora en redes sociales y define estrategias de marketing online. Trabaja principalmente con pequeñas y medianas empresas y facilita el acceso al mercado de habla alemana y a audiencias internacionales.",
+      "dato": "Google Partner, con una segunda oficina en Düsseldorf.",
+      "servicios_originales": [
+        "SEO",
+        "GEO",
+        "Google Ads",
+        "Diseño y desarrollo web",
+        "Redes sociales",
+        "Marketing online"
+      ],
+      "descripcion_ampliada": [
+        "Su hoja de ruta tiene tres etapas. Empieza con una primera consulta para escuchar, analizar y fijar objetivos realistas, sigue con la estrategia y la ejecución de soluciones a medida y termina con ajustes continuos para mantener la visibilidad. Antes de recomendar una combinación de acciones estudia la empresa, el sector y el público, y cada cliente tiene personas de contacto fijas e informes personalizados.",
+        "El equipo interdisciplinar reúne perfiles de comunicación estratégica, marketing, diseño y programación web. Ha desarrollado AI-Connect, una interfaz de inteligencia artificial para pymes, y ofrece un servidor MCP al que los asistentes de IA pueden conectarse para resolver dudas sobre diseño web, SEO, Google Ads, redes sociales y visibilidad en IA. Entre sus reconocimientos cita el Tiger Award, recibido en tres ocasiones, y los Storytelling Awards."
+      ]
+    },
+    {
+      "nombre": "Mediseo",
+      "web": "https://mediseo.es/",
+      "direccion": "Málaga",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Auditoría SEO",
+        "GEO e IA",
+        "Google Ads",
+        "Social Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online"
+      ],
+      "descripcion": "Mediseo es una agencia digital con sede en Málaga que combina desarrollo web, SEO y publicidad. En posicionamiento ofrece SEO local, auditorías técnicas, contenidos y visibilidad en buscadores con inteligencia artificial como ChatGPT o Gemini. Crea sitios web y tiendas en Shopify, gestiona campañas en Google Ads y redes sociales e implanta soluciones de IA y automatización. Trabaja con clínicas, comercios, tiendas online, despachos profesionales y talleres.",
+      "dato": "Opera como agencia desde 2019.",
+      "servicios_originales": [
+        "SEO y búsqueda con IA",
+        "SEO local",
+        "Auditoría SEO técnica",
+        "Desarrollo web",
+        "Google Ads",
+        "Publicidad en redes sociales"
+      ],
+      "descripcion_ampliada": [
+        "Sus responsables empezaron a trabajar en el sector en 2011, con grandes corporaciones y pequeños negocios, y la agencia se centra en SEO, web y captación para empresas de España y Noruega. Además de la oficina de Málaga, abierta en 2022, tiene otra en Sandefjord. Se define como un equipo pequeño en el que cada proyecto lo dirige un socio, con una red de especialistas que se incorpora cuando hace falta.",
+        "El trabajo sigue tres pasos. Una llamada inicial da lugar a un plan por escrito, después llega la implantación con una primera versión utilizable en pocos días y, a partir de ahí, revisiones mensuales de optimización con datos reales. La inteligencia artificial se encarga de tareas repetitivas como borradores, respuestas o informes, y una persona del equipo revisa cada entrega. Desarrolla webs con Next.js, Webflow o Framer."
+      ]
+    },
+    {
+      "nombre": "Necotec",
+      "web": "https://necotec.es/",
+      "direccion": "Ojén",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "Google Ads",
+        "Diseño web",
+        "Tiendas online"
+      ],
+      "descripcion": "Necotec es un estudio de diseño web y programación que trabaja en remoto desde Ojén, en la provincia de Málaga. Su oferta de marketing digital se compone de SEO local para pymes y campañas en Google Ads. Diseña sitios en WordPress y tiendas en PrestaShop, ofrece planes de mantenimiento y desarrolla software a medida, integraciones y automatizaciones. Se dirige a pequeñas y medianas empresas de toda España, tanto de nueva creación como con web en funcionamiento.",
+      "dato": "",
+      "servicios_originales": [
+        "SEO local",
+        "Google Ads",
+        "Diseño web",
+        "Mantenimiento web",
+        "Programación a medida",
+        "Desarrollo de IA"
+      ],
+      "descripcion_ampliada": [
+        "Cada encargo pasa por cuatro pasos, diagnóstico, propuesta, ejecución y seguimiento, y los cambios se comprueban antes de darlos por terminados. Antes de asumir una web que no ha construido revisa la tecnología, el alojamiento, las copias de seguridad, los accesos y los riesgos. Los planes de mantenimiento incluyen actualizaciones controladas, copias con restauración, revisiones de seguridad y comprobación de formularios, y también atiende reparaciones urgentes.",
+        "En SEO local prepara páginas de servicio útiles y webs orientadas a generar llamadas y formularios, y cada diseño incluye una base acordada de estructura, títulos, imágenes y enlaces. Las campañas de Google Ads se centran en búsquedas con intención clara y miden llamadas y formularios. Entre sus desarrollos a medida hay CRM, herramientas de gestión y facturación con VeriFactu, sistemas de reservas, paneles privados e integraciones por API."
+      ]
+    }
+  ]
+}

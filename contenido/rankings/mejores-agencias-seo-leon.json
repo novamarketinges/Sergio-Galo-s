@@ -1,0 +1,188 @@
+{
+  "servicio": "seo",
+  "ciudad": "León",
+  "consultor": "leon",
+  "fecha": "2027-01-04",
+  "intro": [
+    "En León la mayoría de agencias están en la capital y en Ponferrada, y trabajan sobre todo con comercio, hostelería, turismo y pymes de servicios.",
+    "Esta lista reúne agencias SEO con oficina en la provincia de León, con los servicios que ofrece cada una y los datos que publican en su propia web. Al final tienes los criterios que yo usaría para compararlas."
+  ],
+  "agencias": [
+    {
+      "nombre": "Seo León",
+      "web": "https://seoleon.net/",
+      "direccion": "Calle de Ramiro II, nº 14, 4ºA · 24004 León",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "Link building",
+        "Google Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online",
+        "Email marketing",
+        "Branding"
+      ],
+      "descripcion": "Seo León es una agencia de posicionamiento web y marketing digital situada en León y especializada en SEO local. Su servicio incluye auditoría inicial, estudio de palabras clave, optimización on page y de contenidos, creación de enlaces e informes mensuales, para webs corporativas y tiendas online. También gestiona campañas en Google Ads y redes sociales, email marketing y diseño web con WordPress y PrestaShop. Trabaja con empresas y autónomos de León y del resto de España.",
+      "dato": "",
+      "servicios_originales": [
+        "Posicionamiento SEO",
+        "SEO local",
+        "Linkbuilding",
+        "Google Ads",
+        "Diseño web",
+        "Redes sociales"
+      ],
+      "descripcion_ampliada": [
+        "Trabaja en remoto con pequeñas empresas y profesionales, por correo, videollamada o teléfono. Lo forma un grupo de profesionales autónomos con proyectos propios y experiencia en marketing online. No exige permanencia ni aplica penalizaciones, y el cliente conserva la propiedad de su web junto con las claves de acceso y formación para gestionarla. La auditoría inicial y el presupuesto detallado son gratuitos.",
+        "Declara que no recurre a técnicas black hat ni promete posiciones concretas, y sitúa los primeros resultados del SEO en torno al sexto mes. En SEO local trabaja la ficha de Google Business Profile, y en publicidad gestiona anuncios en Facebook, Google, Twitter y LinkedIn. Completa su oferta con diseño gráfico de logotipos, folletos y catálogos y con mantenimiento informático."
+      ]
+    },
+    {
+      "nombre": "NÓMADAS",
+      "web": "https://agencianomadas.com/",
+      "direccion": "C/ Santos Ovejero, 1, P1-O4 · León",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Auditoría SEO",
+        "Link building",
+        "Contenidos",
+        "Google Ads",
+        "Diseño web",
+        "Analítica web",
+        "Branding"
+      ],
+      "descripcion": "NÓMADAS es una agencia SEO de León con equipo propio de desarrollo, diseño web, SEO y analítica. Su servicio de posicionamiento comprende auditoría técnica, keyword research, optimización on page, creación de contenido, link building y seguimiento mensual, y lo completa con SEO local en Google Maps. También ofrece diseño web, campañas en Google Ads, copywriting, branding y consultoría de marketing digital. Ha trabajado para negocios de salud, derecho, diseño, hostelería, industria y administración pública.",
+      "dato": "",
+      "servicios_originales": [
+        "Posicionamiento web",
+        "SEO local",
+        "Link building",
+        "Diseño web",
+        "Google Ads",
+        "Copywriting SEO"
+      ],
+      "descripcion_ampliada": [
+        "Trabaja en cinco pasos, que van de una consulta inicial gratuita a la auditoría y el análisis estratégico, un plan de acción con prioridades y KPIs, la implementación y una revisión mensual con datos reales. Antes de decidir acciones estudia palabras clave, resultados de búsqueda y competencia, y presenta un plan de precio cerrado. Los informes se basan en Search Console y Analytics y se centran en llamadas, formularios y clientes.",
+        "En SEO local incluye publicaciones semanales en la ficha de Google Business Profile, gestión de reseñas, datos estructurados LocalBusiness, imágenes geolocalizadas y páginas para negocios con varias ubicaciones. Cada mes revisa posiciones en el mapa, llamadas, solicitudes de ruta y clics a la web. En desarrollo web programa plugins propios y cuida la ciberseguridad, y factura mes a mes sin permanencia."
+      ]
+    },
+    {
+      "nombre": "i-Seo",
+      "web": "https://i-seo.es/",
+      "direccion": "Calle Valle del Silencio, 7, 1.º A · 24401 Ponferrada",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "Auditoría SEO",
+        "Google Ads",
+        "Diseño web"
+      ],
+      "descripcion": "i-Seo es una agencia de marketing digital y SEO con oficina en Ponferrada que trabaja en León y El Bierzo, dirigida por un consultor SEO. Ofrece posicionamiento web, SEO local, optimización de la ficha de Google, auditoría y estrategia SEO personalizada. También realiza campañas SEM, diseño web orientado al posicionamiento y aplicación de inteligencia artificial a los procesos SEO. Se dirige a pymes y negocios locales de la provincia de León.",
+      "dato": "",
+      "servicios_originales": [
+        "Posicionamiento web",
+        "SEO local",
+        "Auditoría SEO",
+        "Ficha de Google",
+        "SEM",
+        "Diseño web"
+      ],
+      "descripcion_ampliada": [
+        "Primero analiza el negocio y la competencia, después diseña la estrategia de SEO, SEM o inteligencia artificial y por último la ejecuta midiendo resultados. La primera consulta es gratuita y sirve para valorar si el negocio necesita SEO. No promete el primer puesto en Google y publica casos de éxito con datos de Search Console.",
+        "El cliente trata directamente con el consultor, sin departamentos ni intermediarios. Enrique López, fundador de la agencia, se formó en la Armada Digital de Romuald Fons, es profesor del máster de SEO de BIGSEO e imparte formación a otros consultores. Ha trabajado con gestorías, cerrajerías, inmobiliarias, instaladores eléctricos, empresas de eventos y medios locales."
+      ]
+    },
+    {
+      "nombre": "LABETA",
+      "web": "https://labeta.com/",
+      "direccion": "Av. del Párroco Pablo Díez, 460 · 24010 Trobajo del Camino",
+      "servicios": [
+        "SEO",
+        "SEO técnico",
+        "Auditoría SEO",
+        "Contenidos",
+        "Google Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Analítica web",
+        "Branding"
+      ],
+      "descripcion": "LABETA es una agencia de publicidad y marketing digital con sede en Trobajo del Camino, junto a León. Ofrece posicionamiento SEO orientado a ganar visibilidad y tráfico cualificado, junto con campañas de Google Ads, estrategia digital, analítica y redes sociales. También trabaja branding, desarrollo web y ecommerce, diseño UX/UI, contenido audiovisual, packaging y publicidad exterior. Atiende a empresas de León y su provincia.",
+      "dato": "Google Partner, con una segunda oficina en Madrid.",
+      "servicios_originales": [
+        "Posicionamiento SEO",
+        "Google Ads",
+        "Branding",
+        "Desarrollo web",
+        "Redes sociales",
+        "Analítica digital"
+      ],
+      "descripcion_ampliada": [
+        "Su servicio SEO en León abarca auditoría técnica y de contenido, análisis de palabras clave, optimización on page, creación de contenidos, estrategia de enlazado interno y externo y seguimiento de posiciones con mejora continua. Cada proyecto empieza con un análisis de la situación y de las oportunidades de crecimiento, y los resultados se miden con datos reales.",
+        "Nació en 2013 de la unión de tres personas y desde entonces ha lanzado proyectos como Fiebre Creativa, Vermouth Perdón o Laamina.com, hasta abrir en 2025 una nueva sede creativa. Muestra el sello LGBT Business y es agente del Kit Digital. Su catálogo incluye también soluciones de CRM y ERP y merchandising."
+      ]
+    },
+    {
+      "nombre": "Loferweb",
+      "web": "https://loferweb.com/",
+      "direccion": "Calle Rañadero 1 · 24401 Ponferrada",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Link building",
+        "Google Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online",
+        "Analítica web",
+        "CRO"
+      ],
+      "descripcion": "Loferweb es una agencia de marketing digital de Ponferrada que trabaja con negocios de El Bierzo y de toda España. Ofrece posicionamiento SEO técnico, con optimización de la arquitectura y el contenido de cada web. También realiza diseño web a medida, tiendas online, sistemas de reservas, gestión de redes sociales, campañas de publicidad en Google y redes sociales y mantenimiento web. Entre sus proyectos hay negocios de turismo, restauración, estética y nutrición.",
+      "dato": "Agencia acreditada para el Kit Digital.",
+      "servicios_originales": [
+        "SEO técnico",
+        "Diseño web",
+        "Tiendas online",
+        "Redes sociales",
+        "Publicidad online",
+        "Mantenimiento web"
+      ],
+      "descripcion_ampliada": [
+        "Plantea el SEO en tres fases, primero la base técnica, después el contenido y por último la autoridad. La puesta en marcha incluye una auditoría de indexación, rastreo y errores 404 y 500, mejoras de WPO para los Core Web Vitals, un mapa de palabras clave, la configuración de GA4 y Search Console y la verificación de la ficha de Google Business Profile.",
+        "El plan mensual añade reuniones de consultoría, artículos y landing pages, link building y seguimiento diario de posiciones. Prioriza las búsquedas transaccionales frente a las informativas y trabaja la optimización de la conversión, y los informes mensuales recogen tráfico, llamadas, formularios y ventas. También conecta la web con redes sociales, analítica y CRM dentro de una estrategia 360º."
+      ]
+    },
+    {
+      "nombre": "Dayvo Sistemas",
+      "web": "https://dayvo.com/",
+      "direccion": "Avda. Reyes Leoneses, 14, 3ª Planta · 24008 León",
+      "servicios": [
+        "SEO",
+        "Link building",
+        "Contenidos",
+        "Google Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online"
+      ],
+      "descripcion": "Dayvo Sistemas es una agencia de marketing digital y diseño web con sede en León. Ofrece posicionamiento SEO para pymes a cargo de especialistas, junto con publicidad en Google y redes sociales y gestión de redes sociales. También diseña páginas web y tiendas online en PrestaShop y WooCommerce, y dispone de una herramienta propia para gestionar redes sociales con inteligencia artificial. Es agente digitalizador del programa Kit Digital.",
+      "dato": "Declara más de 20 años de experiencia y tiene otra sede en Medellín (Colombia).",
+      "servicios_originales": [
+        "Posicionamiento SEO",
+        "Google Ads",
+        "Diseño web",
+        "Tiendas online",
+        "Redes sociales",
+        "Kit Digital"
+      ],
+      "descripcion_ampliada": [
+        "Ofrece dos planes de SEO. El de alcance local combina hasta cuatro palabras clave geolocalizadas, perfil de empresa en Google, blog y geolocalización de imágenes. El segundo está pensado para competir a nivel nacional e incluye análisis de competencia, SEO on page avanzado, datos estructurados, estrategia de contenidos, link building e informes mensuales con videoinformes.",
+        "Cada proyecto empieza con una fase de planificación junto a un experto asignado, que después analiza el estado técnico de la web y corrige los errores antes de pasar a contenidos y enlaces. Si la web no la ha desarrollado la agencia, entrega los pasos detallados para aplicar los cambios. Se presenta con un equipo de más de 200 profesionales y desarrolla también plataformas de eLearning."
+      ]
+    }
+  ]
+}

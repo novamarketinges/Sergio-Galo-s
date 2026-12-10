@@ -1,0 +1,115 @@
+{
+  "servicio": "seo",
+  "ciudad": "Soria",
+  "consultor": "soria",
+  "fecha": "2027-01-23",
+  "intro": [
+    "Soria es la provincia con menos población de España y eso se nota en la oferta, formada por unas pocas agencias y estudios que trabajan con pymes y turismo.",
+    "Esta lista reúne agencias SEO con oficina en la provincia de Soria, con los servicios que ofrece cada una y los datos que publican en su propia web. Al final tienes los criterios que yo usaría para compararlas."
+  ],
+  "agencias": [
+    {
+      "nombre": "GESDINET",
+      "web": "https://gesdinet.com/",
+      "direccion": "C/ Sagunto 6, 3º-A · 42001 Soria",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "Diseño web",
+        "Tiendas online"
+      ],
+      "descripcion": "GESDINET es una empresa de diseño y desarrollo web con sede en Soria. Ofrece posicionamiento web SEO y marketing digital junto con diseño de páginas web, tiendas online, hosting, dominios y correo profesional. Desarrolla además aplicaciones web y móviles y cuenta con soluciones propias para citas, reservas y venta de entradas. Trabaja con empresas, profesionales y entidades de industria, comercio, turismo y hostelería de Soria y del resto de España.",
+      "dato": "En activo desde 2004",
+      "servicios_originales": [
+        "Diseño web",
+        "Posicionamiento SEO",
+        "Tiendas online",
+        "Hosting y dominios",
+        "Aplicaciones web y móviles"
+      ],
+      "descripcion_ampliada": [
+        "El posicionamiento empieza estudiando cómo buscan los usuarios los productos o servicios de cada empresa, y la arquitectura y las URLs se organizan para que cada página responda a una intención concreta. Cubre títulos, encabezados, enlazado interno, imágenes, mapas XML, datos estructurados, rendimiento y experiencia móvil. En SEO local optimiza el perfil de Google Business Profile y crea páginas por servicio y localidad, con seguimiento continuo en Search Console.",
+        "Empezó como negocio de diseño web y alojamiento y ha ido sumando aplicaciones de gestión, intranets, integraciones y automatización de procesos. Un mismo equipo se ocupa de diseño, programación, SEO, hosting, correo y mantenimiento, y plantea el posicionamiento desde el inicio de cada proyecto. Entre sus herramientas propias figuran programas para alquiler de vehículos y autocaravanas, consultas de nutrición e integración de publicaciones de Instagram en la web."
+      ]
+    },
+    {
+      "nombre": "Netytec",
+      "web": "https://netytec.com/",
+      "direccion": "Calle Venerable Carabantes, 1B · 42003 Soria",
+      "servicios": [
+        "SEO",
+        "Contenidos",
+        "Google Ads",
+        "Social Ads",
+        "Redes sociales",
+        "Diseño web"
+      ],
+      "descripcion": "Netytec es una empresa tecnológica de Soria que combina desarrollo y marketing digital. Su área de marketing incluye posicionamiento en buscadores, publicidad online e imagen en internet. También diseña webs a medida, programa software multiplataforma y aplicaciones, y desarrolla un gestor de contenidos propio para medios de comunicación digitales. Trabaja con medios, pymes y empresas en general, y actúa como proveedor del programa Kit Digital.",
+      "dato": "Más de 10 años de experiencia en tecnología",
+      "servicios_originales": [
+        "Marketing digital y SEO",
+        "Diseño web",
+        "Software a medida",
+        "Apps",
+        "Gestor de contenidos para medios"
+      ],
+      "descripcion_ampliada": [
+        "Su estrategia de marketing digital comienza por estudiar dónde está el público objetivo, qué busca y cómo se comunica, y después aplica las técnicas elegidas, analiza los resultados y corrige lo que no funciona. Además del SEO, gestiona campañas de pago por clic con seguimiento de costes, diseña la estrategia y la publicidad en redes sociales y crea campañas para medios digitales locales con los que mantiene contacto.",
+        "WITAN, su gestor de contenidos para medios, incluye páginas AMP, optimización para buscadores y un editor pensado para periodistas. En software a medida parte de un análisis de necesidades y desarrolla por módulos que pueden ampliarse con el tiempo, y en diseño web forma al cliente para manejar el sitio. Su gerente es programador de formación y asiste a encuentros de desarrollo web y marketing digital desde 2007."
+      ]
+    },
+    {
+      "nombre": "NUMANTEC",
+      "web": "https://numantec.es/",
+      "direccion": "Polígono Las Casas, calle J · Soria",
+      "servicios": [
+        "SEO",
+        "SEO técnico",
+        "Google Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Analítica web",
+        "Vídeo y fotografía"
+      ],
+      "descripcion": "NUMANTEC es una empresa soriana de diseño web ubicada en el polígono Las Casas. Diseña sitios web adaptados a todos los dispositivos y gestiona el posicionamiento SEO para mejorar la presencia online de cada negocio. Completa su oferta con marketing online, que incluye análisis de mercado y estrategias, asesoría informática especializada, servicio técnico y material audiovisual. Atiende a empresas de Soria capital y del resto de la provincia.",
+      "dato": "",
+      "servicios_originales": [
+        "Diseño web",
+        "Posicionamiento SEO",
+        "Marketing online",
+        "Asesoría informática",
+        "Material audiovisual"
+      ],
+      "descripcion_ampliada": [
+        "En marketing online estudia primero los objetivos del cliente, aplica las herramientas más adecuadas y las ajusta hasta lograr el resultado buscado. Su SEO se centra en la optimización técnica del sitio, el contenido y la calidad del diseño, y lo combina con la gestión de campañas en Google Ads, la integración de redes sociales en la web y la instalación de Google Analytics para conocer qué contenidos interesan más.",
+        "Las webs se construyen sobre gestores de contenidos y el equipo se encarga de toda la parte creativa y técnica, de modo que el cliente solo tiene que aprobar el resultado. Tras la entrega hace un seguimiento continuo de cada proyecto para valorar la satisfacción del cliente y el rendimiento técnico, y atiende con rapidez las dudas o peticiones que surjan."
+      ]
+    },
+    {
+      "nombre": "Marketing Digital Soria",
+      "web": "https://marketingdigitalsoria.com/",
+      "direccion": "Herradero, 16 · 42313 Recuerda (Soria)",
+      "servicios": [
+        "SEO",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online",
+        "Branding"
+      ],
+      "descripcion": "Marketing Digital Soria es un estudio con sede en Recuerda, en la provincia de Soria. Desarrolla páginas web y tiendas online con optimización SEO para buscadores, y se ocupa de rediseños y actualizaciones. Ofrece además diseño gráfico e impresión, fotografía, vídeo, tours virtuales 360º, gestión de redes sociales, dominios y alojamiento web. Entre sus trabajos figuran proyectos para alojamientos rurales, farmacias y pequeños comercios.",
+      "dato": "",
+      "servicios_originales": [
+        "Diseño web",
+        "SEO",
+        "Tiendas online",
+        "Diseño gráfico",
+        "Tours 360º",
+        "Redes sociales"
+      ],
+      "descripcion_ampliada": [
+        "En los desarrollos web optimiza los contenidos a partir de palabras clave y cuida la legibilidad con estructuras claras y diseños fáciles de usar. Las tiendas online incluyen carrito, pagos seguros y gestión de inventario, y en los rediseños actualiza tanto la web como los perfiles sociales para adaptarlos a las tendencias actuales y a la normativa de privacidad y protección de datos. También graba, edita y mezcla audio.",
+        "Trabaja desde 2018 con la idea de actuar como una extensión del equipo de cada cliente, con trato directo y personal. Antes de proponer nada busca entender qué hace único al negocio y qué quieren sus clientes, y con eso construye una estrategia de marketing que combina lo físico y lo digital. Colabora además con otras empresas locales."
+      ]
+    }
+  ]
+}

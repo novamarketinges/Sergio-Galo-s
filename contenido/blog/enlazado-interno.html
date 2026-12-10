@@ -1,0 +1,142 @@
+<!--
+{
+  "titulo": "Enlazado interno: cómo repartir la fuerza de tu web entre las páginas que importan",
+  "metaTitulo": "Enlazado interno en SEO, guía práctica | Sergio Galo's",
+  "descripcion": "Por qué los enlaces internos influyen en el posicionamiento, cómo elegir el texto ancla, qué son las páginas pilar y las huérfanas y un método de cuatro pasos.",
+  "extracto": "Los enlaces entre tus propias páginas le dicen a Google cuáles son importantes y de qué tratan. Cómo usarlos bien, con un método de cuatro pasos que puedes aplicar esta semana.",
+  "tema": "SEO On Page",
+  "fecha": "2026-12-25",
+  "resumen": [
+    "Google descubre las páginas siguiendo enlaces y da más importancia a las que reciben más enlaces desde otras páginas relevantes de tu web.",
+    "El texto ancla debe describir la página de destino. Un enlace que dice haz clic aquí desaprovecha esa información.",
+    "Una página pilar agrupa un tema y enlaza a las páginas de detalle, que a su vez enlazan de vuelta.",
+    "Las páginas huérfanas, sin ningún enlace interno, casi nunca posicionan. Se detectan cruzando un rastreo con el sitemap."
+  ],
+  "faq": [
+    { "p": "¿Cuántos enlaces internos debe tener una página?", "r": "No hay un número correcto. Depende de la longitud del contenido y de cuántas páginas relacionadas existan. El criterio que utilizo es que cada enlace tenga sentido para quien está leyendo. Si el enlace ayuda a seguir el tema o a dar el siguiente paso, se queda. Si está solo para sumar, sobra." },
+    { "p": "¿Los enlaces del menú cuentan igual que los del texto?", "r": "Los dos cuentan, pero aportan cosas distintas. El menú indica qué páginas son las principales de la web porque aparece en todas partes. Los enlaces dentro del texto añaden contexto, ya que están rodeados de contenido sobre el mismo tema y llevan un texto ancla más descriptivo. Una página importante debería recibir de los dos tipos." },
+    { "p": "¿Puedo usar siempre el mismo texto ancla para una página?", "r": "En los enlaces internos no pasa nada por repetir un texto ancla descriptivo. Aun así, lo natural es que varíe un poco según la frase en la que va el enlace. Lo que conviene evitar es usar el mismo texto ancla para enlazar a dos páginas diferentes, porque le das a Google una señal contradictoria." },
+    { "p": "¿Hay que poner nofollow en algún enlace interno?", "r": "Por norma general, no. El atributo nofollow en enlaces internos impide que esa señal llegue a tus propias páginas. Si no quieres que Google indexe una página, la herramienta adecuada es la directiva noindex en la propia página, no quitarle fuerza a los enlaces que apuntan a ella." }
+  ]
+}
+-->
+
+<!-- portada -->
+<svg viewBox="0 0 400 240">
+  <rect class="cv-panel" x="56" y="24" width="288" height="192" rx="14"/>
+  <line x1="200" y1="72" x2="112" y2="132" stroke="#c9d1dc" stroke-width="2"/>
+  <line x1="200" y1="72" x2="200" y2="132" stroke="#c9d1dc" stroke-width="2"/>
+  <line x1="200" y1="72" x2="288" y2="132" stroke="#c9d1dc" stroke-width="2"/>
+  <path class="cv-stroke-blue" d="M112 146 Q156 172 200 146" style="stroke-width:2"/>
+  <rect class="cv-blue" x="150" y="44" width="100" height="30" rx="15"/>
+  <text class="cv-t-white" x="200" y="63" text-anchor="middle">página pilar</text>
+  <rect class="cv-mist" x="74" y="118" width="76" height="28" rx="8"/>
+  <text class="cv-t-ink" x="112" y="136" text-anchor="middle">precios</text>
+  <rect class="cv-mist" x="162" y="118" width="76" height="28" rx="8"/>
+  <text class="cv-t-ink" x="200" y="136" text-anchor="middle">tipos</text>
+  <rect class="cv-mist" x="250" y="118" width="76" height="28" rx="8"/>
+  <text class="cv-t-ink" x="288" y="136" text-anchor="middle">cuidados</text>
+  <rect class="cv-err-bg" x="74" y="172" width="252" height="28" rx="8"/>
+  <text class="cv-t-err" x="200" y="190" text-anchor="middle">página huérfana · 0 enlaces</text>
+</svg>
+
+<!-- contenido -->
+<p>Cuando se habla de enlaces en SEO casi todo el mundo piensa en conseguir que otras webs te enlacen. Los enlaces que van de una página a otra dentro de tu propia web reciben mucha menos atención y, sin embargo, son los únicos que controlas por completo. Puedes decidir desde dónde salen, a dónde van y con qué palabras.</p>
+
+<p>En muchas webs de pequeñas empresas el enlazado interno se limita al menú y al pie de página. El resultado es que las páginas más rentables reciben la misma atención que el aviso legal. Corregirlo no cuesta dinero y suele ser de las primeras cosas que propongo.</p>
+
+<h2>Por qué importa el enlazado interno</h2>
+
+<p>Los enlaces internos cumplen cuatro funciones a la vez.</p>
+
+<ul>
+  <li><strong>Permiten que Google encuentre tus páginas.</strong> El rastreador llega a una página, sigue los enlaces que contiene y así descubre las demás. Una página a la que no apunta ningún enlace depende solo del sitemap para ser encontrada.</li>
+  <li><strong>Indican qué páginas son importantes.</strong> Una página enlazada desde la portada, el menú y varios artículos recibe más peso que otra a la que solo se llega desde una entrada antigua del blog.</li>
+  <li><strong>Dan contexto.</strong> El texto del enlace y el contenido que lo rodea ayudan a Google a entender de qué trata la página de destino.</li>
+  <li><strong>Guían al usuario.</strong> Un buen enlace lleva a la persona al siguiente paso lógico, que muchas veces es la página donde puede pedir presupuesto o comprar.</li>
+</ul>
+
+<p>Las tres primeras afectan al posicionamiento. La cuarta afecta a las ventas, que es el motivo por el que tienes la web.</p>
+
+<h2>Los tipos de enlaces internos</h2>
+
+<table>
+  <thead>
+    <tr><th>Tipo</th><th>Para qué sirve</th><th>A tener en cuenta</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Menú principal</td><td>Marca las páginas principales de la web</td><td>Si metes cuarenta páginas, ninguna destaca</td></tr>
+    <tr><td>Migas de pan</td><td>Muestran la jerarquía y enlazan a la categoría superior</td><td>Muy útiles en tiendas y webs con varios niveles</td></tr>
+    <tr><td>Enlaces en el texto</td><td>Aportan contexto y un texto ancla descriptivo</td><td>Son los que más se descuidan</td></tr>
+    <tr><td>Bloques de relacionados</td><td>Conectan artículos o productos del mismo tema</td><td>Revisa que de verdad estén relacionados</td></tr>
+    <tr><td>Pie de página</td><td>Acceso a páginas legales y de contacto</td><td>No es el sitio para una lista de palabras clave</td></tr>
+  </tbody>
+</table>
+
+<p>El menú y el pie se configuran una vez. Los enlaces dentro del texto hay que ponerlos a mano y por eso faltan en casi todas las webs.</p>
+
+<h2>El texto ancla</h2>
+
+<p>El texto ancla es la parte visible y clicable de un enlace. Google lo utiliza como pista sobre el contenido de la página a la que apunta, así que conviene que la describa.</p>
+
+<p>Compara estas dos frases. "Para ver nuestros precios haz clic aquí" y "Consulta los precios de los implantes dentales". En la primera el enlace no dice nada. En la segunda, tanto el usuario como Google saben qué hay al otro lado antes de entrar.</p>
+
+<p>Algunas pautas que sigo.</p>
+
+<ul>
+  <li>El ancla describe el destino con las palabras que usaría un cliente.</li>
+  <li>Va integrada en una frase que se lee con naturalidad. Si para meter el enlace tienes que retorcer la frase, busca otro sitio.</li>
+  <li>No hace falta que sea siempre idéntica. Variaciones como "implantes dentales", "tratamiento con implantes" o "cuánto cuesta un implante" son normales y útiles.</li>
+  <li>Dos páginas distintas no deberían recibir el mismo texto ancla. Si enlazas "implantes dentales" unas veces al servicio y otras a un artículo, le dices a Google que las dos tratan de lo mismo.</li>
+  <li>Cuando el enlace es una imagen, el texto alternativo de la imagen hace el papel de ancla.</li>
+</ul>
+
+<h2>Páginas pilar</h2>
+
+<p>Una página pilar, que también verás llamada página hub, es la página principal de un tema. Lo presenta de forma completa y enlaza a otras páginas que desarrollan cada parte con detalle. Esas páginas de detalle enlazan de vuelta a la pilar.</p>
+
+<p>Pongamos una clínica dental. La página del servicio de implantes sería la pilar. A su alrededor habría páginas o artículos sobre los tipos de implante, el precio, el postoperatorio y las alternativas. Cada uno enlaza al servicio con un ancla descriptiva y el servicio enlaza a todos.</p>
+
+<p>Esta estructura tiene dos ventajas. Google ve un grupo de páginas conectadas sobre el mismo asunto, lo que refuerza a la principal. Y el usuario que llega por una duda concreta encuentra con un clic la página donde puede pedir cita.</p>
+
+<blockquote>Cada artículo del blog debería enlazar al menos a una página de servicio o de categoría. Si no hay ninguna con la que tenga relación, pregúntate para qué se escribió.</blockquote>
+
+<h2>Páginas huérfanas y páginas enterradas</h2>
+
+<p>Una página huérfana existe, pero ninguna otra página de la web la enlaza. Suele ocurrir con páginas creadas para una campaña, con servicios que se sacaron del menú en un rediseño o con artículos antiguos que han desaparecido del listado del blog.</p>
+
+<p>Para encontrarlas, lanza un rastreador como Screaming Frog sobre tu dominio y compara las URLs que encuentra con las que aparecen en el sitemap o en Search Console. Las que están en el sitemap y no salen en el rastreo son huérfanas, porque el rastreador solo llega a donde llegan los enlaces.</p>
+
+<p>Las páginas enterradas son un caso menos extremo. Reciben algún enlace, pero hacen falta cinco o seis clics desde la portada para llegar. Si esa página es importante para el negocio, conviene acercarla enlazándola desde páginas que estén más arriba.</p>
+
+<h2>Un método sencillo en cuatro pasos</h2>
+
+<ol>
+  <li><strong>Elige tus páginas prioritarias.</strong> Entre cinco y diez. Las que traen clientes o las que quieres que los traigan. Servicios, categorías principales y algún contenido que funcione muy bien.</li>
+  <li><strong>Mira cuántos enlaces internos reciben.</strong> El informe de enlaces de Search Console tiene un apartado de enlaces internos con las páginas más enlazadas. Si tus páginas prioritarias no están entre las primeras y sí lo están la política de privacidad o una etiqueta del blog, ya tienes el diagnóstico.</li>
+  <li><strong>Busca desde dónde enlazarlas.</strong> Escribe en Google <code>site:tudominio.es "implantes"</code>, cambiando el dominio y la palabra por los tuyos. Verás las páginas de tu web que mencionan ese tema. Las que lo mencionan sin enlazar a la página prioritaria son tus oportunidades.</li>
+  <li><strong>Añade los enlaces.</strong> Entra en cada una, localiza la frase y enlaza con un ancla descriptiva. Empieza por las páginas con más visitas, que son las que más peso transmiten.</li>
+</ol>
+
+<p>A partir de ahí, conviértelo en costumbre. Cada vez que publiques una página nueva, añade enlaces desde ella hacia las que ya existen y vuelve a dos o tres páginas antiguas para enlazar a la nueva.</p>
+
+<div class="callout callout-ok">
+  <span class="callout-title">Una tarde bien invertida</span>
+  Para una web pequeña, los cuatro pasos caben en una tarde. No necesitas herramientas de pago ni tocar el diseño.
+</div>
+
+<h2>Errores habituales</h2>
+
+<ul>
+  <li><strong>Enlaces internos que apuntan a redirecciones o a páginas que ya no existen.</strong> Se corrigen cambiando el enlace por la URL final.</li>
+  <li><strong>Enlaces que no son enlaces.</strong> Botones que funcionan con JavaScript y no tienen una etiqueta <code>a</code> con su atributo <code>href</code>. El usuario puede pulsarlos, pero Google puede no seguirlos.</li>
+  <li><strong>Enlazar todo con todo.</strong> Un bloque con cincuenta enlaces al final de cada página no ayuda a nadie. Si todo es importante, nada lo es.</li>
+  <li><strong>Olvidar los enlaces hacia las páginas de negocio.</strong> Blogs con cientos de artículos que se enlazan entre ellos y nunca al servicio.</li>
+</ul>
+
+<div class="callout callout-warn">
+  <span class="callout-title">Cuidado con los plugins automáticos</span>
+  Hay herramientas que convierten en enlace cada aparición de una palabra. Suelen generar decenas de enlaces idénticos sin contexto. Prefiero pocos enlaces puestos a mano.
+</div>
+
+<p>El enlazado interno es uno de los bloques que reviso en cualquier <a href="/blog/auditoria-seo-paso-a-paso/">auditoría SEO</a> y una parte central del trabajo de <a href="/consultor-seo-on-page/">SEO On Page</a>. Si tienes una web con años de contenido acumulado, es muy probable que haya páginas valiosas a las que simplemente no llega ningún enlace.</p>

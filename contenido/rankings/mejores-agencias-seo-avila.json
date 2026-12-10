@@ -1,0 +1,124 @@
+{
+  "servicio": "seo",
+  "ciudad": "Ávila",
+  "consultor": "avila",
+  "fecha": "2027-01-20",
+  "intro": [
+    "Ávila tiene una oferta corta de agencias, centrada en la capital, que trabajan con turismo, hostelería y pequeñas empresas de la provincia.",
+    "Esta lista reúne agencias SEO con oficina en la provincia de Ávila, con los servicios que ofrece cada una y los datos que publican en su propia web. Al final tienes los criterios que yo usaría para compararlas."
+  ],
+  "agencias": [
+    {
+      "nombre": "Ziddea",
+      "web": "https://ziddea.com/",
+      "direccion": "C. Martín Carramolino, 10, 2º Izquierda · 05001 Ávila",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Auditoría SEO",
+        "GEO e IA",
+        "Diseño web",
+        "Tiendas online"
+      ],
+      "descripcion": "Estudio de diseño web situado en el centro de Ávila que crea páginas web y tiendas online desde 2003. Ofrece un servicio de SEO y Google My Business con auditoría SEO y alta del perfil de empresa, y entrega sus webs con una base técnica de SEO. También desarrolla programación a medida, aplicaciones móviles y productos propios como un sistema de reservas y una carta digital. Trabaja con hostelería, alojamientos, clubes deportivos, explotaciones ganaderas y ayuntamientos.",
+      "dato": "Crea páginas web desde 2003.",
+      "servicios_originales": [
+        "SEO y Google My Business",
+        "Auditoría SEO",
+        "Páginas web",
+        "Tiendas online",
+        "Programación a medida",
+        "Alojamiento web y dominios"
+      ],
+      "descripcion_ampliada": [
+        "La auditoría SEO revisa hasta diez páginas de la web y aplica directamente las correcciones en títulos, descripciones, encabezados, contenidos duplicados o que compiten entre sí, peso de las imágenes, velocidad, errores de indexación y datos estructurados. En el perfil de empresa de Google verifica la propiedad, resuelve fichas duplicadas o bloqueadas y completa descripción, categorías, fotos, servicios y catálogo. Las webs se publican preparadas para buscadores con IA, con archivo llms.txt.",
+        "Antes de empezar entrega un calendario con las fases del proyecto, y el cliente sigue los avances en un entorno de pruebas donde puede opinar en cada etapa. Diseño, programación y servidores los lleva el mismo equipo, sin intermediarios, y aloja las webs en servidores dedicados en la Unión Europea con copias diarias. Al terminar enseña al cliente a gestionar textos, fotos y productos, y atiende proyectos en ciudades como Salamanca, Segovia o Madrid."
+      ]
+    },
+    {
+      "nombre": "Mac-Mahon",
+      "web": "https://macmahon.com/",
+      "direccion": "Arenas de San Pedro",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "GEO e IA",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online",
+        "Reputación online",
+        "Branding"
+      ],
+      "descripcion": "Agencia de marketing digital y diseño web que trabaja desde Arenas de San Pedro y Madrid. Ofrece un servicio de SEO y GEO para mejorar la visibilidad en Google y en los nuevos entornos de búsqueda. Completa su catálogo con diseño web, tiendas online, desarrollo de aplicaciones, diseño gráfico, branding, hosting, dominios y mantenimiento. Trabaja con autónomos, pequeños negocios y empresas de distintos sectores, entre ellos turismo, salud, farmacia y administraciones locales.",
+      "dato": "Declara más de 30 años de experiencia.",
+      "servicios_originales": [
+        "SEO y GEO",
+        "Diseño web",
+        "Tiendas online",
+        "Marketing digital",
+        "Diseño gráfico y branding",
+        "Desarrollo de aplicaciones"
+      ],
+      "descripcion_ampliada": [
+        "En SEO revisa la estructura, la indexación, el rendimiento, los enlaces y los contenidos de la web para que los buscadores la entiendan. El SEO local cuida que servicios, ubicación y datos de contacto sean claros y coherentes, y el trabajo de GEO organiza información útil, verificable y bien estructurada para los sistemas de búsqueda con IA. También analiza la reputación online del negocio y no garantiza primeros puestos.",
+        "Su recorrido comenzó en el diseño gráfico y ha ido incorporando el desarrollo web a medida que cambiaba la tecnología. Los servicios pueden contratarse por separado, y lo habitual es empezar revisando la web existente antes de plantear una nueva. En marketing digital une publicidad, redes sociales y comunicación con objetivo comercial, y entre sus proyectos figura una web con aplicación para una mancomunidad."
+      ]
+    },
+    {
+      "nombre": "Vicu Studio",
+      "web": "https://vicustudio.com/",
+      "direccion": "Ávila",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Diseño web",
+        "Tiendas online"
+      ],
+      "descripcion": "Proyecto profesional de Víctor Martín, diseñador web y especialista en SEO que trabaja desde Ávila para toda España. Ofrece posicionamiento SEO y SEO local como servicios propios, además de diseño web, landing pages, tiendas online y mantenimiento. Las webs que entrega incluyen SEO técnico de base. Se orienta a negocios locales, autónomos y empresas, con un trato directo y sin intermediarios, y cuenta con más de 13 años haciendo páginas web.",
+      "dato": "Más de 13 años de experiencia en desarrollo web.",
+      "servicios_originales": [
+        "Posicionamiento SEO",
+        "SEO local",
+        "Diseño web",
+        "Landing pages",
+        "Tiendas online",
+        "Mantenimiento web"
+      ],
+      "descripcion_ampliada": [
+        "Para empezar realiza una auditoría que revisa velocidad, rastreo, indexación, errores y redirecciones, palabras clave, competidores, enlaces entrantes y rendimiento de cada página, y que termina en una hoja de ruta con prioridades y plazos. Los planes mensuales suman optimización técnica continua, estrategia de palabras clave y contenidos, enlaces de calidad y un informe con rankings, tráfico, acciones realizadas y plan para el mes siguiente.",
+        "Cada web pasa por cuatro fases, descubrimiento, diseño, desarrollo y lanzamiento, y la primera incluye el estudio del negocio, la competencia y lo que buscan sus clientes. Tras la publicación mide resultados y sigue mejorando el sitio. Programa con código limpio y sin plugins innecesarios, monta tiendas en WooCommerce con pasarela de pago y, si el cliente quiere editar sus contenidos, entrega la web en WordPress con una sesión de formación."
+      ]
+    },
+    {
+      "nombre": "JFP.dev",
+      "web": "https://jfpdevelop.com/",
+      "direccion": "Ávila",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Auditoría SEO",
+        "GEO e IA",
+        "Diseño web",
+        "Tiendas online"
+      ],
+      "descripcion": "Desarrollador y programador web freelance con base en Ávila que trabaja en remoto para toda España. Su servicio de SEO se centra en auditorías técnicas, Core Web Vitals, arquitectura web y SEO local. Desarrolla proyectos con React, Next.js, WordPress, WooCommerce y PrestaShop, realiza migraciones y mantenimiento, e integra soluciones de inteligencia artificial como chatbots. Trabaja con comercios, autónomos y empresas, y tiene páginas dedicadas a hostelería, alojamientos rurales, inmobiliarias y despachos profesionales.",
+      "dato": "Indica 5 años de experiencia y más de 50 proyectos entregados.",
+      "servicios_originales": [
+        "Auditoría SEO técnica",
+        "SEO local",
+        "Desarrollo web",
+        "WordPress y WooCommerce",
+        "PrestaShop",
+        "Integraciones con IA"
+      ],
+      "descripcion_ampliada": [
+        "Divide el SEO en cuatro pasos, que son la auditoría de la web y de Search Console, un plan de mejoras ordenadas por impacto y esfuerzo, la implementación y la medición de posiciones, tráfico y conversiones. Los cambios los aplica él mismo en el CMS o los documenta para el equipo del cliente. Además trabaja el SEO de tiendas PrestaShop, las migraciones con redirecciones 301 y la visibilidad en ChatGPT, Gemini, Perplexity y AI Overviews.",
+        "Cada encargo se cierra con un presupuesto por escrito que fija alcance y plazos, y el cliente sigue el desarrollo en un entorno de pruebas. Trata directamente con quien diseña, programa y publica el sitio, sin comerciales. Monta tiendas WooCommerce con Redsys y Bizum, crea módulos a medida para PrestaShop y ha realizado migraciones a PrestaShop 9. En inteligencia artificial parte de un caso de uso concreto y cuida el cumplimiento del RGPD."
+      ]
+    }
+  ]
+}

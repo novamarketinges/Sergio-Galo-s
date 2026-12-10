@@ -1,0 +1,147 @@
+{
+  "servicio": "seo",
+  "ciudad": "Burgos",
+  "consultor": "burgos",
+  "fecha": "2027-01-03",
+  "intro": [
+    "En Burgos la oferta se concentra en la capital, con presencia también en Aranda de Duero y Miranda de Ebro, y un tejido de clientes muy industrial.",
+    "Esta lista reúne agencias SEO con oficina en la provincia de Burgos, con los servicios que ofrece cada una y los datos que publican en su propia web. Al final tienes los criterios que yo usaría para compararlas."
+  ],
+  "agencias": [
+    {
+      "nombre": "Agencia SEO en Burgos",
+      "web": "https://agenciaseoenburgos.com/",
+      "direccion": "Avenida de la Constitución Española 22, 4C · 09007 Burgos",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Auditoría SEO",
+        "Link building",
+        "Contenidos",
+        "GEO e IA",
+        "Diseño web"
+      ],
+      "descripcion": "Agencia de Burgos centrada en el posicionamiento web, con una estrategia SEO que abarca SEO local, SEO técnico, auditoría, consultoría y estrategia de contenidos. Añade diseño web, posicionamiento GEO para buscadores con inteligencia artificial y desarrollo de software y aplicaciones a medida. Se dirige a pymes, autónomos y empresas de sectores como clínicas, despachos de abogados, reformas, hostelería, gimnasios, industria e inmobiliarias. También atiende en remoto a clientes de toda España.",
+      "dato": "Cada estrategia la diseña y ejecuta el consultor Óscar Aguado, sin subcontratas.",
+      "servicios_originales": [
+        "Posicionamiento web",
+        "SEO local",
+        "Auditoría y consultoría SEO",
+        "SEO técnico",
+        "Diseño web",
+        "Posicionamiento GEO"
+      ],
+      "descripcion_ampliada": [
+        "Una auditoría gratuita con análisis de los tres competidores principales abre cada proyecto y se entrega en 48 horas con cinco acciones prioritarias. A partir de ahí define una estrategia con prioridades, plazos y KPIs, ejecuta la optimización técnica, los contenidos y el link building y envía un informe mensual con posiciones, tráfico orgánico, leads y evolución de la competencia.",
+        "El consultor que dirige la agencia es ingeniero informático por la Universidad de Burgos y combina el SEO con el desarrollo de software y de apps para iOS y Android. En GEO trabaja la visibilidad en ChatGPT, Gemini, Perplexity y el modo IA de Google. No exige permanencia y tiene páginas específicas para Miranda de Ebro, Aranda de Duero, Lerma, Palencia, Soria y Logroño."
+      ]
+    },
+    {
+      "nombre": "Volantis",
+      "web": "https://somosvolantis.com/",
+      "direccion": "Avenida Reyes Católicos 44, Of. 7 · 09005 Burgos",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Diseño web",
+        "Vídeo y fotografía",
+        "Branding"
+      ],
+      "descripcion": "Agencia de marketing digital con oficina en Burgos que reúne varias disciplinas en un mismo equipo. Ofrece posicionamiento SEO como servicio propio, con una línea de diseño web y SEO local pensada para negocios de la ciudad. Completa su catálogo con desarrollo web, estrategia digital, diseño de marca, producción audiovisual, 3D inmersivo y mantenimiento web. Trabaja con empresas y despachos profesionales de Burgos y da cobertura al resto de España.",
+      "dato": "La razón social que figura en su web es Volantis Creative SL.",
+      "servicios_originales": [
+        "Posicionamiento SEO",
+        "Desarrollo web",
+        "Estrategia digital",
+        "Diseño de marca",
+        "Audiovisual",
+        "Mantenimiento web"
+      ],
+      "descripcion_ampliada": [
+        "Su SEO avanza por fases, desde la auditoría y el estudio de palabras clave hasta la base técnica, el contenido y la autoridad, con una medición cada mes. La revisión técnica abarca Core Web Vitals, datos estructurados, indexabilidad, sitemap, redirecciones, canónicas y robots. En SEO local optimiza la ficha de Google Business, gestiona reseñas y crea páginas por ciudad, y sigue tareas y posiciones en una plataforma propia llamada SEO Hub.",
+        "Se define como un estudio pequeño de estrategia digital de marca, con perfiles de estrategia, dirección, diseño, desarrollo, área legal e interiorismo. El cliente habla directamente con quienes diseñan, programan y posicionan su proyecto. Programa las webs con código a medida, sin WordPress ni plantillas, deja el código, el dominio y los archivos en manos del cliente y no garantiza primeras posiciones en Google."
+      ]
+    },
+    {
+      "nombre": "Innovanity",
+      "web": "https://innovanity.com/",
+      "direccion": "Calle Venerables, 2 - 4 bajo · 09003 Burgos",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "Contenidos",
+        "Diseño web",
+        "Tiendas online",
+        "Analítica web",
+        "Branding"
+      ],
+      "descripcion": "Empresa con sede en el centro de Burgos dedicada al diseño y desarrollo web, las tiendas online y el posicionamiento SEO local. Acompaña sus proyectos con soporte, mantenimiento y gestión online de las webs que construye. Trabaja con negocios locales, comercios y empresas de logística, industria y hostelería, además de servicios profesionales, colegios, fundaciones y asociaciones. Presta servicio a empresas desde 2010 y participa en el programa Kit Digital.",
+      "dato": "Agente digitalizador del Kit Digital desde 2022.",
+      "servicios_originales": [
+        "SEO local",
+        "Diseño y desarrollo web",
+        "Tiendas online",
+        "Soporte y mantenimiento web"
+      ],
+      "descripcion_ampliada": [
+        "Aplica el SEO desde el propio diseño de la web, con una estructura optimizada, redacción de textos y optimización de imágenes, y en las tiendas online lo combina con acciones de comunicación y publicidad. Para ganar relevancia trabaja la obtención de enlaces entrantes de calidad y hace un seguimiento regular de la analítica, con recomendaciones para aumentar el tráfico.",
+        "Más allá de las webs, presta servicios de diseño gráfico, comunicación empresarial y fotografía 360º, y en comercio electrónico ofrece asesoramiento además del desarrollo. Comparte espacio con LAB Jamada y mantiene proyectos propios como el directorio burgos.capital, LaSuperAgenda.com o CatedraldeBurgos.info. También es partner de EscenaOnline, una plataforma de venta de entradas para eventos."
+      ]
+    },
+    {
+      "nombre": "MakeaWeb",
+      "web": "https://makeaweb.es/",
+      "direccion": "C. Belorado, 7 · 09004 Burgos",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Auditoría SEO",
+        "Google Ads",
+        "Social Ads",
+        "Diseño web",
+        "Tiendas online"
+      ],
+      "descripcion": "Estudio de Burgos que ofrece diseño web, posicionamiento SEO local, tiendas online y marketing digital para pymes y comercios. Su servicio de SEO se centra en la visibilidad local y en Google Maps, e incluye SEO on page en los proyectos web. También gestiona campañas en Google Ads y Meta Ads orientadas a la captación de contactos. Trabaja con empresas y comercios locales de Burgos y con clientes del resto de España.",
+      "dato": "En su política de privacidad figura como MakeaWeb Soluciones Digitales.",
+      "servicios_originales": [
+        "SEO local",
+        "Diseño web",
+        "Tiendas online",
+        "Google Ads y Meta Ads",
+        "Optimización de Google Maps"
+      ],
+      "descripcion_ampliada": [
+        "Su SEO local empieza por un estudio de palabras clave con Ahrefs, Semrush y Search Console, sigue con una auditoría técnica on page y de Core Web Vitals y continúa con la optimización de Google Maps y la autoridad local. En la ficha de Google Business Profile se ocupa de categorías, catálogo de servicios, publicaciones, fotos geolocalizadas y respuesta a reseñas, y busca enlaces en medios, directorios y asociaciones de Burgos.",
+        "Cada mes envía un informe ejecutivo con posiciones, visitas, llamadas y solicitudes de presupuesto, y según el plan publica artículos y páginas satélite para búsquedas de Burgos y su provincia. El cliente trata directamente con el desarrollador y el consultor SEO, sin comerciales, y puede reunirse con ellos en su propio negocio. Las tiendas online se montan en WooCommerce o Shopify."
+      ]
+    },
+    {
+      "nombre": "Codexa",
+      "web": "https://codexawebs.com/",
+      "direccion": "Burgos",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "Contenidos",
+        "Google Ads",
+        "Redes sociales",
+        "Diseño web"
+      ],
+      "descripcion": "Estudio digital independiente de Burgos que combina diseño web, gestión de redes sociales, automatización con inteligencia artificial y SEO local. Su trabajo de posicionamiento se orienta a negocios de proximidad e incluye la optimización del perfil de Google Business. Entre sus proyectos publicados hay comercios, restaurantes, centros de estética, talleres y una escuela infantil. Se dirige sobre todo a pequeños negocios y empresas de servicios de la ciudad.",
+      "dato": "",
+      "servicios_originales": [
+        "SEO local",
+        "Diseño web",
+        "Gestión de redes sociales",
+        "Automatización con IA"
+      ],
+      "descripcion_ampliada": [
+        "El trabajo de SEO local se reparte entre la optimización del perfil de Google Business, la arquitectura y los contenidos locales de la web y el seguimiento de la visibilidad y las conversiones. Antes de proponer nada se interesa por el negocio y sus objetivos, y presenta una propuesta personalizada sin compromiso. Las campañas de Google Ads se ofrecen como un servicio aparte.",
+        "En redes sociales se centra sobre todo en Instagram y TikTok, con estrategia, creación de contenido y gestión de perfiles. Sus automatizaciones con inteligencia artificial sirven para reducir tareas repetitivas, ordenar consultas y mejorar el seguimiento de los contactos comerciales. Las webs corporativas, tiendas online y landing pages que diseña se adaptan al móvil y cuidan la estructura y la velocidad."
+      ]
+    }
+  ]
+}

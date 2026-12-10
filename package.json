@@ -4,6 +4,10 @@
   "private": true,
   "description": "Web estática de sergiogalos.es con función serverless de contacto por SMTP (Vercel)",
   "engines": { "node": ">=18" },
+  "scripts": {
+    "blog": "node scripts/build-blog.js",
+    "maps": "node scripts/google-maps.js"
+  },
   "dependencies": {
     "nodemailer": "^6.9.16"
   }

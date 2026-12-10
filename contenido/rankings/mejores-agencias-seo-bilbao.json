@@ -1,0 +1,191 @@
+{
+  "servicio": "seo",
+  "ciudad": "Bilbao",
+  "consultor": "vizcaya",
+  "fecha": "2026-12-10",
+  "intro": [
+    "Bilbao es el mayor núcleo de agencias del País Vasco, con equipos que trabajan tanto para pymes como para empresas industriales y de servicios de toda Vizcaya.",
+    "Esta lista reúne agencias SEO con oficina en Bilbao, con los servicios que ofrece cada una y los datos que publican en su propia web. Al final tienes los criterios que yo usaría para compararlas."
+  ],
+  "agencias": [
+    {
+      "nombre": "Aupa Digital",
+      "web": "https://aupa.digital/",
+      "direccion": "Plaza Venezuela, 1, 5º dcha, Dpto. 1 · 48001 Bilbao",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "Auditoría SEO",
+        "SEO para ecommerce",
+        "SEO internacional",
+        "Link building",
+        "GEO e IA",
+        "Google Ads",
+        "Redes sociales",
+        "Diseño web"
+      ],
+      "descripcion": "Aupa Digital es una agencia de Bilbao especializada en SEO. Posiciona webs en Google, en Google Maps y en las respuestas de los asistentes de inteligencia artificial. Su catálogo reúne nueve servicios, entre ellos auditoría SEO, SEO local, contenidos, link building, SEO para ecommerce, SEO internacional, migraciones y SEO en YouTube. Trabaja con negocios locales, tiendas online y empresas que quieren captar clientes desde los buscadores.",
+      "dato": "",
+      "servicios_originales": [
+        "Auditoría SEO",
+        "SEO local",
+        "SEO para IA",
+        "Link building",
+        "SEO para ecommerce",
+        "Migraciones SEO"
+      ],
+      "descripcion_ampliada": [
+        "Roberto Flores, fundador y director, trabajó como consultor SEO con marca propia antes de crear la agencia y ha impartido formación en cursos de SEO y en un máster de marketing digital. Le acompaña Mikel Cid, consultor centrado en contenidos y SEO local con experiencia previa en medios digitales. Cada proyecto lo lleva una misma persona de principio a fin, sin comerciales que pasen la cuenta de unas manos a otras.",
+        "En sus inicios ofrecía también Google Ads, redes sociales y diseño web, pero decidió concentrarse solo en el SEO y deriva esas necesidades a especialistas externos. Tras una primera reunión prepara una propuesta a medida, sin paquetes cerrados. Cada mes combina mejoras técnicas, contenidos y enlaces, y entrega un informe sin tecnicismos sobre posiciones, tráfico y contactos. No exige permanencia, aunque recomienda un mínimo de seis meses."
+      ]
+    },
+    {
+      "nombre": "Seobide",
+      "web": "https://seobide.com/",
+      "direccion": "Avenida del Ferrocarril 2, Departamento 7 · 48013 Bilbao",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "SEO internacional",
+        "Link building",
+        "Contenidos",
+        "Google Ads",
+        "Diseño web",
+        "Tiendas online",
+        "Analítica web",
+        "CRO",
+        "Email marketing",
+        "Reputación online"
+      ],
+      "descripcion": "Seobide es una agencia de marketing digital con un área de SEO amplia. Ofrece auditoría y consultoría SEO, SEO técnico, link building, SEO local e internacional, marketing de contenidos, reputación online y posicionamiento de aplicaciones móviles. Combina este trabajo con campañas de Google Ads, email marketing y desarrollo web. Tiene propuestas específicas para tiendas online, pymes, emprendedores y startups.",
+      "dato": "Oficinas en Bilbao y en Abadiño",
+      "servicios_originales": [
+        "Posicionamiento SEO",
+        "SEO local e internacional",
+        "Link building",
+        "ASO",
+        "Google Ads",
+        "Email marketing"
+      ],
+      "descripcion_ampliada": [
+        "Nació en 2015 como agencia SEO de la mano de David Villarrubia, hoy Head Manager, y con el tiempo amplió su actividad al marketing digital. Alex Villarrubia ejerce como CEO y consultor SEO. El equipo reúne perfiles de SEO manager, análisis, consultoría, programación SEO, gestión de proyectos y desarrollo web, y en cada cuenta trabajan varias personas coordinadas por un interlocutor único.",
+        "El método se organiza en cinco pasos, que van del diagnóstico de la web, las campañas, el embudo y los datos a la elección de canales prioritarios, la activación de campañas, la optimización continua con CRO y analítica y el seguimiento de KPIs. Cada cliente dispone de una hoja de ruta de tareas y de un panel SEO con la evolución en tiempo real. Tiene servicios específicos de SEO para WordPress, PrestaShop y Shopify."
+      ]
+    },
+    {
+      "nombre": "Sembi",
+      "web": "https://sembi.es/",
+      "direccion": "Calle Cardenal Gardoki 9, 2º Dcha · 48008 Bilbao",
+      "servicios": [
+        "SEO",
+        "Link building",
+        "Contenidos",
+        "Google Ads",
+        "Social Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Analítica web",
+        "Branding"
+      ],
+      "descripcion": "Sembi es una agencia de marketing digital con oficina en Bilbao. Su servicio de SEO cubre el trabajo on page, con optimizaciones técnicas y de contenido, y el off page. También gestiona campañas de pago, diseño web, diseño gráfico, redacción de contenidos para blog y web y redes sociales. Actúa como agente digitalizador y se orienta a empresas que buscan más visibilidad y solicitudes de presupuesto.",
+      "dato": "Oficinas en Bilbao y en Colmenar Viejo (Madrid)",
+      "servicios_originales": [
+        "SEO",
+        "Paid",
+        "Diseño web",
+        "Diseño gráfico",
+        "Contenidos",
+        "Redes sociales"
+      ],
+      "descripcion_ampliada": [
+        "El SEO on page arranca con una auditoría inicial, un estudio de palabras clave y un análisis de la competencia, y sigue con la creación y optimización de contenidos, etiquetas meta, arquitectura, encabezados, URLs y landing pages. Una línea de SEO estratégico añade benchmarking, objetivos medidos por KPIs y la configuración de Google Analytics, Tag Manager y Search Console, con un panel interactivo en Looker Studio para seguir los datos.",
+        "Para el trabajo diario utiliza herramientas como Semrush, Ahrefs, Screaming Frog y Seolyze. Cada proyecto parte de un análisis previo de la situación y los objetivos del cliente y se revisa a partir de los resultados de cada acción. En publicidad gestiona Google Ads, Meta Ads y LinkedIn Ads, y muestra distintivos de Google Partner Premier y de certificación de Meta. Las redes que gestiona incluyen Instagram, Facebook, X, YouTube y LinkedIn."
+      ]
+    },
+    {
+      "nombre": "Bilbolink",
+      "web": "https://bilbolink.com/",
+      "direccion": "Iparraguirre Kalea, 60, entreplanta · 48010 Bilbao",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "GEO e IA",
+        "Google Ads",
+        "Diseño web",
+        "Tiendas online",
+        "Reputación online"
+      ],
+      "descripcion": "Bilbolink es una agencia de diseño web y SEO con oficina física en el barrio de Indautxu, en Bilbao. Cada proyecto web incluye una base de SEO y la agencia ofrece además servicios específicos de posicionamiento en buscadores y en inteligencia artificial. Diseña landing pages, webs corporativas y tiendas online con un enfoque orientado a la captación de contactos. Trabaja con empresas y autónomos de Bilbao y Bizkaia.",
+      "dato": "",
+      "servicios_originales": [
+        "Diseño web",
+        "SEO",
+        "GEO",
+        "Tiendas online",
+        "Landing pages"
+      ],
+      "descripcion_ampliada": [
+        "Jorge Menoyo, fundador y consultor SEO asignado a cada cuenta, decide la estrategia, revisa los cambios antes de aplicarlos y acude a las reuniones de seguimiento. Los proyectos web pasan por tres etapas, análisis, diseño y base SEO, que se trabajan en la oficina o por videollamada. Las webs se construyen en WordPress y las tiendas en WooCommerce, y el cliente recibe formación para editar textos, fotos y productos por su cuenta.",
+        "Los planes de posicionamiento se dividen en SEO local, nacional o internacional y multilocalidad, este último pensado para negocios con varios centros. Incluyen estructura técnica, investigación de palabras clave con datos de Google Ads y Search Console, contenidos, enlaces desde webs del sector y de la zona, trabajo con la ficha de Google y reputación online. Cada mes se mide, se analiza y se ajusta, con un informe escrito y sin permanencia."
+      ]
+    },
+    {
+      "nombre": "Irudigital",
+      "web": "https://www.irudigital.com/",
+      "direccion": "Ledesma Musikariaren Kalea, 10 Bis, 4º Dpto 5 · 48001 Bilbao",
+      "servicios": [
+        "SEO",
+        "Contenidos",
+        "GEO e IA",
+        "Google Ads",
+        "Redes sociales",
+        "Analítica web",
+        "Amazon y marketplaces"
+      ],
+      "descripcion": "Irudigital es una agencia de marketing digital e inteligencia artificial situada en Bilbao. Capta clientes para sus cuentas mediante SEO, Google Ads y redes sociales, y automatiza procesos con inteligencia artificial. También crea proyectos web, diseña estrategias, analiza resultados y forma a los equipos de sus clientes. Se dirige a empresas y comercios que quieren aumentar sus ventas.",
+      "dato": "Gestiona perfiles de marcas desde 2009",
+      "servicios_originales": [
+        "SEO",
+        "Google Ads",
+        "Redes sociales",
+        "Proyectos web",
+        "Automatización con IA",
+        "Formación"
+      ],
+      "descripcion_ampliada": [
+        "Aplica una metodología de ventas en seis fases que cubre todo el recorrido del cliente. Empieza con un diagnóstico de la web, las campañas, las redes, el CRM y el equipo comercial, sigue con la mejora de la captación mediante SEO y publicidad, la cualificación de leads y la formación de vendedores, y termina con una revisión mensual conjunta de KPIs de marketing y ventas y con estrategias de fidelización.",
+        "Dentro del SEO genera contenidos optimizados con apoyo de inteligencia artificial, ayuda a conseguir enlaces y ofrece optimización GEO para buscadores con IA. La publicidad abarca Google, Meta, TikTok, Amazon Ads y compra programática, y la analítica se apoya en Google Analytics 4 y Looker Studio. Dirigida por Mónica, atiende en castellano y euskera y canaliza la formación a través de IrudiLab, su escuela de marketing digital."
+      ]
+    },
+    {
+      "nombre": "Denocheydia",
+      "web": "https://denocheydia.com/",
+      "direccion": "Iturriaga Zeharkalea, 5 · 48004 Bilbao",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Contenidos",
+        "GEO e IA",
+        "Google Ads",
+        "Diseño web",
+        "Tiendas online",
+        "Analítica web",
+        "Branding"
+      ],
+      "descripcion": "Denocheydia es una agencia de marketing digital de Bilbao especializada en diseño web y posicionamiento. Ofrece SEO y SEM para situar las webs de sus clientes en Google, con una metodología propia y contenidos orientados al posicionamiento. Diseña páginas web a medida y tiendas online de fácil manejo. Trabaja con empresas que quieren implantar su marca en internet y aumentar sus ventas.",
+      "dato": "Diseña páginas web desde 2002",
+      "servicios_originales": [
+        "Diseño web",
+        "Posicionamiento SEO",
+        "SEM",
+        "Tiendas online"
+      ],
+      "descripcion_ampliada": [
+        "El servicio SEO se organiza en seis fases, investigación, estrategia, optimización, contenido, analítica y visibilidad. La auditoría inicial revisa indexación, enlaces rotos, URLs duplicadas, canibalizaciones y errores técnicos, y el trabajo continúa con el estudio del núcleo semántico, el SEO on page, el enlazado interno, la mejora de la velocidad de carga y la redacción para blogs y landing pages. Los informes periódicos sirven para ajustar la estrategia.",
+        "Combina el SEO tradicional con GEO para que las marcas aparezcan en ChatGPT, Gemini y Perplexity, y cuenta con consultores, redactores, técnicos y analistas SEO, además de un equipo específico para ecommerce. Puede actuar como departamento de SEO externo de una empresa. Fuera del posicionamiento ofrece diseño gráfico, identidad corporativa, visitas virtuales en Google Maps, alojamiento, ciberseguridad y registro de dominios .eus."
+      ]
+    }
+  ]
+}

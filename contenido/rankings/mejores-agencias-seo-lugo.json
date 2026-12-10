@@ -1,0 +1,145 @@
+{
+  "servicio": "seo",
+  "ciudad": "Lugo",
+  "consultor": "lugo",
+  "fecha": "2027-01-13",
+  "intro": [
+    "Lugo es una provincia con pocas agencias especializadas, casi todas en la capital, que trabajan con comercio local, sector agroalimentario y turismo.",
+    "Esta lista reúne agencias SEO con oficina en la provincia de Lugo, con los servicios que ofrece cada una y los datos que publican en su propia web. Al final tienes los criterios que yo usaría para compararlas."
+  ],
+  "agencias": [
+    {
+      "nombre": "Trustynet",
+      "web": "https://trustynet.es/",
+      "direccion": "Av. Marqués de Ombreiro 1, Entreplanta B · 27004 Lugo",
+      "servicios": [
+        "SEO",
+        "SEO técnico",
+        "Auditoría SEO",
+        "SEO internacional",
+        "GEO e IA",
+        "Google Ads",
+        "Social Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online"
+      ],
+      "descripcion": "Trustynet es una agencia de inteligencia artificial y marketing digital con sede en Lugo que trabaja desde 2015. Ofrece posicionamiento SEO en Google con informe mensual de posiciones, tráfico y contactos, y SEO para asistentes de inteligencia artificial. También gestiona campañas de Google Ads y Meta Ads, contenidos y redes sociales, y desarrolla webs, tiendas online y apps. Trabaja con pymes y multinacionales, empresas B2B y tiendas online de dentro y fuera de España.",
+      "dato": "Google Partner, en activo desde 2015.",
+      "servicios_originales": [
+        "Posicionamiento SEO",
+        "SEO para IA (GEO)",
+        "Google Ads y Meta Ads",
+        "Desarrollo web",
+        "Tiendas online",
+        "Agentes de IA"
+      ],
+      "descripcion_ampliada": [
+        "El servicio SEO empieza con una auditoría técnica, de contenidos y de enlaces, y después prioriza las búsquedas que pueden traer ventas o contactos. El trabajo mensual incluye mejoras de velocidad, rastreo, indexación, datos estructurados y arquitectura, la creación o reescritura de páginas de categoría, servicio y blog, y enlaces desde medios y webs del sector, sin granjas de enlaces. Agentes de IA revisan cada sitio a diario y el equipo decide las acciones.",
+        "Su modelo de cobro se basa en resultados pactados de antemano: en tiendas online puede ser un porcentaje de las ventas generadas y en empresas B2B un importe por contacto cualificado que valida el cliente. Instala la medición necesaria para que cada resultado sea visible y trabaja sobre todo en remoto, con videollamadas e informes compartidos. Cubre también SEO internacional, migraciones y proyectos en PrestaShop, WooCommerce y Shopify."
+      ]
+    },
+    {
+      "nombre": "Senmais",
+      "web": "https://senmais.com/",
+      "direccion": "Castelao 48 bajo · 27001 Lugo",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "GEO e IA",
+        "Redes sociales",
+        "Diseño web",
+        "Reputación online"
+      ],
+      "descripcion": "Senmais es una agencia de marketing digital de Lugo orientada a empresas y negocios locales. Trabaja el SEO local y la optimización del perfil de empresa en Google, la reputación online a través de las reseñas y el posicionamiento GEO para que los asistentes de inteligencia artificial reconozcan cada negocio. También diseña páginas web y gestiona redes sociales y contenidos. Aplica una metodología propia de seis pilares llamada Método VISIBLE 360º.",
+      "dato": "",
+      "servicios_originales": [
+        "SEO local",
+        "Perfil de empresa en Google",
+        "Posicionamiento GEO",
+        "Reputación online",
+        "Diseño web",
+        "Redes sociales"
+      ],
+      "descripcion_ampliada": [
+        "Los seis pilares de su método son presencia digital, visibilidad local, confianza, visibilidad para la inteligencia artificial, comunicación, y conversión y fidelización. Este último incluye el trabajo sobre el plan comercial, la atención al cliente y las fases del proceso de venta. En SEO local cuida la coherencia de los datos, la autoridad, las reseñas, la web y las señales locales, con atención especial a clínicas dentales, despachos, hostelería, inmobiliarias y comercios.",
+        "Declara más de 20 años de experiencia en diseño, comunicación y marketing online y trabaja con empresas de Lugo, A Coruña, Vigo, Santiago de Compostela, Ourense y Pontevedra. Ofrece un autodiagnóstico gratuito de visibilidad digital y un análisis de la visibilidad local de cada negocio. En su espacio Senmais Lab publica herramientas creadas con inteligencia artificial de uso gratuito, y adapta cada estrategia al mercado y a la zona geográfica de cada empresa."
+      ]
+    },
+    {
+      "nombre": "Prodesin",
+      "web": "https://www.prodesin.com/",
+      "direccion": "Avda. de las Américas 1-3, Entlo. I · 27004 Lugo",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "GEO e IA",
+        "Diseño web",
+        "Tiendas online"
+      ],
+      "descripcion": "Prodesin es una agencia de diseño web nacida en Lugo en 2001 que diseña, aloja y mantiene páginas para empresas. Su oferta de posicionamiento se centra en el SEO local con informe mensual, el cuidado de la ficha de Google y la visibilidad en asistentes de inteligencia artificial. También crea tiendas online, webs en varios idiomas y piezas gráficas. Trabaja con bodegas, negocios de turismo y alimentación, despachos e instituciones de Galicia y del resto de España.",
+      "dato": "Fundada en Lugo en 2001.",
+      "servicios_originales": [
+        "SEO local",
+        "Ficha de Google",
+        "Visibilidad en IA",
+        "Diseño web a medida",
+        "Tiendas online",
+        "Alojamiento y mantenimiento"
+      ],
+      "descripcion_ampliada": [
+        "Cada proyecto empieza con una reunión presencial o por videollamada, sigue con un presupuesto cerrado que fija alcance, coste y fecha de entrega, y continúa con el diseño desde cero, sin plantillas, usando las fotos y textos del cliente. Las webs incorporan un gestor de contenidos propio con formación para editarlas, y se alojan en servidores que la empresa administra, lo que le permite resolver incidencias sin depender de terceros.",
+        "Ofrece una revisión gratuita de la web en 48 horas que comprueba el certificado SSL, la velocidad en móvil, la versión de PHP, la ficha de Google, la presencia en asistentes de IA y la accesibilidad básica. La visibilidad en inteligencia artificial la trabaja en colaboración con Trustynet, y el plan de mantenimiento incluye alojamiento, dominio, actualizaciones de seguridad y vigilancia de caídas. También migra y actualiza webs antiguas."
+      ]
+    },
+    {
+      "nombre": "Lapriex Digital",
+      "web": "https://lapriexdigital.com/",
+      "direccion": "Viveiro (Lugo)",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "Auditoría SEO",
+        "Diseño web",
+        "Tiendas online"
+      ],
+      "descripcion": "Lapriex Digital es una agencia de diseño web y SEO con sede en Viveiro, en la comarca de A Mariña. Ofrece SEO local con trabajo sobre la web y la ficha de Google, informe mensual y una auditoría inicial, e incluye optimización SEO en las webs y tiendas que desarrolla. También crea apps, cartas digitales y presta hosting y mantenimiento. Se dirige a restaurantes, clínicas, talleres, despachos, autónomos y negocios locales.",
+      "dato": "",
+      "servicios_originales": [
+        "SEO local",
+        "Auditoría SEO",
+        "Diseño web a medida",
+        "Tiendas online",
+        "Apps",
+        "Hosting y mantenimiento"
+      ],
+      "descripcion_ampliada": [
+        "El SEO se contrata mes a mes y sigue un calendario: auditoría y base técnica el primer mes, contenidos y optimización de las páginas existentes en el segundo y el tercero, y crecimiento acumulado a partir de ahí. Los informes mensuales recogen clics y posiciones reales. La auditoría gratuita revisa velocidad, SEO, estructura y conversión, y todos los planes incluyen diseño adaptable, alojamiento gestionado, copias diarias y soporte directo.",
+        "La fundó Yuliia Kot, instalada en Viveiro, y cuenta con equipo propio de diseño y desarrollo, sin subcontratación, de modo que el cliente trata con quienes hacen el trabajo. Los contenidos y optimizaciones quedan en propiedad del cliente, sin contratos de larga duración. Además de webs y tiendas, ofrece una recepcionista virtual para clínicas, peluquerías, talleres y oficinas, y ha recibido ayudas de la Xunta de Galicia para el autoempleo."
+      ]
+    },
+    {
+      "nombre": "Saúl Vérez",
+      "web": "https://www.saulverez.com/",
+      "direccion": "Rúa Vilalba · 27001 Lugo",
+      "servicios": [
+        "SEO",
+        "Auditoría SEO",
+        "Diseño web"
+      ],
+      "descripcion": "Saúl Vérez es un consultor SEO y diseñador web con base en Lugo que trabaja con empresas de toda Galicia. Sus servicios de posicionamiento comprenden consultoría SEO, auditoría SEO y posicionamiento web para negocios de Lugo y del resto de ciudades gallegas. También diseña páginas web profesionales en WordPress orientadas a la venta online y ayuda a tramitar el Kit Digital en Galicia.",
+      "dato": "",
+      "servicios_originales": [
+        "Consultoría SEO",
+        "Auditoría SEO",
+        "Posicionamiento web",
+        "Diseño web WordPress",
+        "Kit Digital"
+      ],
+      "descripcion_ampliada": [
+        "Antes de dedicarse al marketing digital trabajó durante años en el sector tecnológico y después en cooperación internacional. Se formó en estrategia de marketing y comunicación digital en The Valley Business School de Madrid y cursó un máster en marketing digital en Valencia. Trabaja con emprendedores, pymes, asociaciones y centros de formación que quieren mejorar su presencia en internet.",
+        "Su forma de trabajar se basa en un plan de acciones personalizadas y revisables, bajo la idea de que lo que no se mide no se puede mejorar. El proceso empieza con una solicitud de presupuesto que ajusta con el cliente, y los proyectos web se completan en unos dos meses con un año de garantía. Tiene páginas específicas de SEO y diseño web para Lugo, Vigo, A Coruña, Santiago, Pontevedra y Ourense."
+      ]
+    }
+  ]
+}

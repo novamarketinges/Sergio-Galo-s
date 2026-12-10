@@ -1,0 +1,38 @@
+name: Publicar artículos programados
+
+# Cada día regenera el blog. Los artículos y listados con fecha futura
+# aparecen cuando llega su día. Si hay cambios, se suben a main y Vercel despliega.
+
+on:
+  schedule:
+    - cron: "15 5 * * *" # 06:15 o 07:15 en Madrid según el horario
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publicar-blog
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Generar el blog
+        run: node scripts/build-blog.js
+      - name: Subir cambios
+        run: |
+          git add blog sitemap.xml
+          if git diff --cached --quiet; then
+            echo "Hoy no hay nada nuevo que publicar."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Blog: publicación programada del $(date +%F)"
+          git push

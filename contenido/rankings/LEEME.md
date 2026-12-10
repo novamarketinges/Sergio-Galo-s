@@ -1,0 +1,65 @@
+# Listados de agencias
+
+Cada archivo `.json` de esta carpeta genera un artículo del blog con el tema "Agencias".
+El nombre del archivo es la URL: `mejores-agencias-seo-barcelona.json` se publica en `/blog/mejores-agencias-seo-barcelona/`.
+
+Después de añadir o cambiar un listado, ejecuta `npm run blog` en la raíz del proyecto.
+
+## Nueva ciudad
+
+Copia un archivo existente, cámbiale el nombre y edita:
+
+```json
+{
+  "servicio": "seo",
+  "ciudad": "Valencia",
+  "fecha": "2026-12-10",
+  "patrocinador": "nova-marketing",
+  "intro": ["Primer párrafo propio de la ciudad.", "Segundo párrafo."],
+  "agencias": [
+    {
+      "nombre": "Nombre de la agencia",
+      "web": "https://...",
+      "direccion": "Calle, número · CP Ciudad",
+      "servicios": ["SEO", "Google Ads"],
+      "descripcion": "Dos frases neutras con lo que dice su propia web.",
+      "dato": "Un dato comprobable, o vacío"
+    }
+  ]
+}
+```
+
+- `servicio` admite `seo` y `marketing-digital`. Los textos comunes (criterios, cómo elegir, preguntas frecuentes) están en `scripts/rankings.js`. Para un servicio nuevo, añade allí otro bloque.
+- El título, la descripción, la tabla resumen, la portada y los datos estructurados se generan solos.
+
+## Puesto destacado
+
+- Si el listado tiene `patrocinador`, esa agencia ocupa el puesto 1 con la tarjeta destacada y la etiqueta "Agencia destacada". La palabra "patrocinado" no aparece en la página. No hay que incluirla en `agencias`.
+- Sin `patrocinador`, el puesto 1 es una tarjeta normal y el texto de transparencia cambia solo.
+- Los patrocinadores se definen en `contenido/patrocinadores.json` (nombre, enlaces por servicio, descripción, puntos destacados y `sedes` con la dirección y las reseñas de cada ciudad). Si se añade una ciudad con patrocinador, conviene añadir también su sede.
+- Las reseñas de Google de `sedes` son un dato que cambia. Revísalo de vez en cuando.
+
+## Publicación programada
+
+Un listado o artículo con `fecha` futura no se genera hasta que llega ese día (hora de Madrid). El flujo `.github/workflows/publicar-blog.yml` regenera el blog cada mañana y sube los cambios, así que basta con dejar la fecha puesta. Para ver cómo quedará otro día: `BLOG_HOY=2027-01-23 node scripts/build-blog.js`.
+
+El campo opcional `consultor` indica la carpeta de `/consultor-seo/` que se enlaza cuando no coincide con el nombre (por ejemplo `la-coruna` para A Coruña).
+
+Ninguna agencia aparece en más de 2 listados.
+
+## Servicios (píldoras)
+
+`servicios` usa un vocabulario fijo: SEO, SEO local, SEO técnico, Auditoría SEO, SEO para ecommerce, SEO internacional, Link building, Contenidos, GEO e IA, Google Ads, Social Ads, Redes sociales, Diseño web, Tiendas online, Analítica web, CRO, Email marketing, Inbound y automatización, Reputación online, Vídeo y fotografía, Amazon y marketplaces, Branding. `servicios_originales` guarda la lista que había antes de normalizarla.
+
+Cada píldora enlaza a `/blog/mejores-agencias-<servicio>-espana/` (por ejemplo `mejores-agencias-seo-local-espana`) en cuanto ese listado esté publicado. Mientras no exista se muestra sin enlace.
+
+## Datos de Google Maps
+
+Cada agencia puede llevar un campo `maps` (valoración, reseñas, teléfono, horario, categoría y enlace a la ficha). Lo rellena `scripts/google-maps.js` con la API Places (New) de Google:
+
+    GOOGLE_MAPS_API_KEY=xxxx npm run maps
+    npm run blog
+
+Solo se publican los datos cuando la ficha encontrada tiene la misma web que la agencia (`coincide: true`). Si no coincide, el script lo lista para revisarlo y se puede fijar el `id` de la ficha a mano. Las sedes de las agencias destacadas (`patrocinadores.json`) también se actualizan, y su recuadro de reseñas se toma de ahí.
+
+`descripcion` vuelve a ser un solo párrafo. Los párrafos extra que se redactaron están guardados en `descripcion_ampliada` (no se publican).

@@ -1,0 +1,197 @@
+{
+  "servicio": "seo",
+  "ciudad": "Barcelona",
+  "fecha": "2026-12-10",
+  "patrocinador": "nova-marketing",
+  "intro": [
+    "Barcelona concentra una parte importante de las agencias SEO de España, desde equipos de más de treinta personas que trabajan con grandes marcas hasta agencias pequeñas pensadas para pymes. Con tanta oferta, lo difícil es saber cuál encaja con tu tamaño y tu presupuesto.",
+    "Esta lista reúne agencias SEO con oficina en Barcelona, con los servicios que ofrece cada una y los datos que publican en su propia web. Al final tienes los criterios que yo usaría para compararlas."
+  ],
+  "agencias": [
+    {
+      "nombre": "SEOCOM",
+      "web": "https://www.seocom.agency/",
+      "direccion": "Carrer de Cristóbal de Moura, 49 · 08019 Barcelona",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Auditoría SEO",
+        "Link building",
+        "Contenidos",
+        "GEO e IA",
+        "Diseño web",
+        "Analítica web",
+        "CRO"
+      ],
+      "descripcion": "Agencia especializada en SEO y GEO que ofrece consultoría, auditorías, SEO técnico, contenidos, link building y migraciones. Se dedica en exclusiva al posicionamiento y trabaja con equipo propio. Se dirige a empresas medianas y grandes de sectores como ecommerce, SaaS B2B, retail, automoción y finanzas, y tiene oficinas en Barcelona y Madrid.",
+      "dato": "Fundada en 2008, con un equipo de más de 30 personas",
+      "servicios_originales": [
+        "Consultoría SEO",
+        "Auditoría SEO",
+        "SEO técnico",
+        "Contenidos SEO",
+        "Link building",
+        "GEO"
+      ],
+      "descripcion_ampliada": [
+        "Su sede está en el distrito 22@ y trabaja en cuatro fases: diagnóstico con auditoría técnica, análisis de competencia y estudio de mercado, estrategia con hoja de ruta priorizada, ejecución propia o apoyo al equipo interno del cliente y medición continua. Cada cuenta tiene un project leader dedicado, y cada cliente dispone de un panel propio con tráfico, posiciones, conversiones y leads que se revisa en sprints mensuales.",
+        "Incluye el GEO para ChatGPT, Perplexity, Gemini y Claude en sus proyectos de SEO y en link building trabaja solo con enlaces editoriales, sin redes privadas de blogs. También ofrece SEO local con Google Business Profile, due diligence SEO, recuperación de penalizaciones, SEO para Amazon y YouTube y ASO. Forma parte de un grupo con SEMStudio para paid media, ROIAnalytics para analítica y CRO, MOON para desarrollo web e Impacktum para influencers."
+      ]
+    },
+    {
+      "nombre": "Rodanet",
+      "web": "https://www.rodanet.com/",
+      "direccion": "Pg. Maragall, 97 · 08041 Barcelona",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Auditoría SEO",
+        "SEO para ecommerce",
+        "SEO internacional",
+        "Contenidos",
+        "GEO e IA",
+        "Google Ads",
+        "Social Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online",
+        "Analítica web",
+        "Reputación online"
+      ],
+      "descripcion": "Agencia de SEO, SEM y marketing digital con oficina en el Passeig Maragall. En SEO trabaja el posicionamiento de tiendas online, el SEO local y la visibilidad en buscadores con IA. También ofrece diseño y desarrollo web, reputación online, marketing de contenidos y publicidad en Google y redes sociales. Trabaja con empresas de sectores como farmacia online, retail, servicios y B2B.",
+      "dato": "Equipo de 25 especialistas y Google Partner",
+      "servicios_originales": [
+        "SEO",
+        "SEO para ecommerce",
+        "SEO local",
+        "GEO",
+        "Google Ads",
+        "Social Ads"
+      ],
+      "descripcion_ampliada": [
+        "Empezó en 2011 creando y posicionando webs propias, y ha crecido sin equipo comercial ni publicidad, con clientes que llegan por buscadores o recomendación. El interlocutor de cada cliente es siempre un consultor sénior desde la primera llamada. Trabaja sin permanencias, arranca con un diagnóstico gratuito y entrega un plan con prioridades y métricas de éxito definidas antes de empezar. Los resultados se siguen en un panel de Looker Studio.",
+        "Su auditoría SEO revisa rastreo, indexación, arquitectura, velocidad, Core Web Vitals y enlazado interno con herramientas como Screaming Frog y Search Console. Después convierte las búsquedas de los clientes potenciales en páginas, artículos y landings, y trabaja enlaces, menciones de marca y PR digital. Hace SEO internacional por país e idioma, orienta los proyectos B2B a la captación de leads y trabaja con WordPress, Shopify, PrestaShop y Magento."
+      ]
+    },
+    {
+      "nombre": "iSocialWeb",
+      "web": "https://www.isocialweb.agency/",
+      "direccion": "Cornellà de Llobregat, Barcelona",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "SEO para ecommerce",
+        "Link building",
+        "GEO e IA",
+        "Google Ads",
+        "Analítica web",
+        "CRO"
+      ],
+      "descripcion": "Agencia de marketing digital especializada en SEO, GEO, Google Ads y CRO. Ofrece link building y SEO para ecommerce, y completa el servicio con analítica, desarrollo y contenidos. Su domicilio está en Cornellà de Llobregat, en el área metropolitana de Barcelona.",
+      "dato": "Equipo de más de 30 profesionales",
+      "servicios_originales": [
+        "SEO",
+        "GEO",
+        "Link building",
+        "SEO para ecommerce",
+        "Google Ads",
+        "CRO"
+      ],
+      "descripcion_ampliada": [
+        "Arnau Vendrell y Álvaro Peña pusieron en marcha la agencia en 2015, y hoy funciona como un equipo en remoto con oficina en Barcelona. Los consultores forman parte de la plantilla, las cuentas las llevan perfiles sénior y el historial de cada proyecto queda documentado en una plataforma interna. Ha desarrollado herramientas propias como Growwer para link building y prensa, Mencoro para seguir posiciones en buscadores e IA y Vuela para crear contenidos.",
+        "La auditoría inicial cubre rastreo, indexación, arquitectura y contenido, con las tareas ordenadas por impacto. Reescribe páginas cercanas al top 10, trabaja SEO local con Google Business Profile y páginas por zona, optimiza categorías, fichas y navegación facetada en tiendas online y aplica hreflang en proyectos internacionales. El GEO, apoyado en su método RADAR, va incluido en todos los planes, y cada mes entrega un informe de contactos y ventas."
+      ]
+    },
+    {
+      "nombre": "BIGSEO",
+      "web": "https://bigseo.com/",
+      "direccion": "Carrer de Veneçuela, 105 · 08019 Barcelona",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Auditoría SEO",
+        "SEO para ecommerce",
+        "SEO internacional",
+        "Link building",
+        "GEO e IA",
+        "Google Ads",
+        "CRO",
+        "Inbound y automatización"
+      ],
+      "descripcion": "Agencia de marketing digital con servicios de SEO, paid media, inbound marketing, CRO y automatización con CRM. En posicionamiento ofrece auditoría, SEO técnico, SEO internacional y SEO para ecommerce. Combina el trabajo orgánico con campañas de pago en Google y Meta.",
+      "dato": "Google Partner Premier 2026 y Meta Business Partner",
+      "servicios_originales": [
+        "Auditoría SEO",
+        "SEO técnico",
+        "SEO internacional",
+        "SEO para ecommerce",
+        "Google Ads",
+        "CRO"
+      ],
+      "descripcion_ampliada": [
+        "Romuald Fons la creó en 2012 con el SEO como punto de partida, y después amplió su oferta a otras disciplinas. Plantea sus servicios como un único sistema de captación y trabaja en tres pasos: entender el contexto del negocio, conectar las especialidades y pasar a la acción con prioridades, ejecución y revisión. Ofrece formación a través de The Big School, con másteres en SEO, marketing digital, IA y funnels de venta.",
+        "Su trabajo técnico abarca arquitectura transaccional y enlazado interno, rastreo e indexación, contenido duplicado, Core Web Vitals y soporte en migraciones y rediseños. Optimiza páginas de servicio, categoría y producto, revisa contenidos existentes, audita el perfil de enlaces y combina link building con link baiting. Tiene una auditoría GEO para medir la visibilidad en ChatGPT y Gemini, y adapta el SEO local con perfil de empresa y páginas por ubicación."
+      ]
+    },
+    {
+      "nombre": "Interdigital",
+      "web": "https://www.interdigital.es/",
+      "direccion": "Passeig de García Fària, 49 · 08019 Barcelona",
+      "servicios": [
+        "SEO",
+        "SEO para ecommerce",
+        "Link building",
+        "GEO e IA",
+        "Diseño web",
+        "Tiendas online",
+        "Amazon y marketplaces"
+      ],
+      "descripcion": "Agencia que combina SEO para sitios corporativos y tiendas online con campañas de publicidad, desarrollo web, landing pages e integración con Amazon Marketplace. Trabaja con empresas que venden a través de web corporativa, ecommerce o marketplaces.",
+      "dato": "En activo desde 1997",
+      "servicios_originales": [
+        "SEO para webs corporativas",
+        "SEO para tiendas online",
+        "Campañas de publicidad",
+        "Desarrollo web",
+        "Amazon Marketplace"
+      ],
+      "descripcion_ampliada": [
+        "Su enfoque, que llama Visión 360, consiste en diseñar el plan de acciones y ejecutarlo para que el cliente no tenga que coordinar varios equipos. Ofrece una demostración gratuita de sus soluciones antes de contratar y asigna un asesor para resolver dudas. La dirigen Kico, Marta y Jorge, y suma líneas como Webs Irrompibles, centrada en estabilidad y seguridad, y Marketing Inteligente, basada en inteligencia artificial.",
+        "Para tiendas online tiene el servicio Catálogos Imparables, que crea contenido único para cada catálogo con el objetivo de posicionarlo en Google. Su línea Gana autoridad combina link building y publicación en más de 60 medios españoles, y también trabaja SEO y GEO. Desarrolla en Shopify, WooCommerce, Magento, PrestaShop y WordPress, gestiona campañas Performance Max y trabaja con marketplaces como Amazon y AliExpress."
+      ]
+    },
+    {
+      "nombre": "Adrenalina",
+      "web": "https://www.adrenalina.es/",
+      "direccion": "Carrer de Muntaner, 231 · 08036 Barcelona",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "Auditoría SEO",
+        "Link building",
+        "Contenidos",
+        "Google Ads",
+        "Diseño web",
+        "CRO"
+      ],
+      "descripcion": "Agencia de SEO y marketing online con oficina en la calle Muntaner. Ofrece auditorías web, link building, SEO local, CRO, SEM y marketing de contenidos, además de desarrollo web. Trabaja con negocios de servicios, tiendas online y empresas B2B de España y Latinoamérica.",
+      "dato": "Creada en 2012",
+      "servicios_originales": [
+        "Auditoría web",
+        "Link building",
+        "SEO local",
+        "CRO",
+        "SEM",
+        "Marketing de contenidos"
+      ],
+      "descripcion_ampliada": [
+        "Sus responsables trabajan en SEO desde el año 2000, y la dirige Jorge González Bastero, fundador de Clinic SEO y director del máster de SEO de IEBS. Reúne analistas, periodistas, consultores, diseñadores, desarrolladores y especialistas en posicionamiento, con una persona dedicada solo al CRO junto al equipo SEO. Cada proyecto empieza con una auditoría de la web y de los enlaces, un estudio de palabras clave y un análisis de la competencia.",
+        "En la parte técnica revisa errores 40x y 30x, robots.txt, sitemap, velocidad, accesibilidad y posibles penalizaciones. Distingue entre SEO local, con ficha de Google, citaciones y reseñas, SEO nacional y SEO empresarial para grandes organizaciones, y solo busca enlaces en webs relacionadas y con autoridad. Envía informes mensuales y también desarrolla en Ruby on Rails y crea aplicaciones para Android e iOS."
+      ]
+    }
+  ]
+}
