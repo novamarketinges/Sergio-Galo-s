@@ -44,10 +44,6 @@ function fechaLarga(iso) {
 function mapsOk(m) {
   return !!(m && m.encontrado !== false && m.coincide !== false && (m.nombre || m.direccion || m.telefono));
 }
-function mapsUrl(a) {
-  if (a.maps && a.maps.url && a.maps.coincide !== false) return a.maps.url;
-  return "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(`${a.nombre} ${a.direccion || a.ciudad}`);
-}
 const ICONO = {
   dir: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>',
   tel: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1L6.6 10.8Z"/></svg>',
@@ -60,16 +56,16 @@ function mapsHtml(m, pad) {
   if (m.direccion) filas.push(`<li>${ICONO.dir}<span>${escHtml(m.direccion)}</span></li>`);
   if (m.telefono) filas.push(`<li>${ICONO.tel}<a href="tel:${String(m.telefono).replace(/[^+\d]/g, "")}">${escHtml(m.telefono)}</a></li>`);
   if (m.web) filas.push(`<li>${ICONO.web}<a href="${escHtml(m.web)}" target="_blank" rel="nofollow noopener">${escHtml(m.web)}</a></li>`);
-  // sin enlace a la ficha, búsqueda en Maps con el nombre y la dirección tal cual salen en la ficha
-  const url = m.url || "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent([m.nombre, m.direccion].filter(Boolean).join(" "));
+  // el enlace a Maps solo sale en las fichas que ha pasado el cliente (manual: true).
+  // Sin enlace a la ficha, búsqueda en Maps con el nombre y la dirección tal cual salen en ella.
+  const url = !m.manual ? "" : m.url || "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent([m.nombre, m.direccion].filter(Boolean).join(" "));
   return `<div class="agency-data">
 ${pad}  <p class="agency-services-title">Ficha en Google Maps</p>
 ${pad}  <div class="agency-maps">
 ${m.nombre ? `${pad}    <p class="agency-maps-name">${escHtml(m.nombre)}</p>\n` : ""}${pad}    <ul class="agency-maps-rows">
 ${filas.map((f) => `${pad}      ${f}`).join("\n")}
 ${pad}    </ul>
-${pad}    <a class="agency-maps-link" href="${escHtml(url)}" target="_blank" rel="nofollow noopener">Ver en Google Maps ↗</a>
-${pad}  </div>
+${url ? `${pad}    <a class="agency-maps-link" href="${escHtml(url)}" target="_blank" rel="nofollow noopener">Ver en Google Maps ↗</a>\n` : ""}${pad}  </div>
 ${pad}</div>`;
 }
 
@@ -187,8 +183,7 @@ function buildRanking(data, sponsors, h) {
       ${mapsHtml(a.maps, "      ")}
       <div class="agency-actions">
         <a class="btn btn-primary" href="${a.web}" target="_blank" rel="sponsored noopener">Visitar ${esc(a.dominio)}</a>
-        ${mapsOk(a.maps) ? "" : `${a.telefono ? `<a class="agency-phone" href="tel:${a.telefono.replace(/[^+\d]/g, "")}">${esc(a.telefono)}</a>` : ""}
-        <a class="agency-phone" href="${esc(mapsUrl(a))}" target="_blank" rel="noopener">Google Maps ↗</a>`}
+        ${!mapsOk(a.maps) && a.telefono ? `<a class="agency-phone" href="tel:${a.telefono.replace(/[^+\d]/g, "")}">${esc(a.telefono)}</a>` : ""}
       </div>
     </div>
     <ul class="agency-points">
@@ -210,7 +205,6 @@ function buildRanking(data, sponsors, h) {
     <div class="agency-foot">
       ${a.dato ? `<span class="agency-fact">${esc(a.dato)}</span>` : "<span></span>"}
       <span class="agency-links">
-        ${mapsOk(a.maps) ? "" : `<a href="${esc(mapsUrl(a))}" target="_blank" rel="nofollow noopener">Google Maps ↗</a>`}
         <a href="${a.web}" target="_blank" rel="nofollow noopener">${esc(host(a.web))} ↗</a>
       </span>
     </div>

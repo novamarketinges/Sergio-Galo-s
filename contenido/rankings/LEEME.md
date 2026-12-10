@@ -62,4 +62,6 @@ Cada agencia puede llevar un campo `maps` (valoración, reseñas, teléfono, hor
 
 Solo se publican los datos cuando la ficha encontrada tiene la misma web que la agencia (`coincide: true`). Si no coincide, el script lo lista para revisarlo y se puede fijar el `id` de la ficha a mano. Las sedes de las agencias destacadas (`patrocinadores.json`) también se actualizan, y su recuadro de reseñas se toma de ahí.
 
+El bloque «Ficha en Google Maps» muestra nombre, dirección, teléfono y web tal cual salen en la ficha. El enlace «Ver en Google Maps» solo aparece en las fichas que pasa el cliente, marcadas con `manual: true` (ahora Nova Marketing en Barcelona y en Sabadell). Si no hay `url`, el enlace abre una búsqueda en Maps con el nombre y la dirección de la ficha. Las tarjetas no llevan ningún otro enlace a Maps.
+
 `descripcion` vuelve a ser un solo párrafo. Los párrafos extra que se redactaron están guardados en `descripcion_ampliada` (no se publican).
