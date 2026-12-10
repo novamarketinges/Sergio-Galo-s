@@ -4433,3 +4433,50 @@ a.geo-card:hover {
 .pr-row em.ok { color: var(--verde); background: rgba(14, 138, 95, 0.1); }
 .pr-row em.wait { color: #b26a00; background: rgba(217, 144, 10, 0.12); }
 .pr-row em.no { color: #c0392b; background: rgba(192, 57, 43, 0.1); }
+
+/* ---------- Foto en todos los heros ----------
+   La maqueta de cada página flota sobre la foto, como el snippet de la home. */
+
+/* la foto ocupa el alto del hero: crece un 14 % y sube hasta 34 px por debajo del menú */
+.hero-figure-photo {
+  align-self: end;
+  justify-self: center;
+  width: 114%;
+  margin-top: calc(34px - clamp(48px, 7vw, 96px));
+}
+
+.hero-float {
+  position: absolute;
+  z-index: 2;
+  left: -8px;
+  bottom: 7%;
+  width: 430px;
+  transform: scale(0.88);
+  transform-origin: left bottom;
+  pointer-events: none;
+}
+
+.hero-float > * { max-width: none; margin: 0; }
+
+/* Si la maqueta repite muchos elementos, solo se ven los dos primeros */
+.hero-float .shopcard + .shopcard + .shopcard,
+.hero-float .roadmap-row + .roadmap-row + .roadmap-row,
+.hero-float .ai-t + .ai-t + .ai-t,
+.hero-float .anat-row + .anat-row + .anat-row,
+.hero-float .check-row + .check-row + .check-row,
+.hero-float .coverage-row + .coverage-row + .coverage-row,
+.hero-float .score + .score + .score,
+.hero-float .mappack-row + .mappack-row + .mappack-row,
+.hero-float .serpdual-item + .serpdual-item + .serpdual-item { display: none; }
+
+.hero-float .ai-grid,
+.hero-float .vitals-scores { grid-template-columns: repeat(2, 1fr); }
+
+@media (max-width: 1100px) {
+  .hero-float { transform: scale(0.76); }
+}
+
+@media (max-width: 860px) {
+  .hero-figure-photo { width: 100%; margin-top: 0; justify-self: stretch; }
+  .hero-float { left: 0; transform: scale(0.6); }
+}
