@@ -503,9 +503,12 @@ function renderPost(p, posts, v) {
   const canonical = `${SITE}${p.url}`;
   const chip = CHIP[p.temaSlug] || "chip-blue";
 
-  // relacionados: primero los del mismo tema, después los más recientes
+  // relacionados: primero los del mismo tema, después los del mismo tipo (artículo o listado), después el resto
   const others = posts.filter((x) => x !== p);
-  const related = others.filter((x) => x.temaSlug === p.temaSlug).concat(others.filter((x) => x.temaSlug !== p.temaSlug)).slice(0, 3);
+  const mismoTipo = (x) => !x.ranking === !p.ranking;
+  const otroTema = others.filter((x) => x.temaSlug !== p.temaSlug);
+  const related = others.filter((x) => x.temaSlug === p.temaSlug)
+    .concat(otroTema.filter(mismoTipo), otroTema.filter((x) => !mismoTipo(x))).slice(0, 3);
 
   const graph = [
     WEBSITE,
@@ -745,6 +748,33 @@ for (const p of posts) {
 
 // destacado primero, después por fecha (el más reciente arriba)
 posts.sort((a, b) => (b.featured - a.featured) || b.date.localeCompare(a.date) || a.title.localeCompare(b.title, "es"));
+
+// dentro de un mismo día los artículos se reparten entre los listados en vez de ir todos juntos.
+// Los listados del día van primero los de SEO y por orden de ciudad.
+const ORDEN_LISTADOS = ["barcelona", "madrid", "zaragoza", "sevilla", "valencia", "vizcaya", "sabadell"];
+const pesoListado = (p) => {
+  const i = ORDEN_LISTADOS.indexOf(p.ranking.zona);
+  return (p.ranking.servicio === "seo" ? 0 : 100) + (i < 0 ? 99 : i);
+};
+function intercalar(lista) {
+  const out = lista.filter((p) => p.featured);
+  const resto = lista.filter((p) => !p.featured);
+  for (let i = 0; i < resto.length; ) {
+    let j = i;
+    while (j < resto.length && resto[j].date === resto[i].date) j++;
+    const grupo = resto.slice(i, j);
+    const arts = grupo.filter((p) => !p.ranking);
+    const lists = grupo.filter((p) => p.ranking).sort((a, b) => pesoListado(a) - pesoListado(b) || a.title.localeCompare(b.title, "es"));
+    let a = 0, l = 0;
+    for (let k = 0; k < grupo.length; k++) {
+      const tocan = Math.floor(((k + 1) * arts.length) / grupo.length);
+      out.push((a < tocan || l >= lists.length) ? arts[a++] : lists[l++]);
+    }
+    i = j;
+  }
+  return out;
+}
+posts = intercalar(posts);
 
 const v = { css: hash(path.join(OUT, "blog.css")), js: hash(path.join(OUT, "blog.js")) };
 

@@ -96,37 +96,6 @@
       ]
     },
     {
-      "nombre": "Ostend Digital",
-      "web": "https://ostend.digital/es/",
-      "direccion": "Avinguda de l'Argentina, 12 · 07011 Palma de Mallorca",
-      "servicios": [
-        "SEO",
-        "SEO local",
-        "SEO técnico",
-        "SEO internacional",
-        "GEO e IA",
-        "Google Ads",
-        "Social Ads",
-        "Redes sociales",
-        "Diseño web",
-        "Analítica web"
-      ],
-      "descripcion": "Ostend Digital es una agencia de SEO y marketing digital de origen alemán con oficina en Palma de Mallorca, donde atiende con cita previa. Trabaja SEO local y Google Business Profile, SEO técnico, SEO multilingüe en español, inglés y alemán, contenidos, relanzamientos de web y optimización para motores generativos. Ofrece también Google Ads, Meta Ads, redes sociales, vídeo y diseño web. En Mallorca se dirige a hoteles, inmobiliarias y empresas de servicios con clientela local e internacional.",
-      "dato": "Fundada en 2014 en Stuttgart, es Google Partner.",
-      "servicios_originales": [
-        "SEO local",
-        "SEO técnico",
-        "SEO multilingüe",
-        "GEO",
-        "Google Ads",
-        "Diseño web"
-      ],
-      "descripcion_ampliada": [
-        "En SEO local optimiza categorías, servicios, fotos, reseñas y datos de contacto del perfil de Google, y crea páginas por servicio y por zona. El SEO multilingüe parte de un estudio de palabras clave por idioma, con URL separadas y etiquetas hreflang. En los relanzamientos hace inventario de contenidos y redirige cada URL antigua. Sobre WordPress aplica las correcciones técnicas directamente, y en otros sistemas da instrucciones al equipo del cliente.",
-        "El equipo de SEO, campañas y desarrollo trabaja desde Stuttgart y se coordina con los clientes por videollamada, mientras que en Mallorca se producen fotos, vídeos con dron y visitas virtuales. Mide los resultados por consultas y reservas, no solo por posiciones, con GA4, Google Tag Manager, Consent Mode v2 y medición del lado del servidor. La dirige su fundador, Pascal Cabitza, y muestra los sellos Meta Business Partner y Semrush Certified Agency Partner."
-      ]
-    },
-    {
       "nombre": "O2MAD",
       "web": "https://o2mad.com/es/",
       "direccion": "Gran Via Asima, 20, piso 3, local 38, Polígono Son Castelló · 07009 Palma de Mallorca",
