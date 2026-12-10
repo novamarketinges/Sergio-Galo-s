@@ -6,6 +6,41 @@
            IBM Plex Mono (utilidad / vernáculo SERP)
    ============================================================ */
 
+/* Fuentes alojadas en la propia web (subconjunto latino, el mismo que sirve Google Fonts) */
+@font-face {
+  font-family: "Bricolage Grotesque";
+  font-style: normal;
+  font-weight: 600 800;
+  font-display: swap;
+  src: url("/fonts/bricolage-grotesque-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Instrument Sans";
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url("/fonts/instrument-sans-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "IBM Plex Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/ibm-plex-mono-400-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "IBM Plex Mono";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/fonts/ibm-plex-mono-500-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+
 :root {
   --papel: #f6f7f9;
   --blanco: #ffffff;
@@ -16,7 +51,7 @@
   --azul-oscuro: #1730b8;
   --niebla: #e3e7ee;
   --gris: #5b6472;
-  --verde: #0e8a5f;
+  --verde: #0a7550; /* 4,5:1 de contraste también sobre los fondos verdes claros */
   --radius: 18px;
   --font-display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
   --font-body: "Instrument Sans", "Segoe UI", system-ui, sans-serif;
@@ -327,7 +362,7 @@ a { color: var(--azul); text-decoration: none; }
   font-family: var(--font-mono);
   font-size: 0.75rem;
   font-weight: 500;
-  color: var(--verde);
+  color: #096c4a; /* más oscuro que --verde: la etiqueta va sobre fondos tintados */
   background: rgba(14, 138, 95, 0.09);
   border-radius: 999px;
   padding: 4px 12px;
@@ -2627,7 +2662,7 @@ a.geo-card:hover {
 }
 
 .chip-ok { color: var(--verde); background: rgba(14, 138, 95, 0.09); }
-.chip-warn { color: #b26a00; background: rgba(217, 144, 10, 0.12); }
+.chip-warn { color: #9a5b00; background: rgba(217, 144, 10, 0.12); }
 .chip-err { color: #b3261e; background: rgba(179, 38, 30, 0.1); }
 .chip-blue { color: var(--azul); background: var(--marino-suave); }
 .chip-muted { color: var(--gris); background: var(--papel); }
@@ -3348,7 +3383,7 @@ a.geo-card:hover {
   white-space: nowrap;
 }
 
-.hop-warn { color: #b26a00; background: rgba(217, 144, 10, 0.12); }
+.hop-warn { color: #9a5b00; background: rgba(217, 144, 10, 0.12); }
 .hop-ok { color: var(--verde); background: rgba(14, 138, 95, 0.09); }
 
 /* 15 · Barras horizontales (códigos de respuesta, CPA) */
@@ -4319,7 +4354,7 @@ a.geo-card:hover {
 .gp-row.you .gp-n { font-weight: 700; color: var(--azul); }
 .gp-row.you .gp-t i { background: var(--azul); opacity: 1; }
 .gp-row.you b { color: var(--azul); }
-.gp-t em { position: absolute; top: -2px; bottom: -2px; left: var(--s); width: var(--w); border: 2px dashed #d9900a; border-left: 0; border-radius: 0 999px 999px 0; font-style: normal; font-family: var(--font-mono); font-size: 0.6rem; color: #b26a00; display: grid; place-items: center; background: rgba(217, 144, 10, 0.08); }
+.gp-t em { position: absolute; top: -2px; bottom: -2px; left: var(--s); width: var(--w); border: 2px dashed #d9900a; border-left: 0; border-radius: 0 999px 999px 0; font-style: normal; font-family: var(--font-mono); font-size: 0.6rem; color: #9a5b00; display: grid; place-items: center; background: rgba(217, 144, 10, 0.08); }
 
 /* ---- Off Page · rosco */
 .dn-wrap { display: grid; grid-template-columns: 150px 1fr; align-items: center; gap: 18px; }
@@ -4431,7 +4466,7 @@ a.geo-card:hover {
 .pr-row b { font-family: var(--font-display); font-size: 0.9rem; color: var(--azul); }
 .pr-row em { font-style: normal; font-family: var(--font-mono); font-size: 0.62rem; font-weight: 500; border-radius: 999px; padding: 2px 8px; justify-self: center; }
 .pr-row em.ok { color: var(--verde); background: rgba(14, 138, 95, 0.1); }
-.pr-row em.wait { color: #b26a00; background: rgba(217, 144, 10, 0.12); }
+.pr-row em.wait { color: #9a5b00; background: rgba(217, 144, 10, 0.12); }
 .pr-row em.no { color: #c0392b; background: rgba(192, 57, 43, 0.1); }
 
 /* ---------- Foto en todos los heros ----------
@@ -4480,3 +4515,9 @@ a.geo-card:hover {
   .hero-figure-photo { width: 100%; margin-top: 0; justify-self: stretch; }
   .hero-float { left: 0; transform: scale(0.6); }
 }
+
+/* Estrellas de las maquetas: los ★ son decorativos (::before) y la nota que las acompaña va en un ámbar legible */
+.stars[data-stars],
+.stars5[data-stars],
+.shopcard-stars[data-stars] { color: #9a5b00; }
+[data-stars]::before { content: attr(data-stars); color: #d9900a; }

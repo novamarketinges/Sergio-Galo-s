@@ -225,7 +225,7 @@
 .cover text.cv-t-ink { fill: var(--tinta); }
 .cover text.cv-t-blue { fill: var(--azul); }
 .cover text.cv-t-ok { fill: var(--verde); }
-.cover text.cv-t-warn { fill: #b26a00; }
+.cover text.cv-t-warn { fill: #9a5b00; }
 .cover text.cv-t-err { fill: #b3261e; }
 .cover text.cv-t-white { fill: #fff; }
 .cover text.cv-big { font-family: var(--font-display); font-weight: 800; font-size: 22px; fill: var(--tinta); }
@@ -627,7 +627,7 @@
 }
 
 .prose .callout-warn { border-left-color: #d9900a; }
-.prose .callout-warn .callout-title { color: #b26a00; }
+.prose .callout-warn .callout-title { color: #9a5b00; }
 .prose .callout-ok { border-left-color: var(--verde); }
 .prose .callout-ok .callout-title { color: var(--verde); }
 
@@ -1199,7 +1199,7 @@
   margin: 0 0 4px;
 }
 .prose .agency-data-grid dd { margin: 0; font-size: 0.92rem; line-height: 1.45; color: var(--tinta); }
-.prose .agency-data-grid dd strong { color: #b26a00; font-weight: 600; }
+.prose .agency-data-grid dd strong { color: #9a5b00; font-weight: 600; }
 .prose .agency-data-grid dd a { color: inherit; text-decoration-color: var(--niebla); }
 .prose .agency-sponsor .agency-data { margin-bottom: 22px; }
 .prose .agency-sponsor .agency-data-grid > div { background: rgba(255, 255, 255, 0.06); border-color: rgba(255, 255, 255, 0.14); }

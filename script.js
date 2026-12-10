@@ -252,7 +252,8 @@ const onScroll = () => {
 };
 
 window.addEventListener("scroll", onScroll, { passive: true });
-onScroll();
+// la primera comprobación espera a que la página haya cargado: leer scrollY antes obliga a calcular todo el diseño
+window.addEventListener("load", onScroll, { once: true });
 
 /* ---------- Aparición al hacer scroll ---------- */
 
