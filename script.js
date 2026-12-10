@@ -42,17 +42,19 @@ const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matc
   // En las páginas legales el aviso no bloquea nada: tienen que poder leerse antes de elegir
   const legal = location.pathname.indexOf("/politica-de-") === 0;
   const raiz = document.documentElement;
-  let bloqueados = [];
+  let modalAbierto = false;
 
-  // Desenfoque detrás y resto de la página inactiva (ni clic ni teclado) mientras el aviso está abierto
+  // Desenfoque detrás mientras el aviso está abierto. El velo (html.sg-aviso body::after) tapa
+  // los clics y el foco de teclado se queda dentro del aviso. No se usa «inert» en toda la página
+  // porque obliga a recalcular los estilos de todo el documento y retrasa el primer pintado.
   const bloquear = (si) => {
-    raiz.classList.toggle("sg-aviso", si && !legal);
-    bloqueados.forEach((el) => { el.inert = false; });
-    bloqueados = [];
-    if (!si || legal) return;
-    bloqueados = Array.from(document.body.children).filter((el) => el !== aviso && el.tagName !== "SCRIPT" && !el.inert);
-    bloqueados.forEach((el) => { el.inert = true; });
+    modalAbierto = si && !legal;
+    raiz.classList.toggle("sg-aviso", modalAbierto);
   };
+
+  document.addEventListener("focusin", (e) => {
+    if (modalAbierto && aviso && !aviso.contains(e.target)) aviso.focus({ preventScroll: true });
+  });
 
   const cerrar = () => {
     if (aviso) aviso.hidden = true;
@@ -119,7 +121,12 @@ const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matc
     else aviso.removeAttribute("aria-modal");
     aviso.hidden = false;
     bloquear(modal);
-    if (foco) aviso.focus({ preventScroll: true });
+    if (foco === "despues") {
+      // Al cargar la página el foco se mueve tras el primer pintado, para no forzar el diseño antes
+      requestAnimationFrame(() => setTimeout(() => { if (!aviso.hidden) aviso.focus({ preventScroll: true }); }, 0));
+    } else if (foco) {
+      aviso.focus({ preventScroll: true });
+    }
   };
 
   const guardar = (v) => {
@@ -153,8 +160,10 @@ const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matc
 
   // Sin elección: aviso en cuanto se ejecuta este archivo (la página ya está desenfocada detrás).
   // Rechazado y sin cerrar: el recordatorio sigue en cada página.
+  // El aviso se crea justo después del primer pintado: el velo ya lo pone el CSS desde el <head>,
+  // así nada del aviso compite con el pintado del contenido principal (LCP).
   const elegido = leer();
-  if (!elegido) mostrar("inicial", !legal);
+  if (!elegido) requestAnimationFrame(() => setTimeout(() => mostrar("inicial", !legal), 0));
   else if (elegido.v === "denied" && !elegido.cerrado) mostrar("rechazado", false);
 })();
 
