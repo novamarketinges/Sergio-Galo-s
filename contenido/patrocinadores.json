@@ -37,7 +37,15 @@
     "sedes": {
       "sabadell": {
         "direccion": "Carrer de Bilbao, 1 · 08202 Sabadell",
-        "resenas": "5,0 en Google · 16 reseñas en la ficha de Sabadell"
+        "resenas": "5,0 en Google · 16 reseñas en la ficha de Sabadell",
+        "maps": {
+          "nombre": "Nova Marketing | Agencia SEO en Sabadell",
+          "direccion": "Carrer de Bilbao, 1, 08202 Sabadell, Barcelona",
+          "telefono": "644738270",
+          "coincide": true,
+          "manual": true,
+          "consultado": "2026-12-10"
+        }
       },
       "barcelona": {
         "direccion": "Carrer del General Mendoza, 10 · 08035 Barcelona",

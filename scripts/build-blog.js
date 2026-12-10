@@ -142,7 +142,7 @@ function readRanking(file, sponsors) {
   try { data = JSON.parse(fs.readFileSync(file, "utf8").replace(/^\uFEFF/, "")); } catch (e) { fail(name, "no es JSON válido · " + e.message); }
   for (const k of ["servicio", "ciudad", "fecha", "agencias"]) if (!data[k]) fail(name, `falta el campo "${k}"`);
   let r;
-  try { r = buildRanking(data, sponsors, { esc, slugify, SITE, ROOT, url: `/blog/${slug}/`, mes: MESES[Number(String(data.fecha).slice(5, 7)) - 1] }); } catch (e) { fail(name, e.message); }
+  try { r = buildRanking(data, sponsors, { esc, slugify, SITE, ROOT, url: `/blog/${slug}/`, mes: MESES[Number(String(data.actualizado || data.fecha).slice(5, 7)) - 1] }); } catch (e) { fail(name, e.message); }
   const done = processBody(r.body);
   return {
     slug,

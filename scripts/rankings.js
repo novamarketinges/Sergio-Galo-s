@@ -60,13 +60,16 @@ function mapsHtml(m, pad) {
   if (m.direccion) filas.push(`<li>${ICONO.dir}<span>${escHtml(m.direccion)}</span></li>`);
   if (m.telefono) filas.push(`<li>${ICONO.tel}<a href="tel:${String(m.telefono).replace(/[^+\d]/g, "")}">${escHtml(m.telefono)}</a></li>`);
   if (m.web) filas.push(`<li>${ICONO.web}<a href="${escHtml(m.web)}" target="_blank" rel="nofollow noopener">${escHtml(m.web)}</a></li>`);
+  // sin enlace a la ficha, búsqueda en Maps con el nombre y la dirección tal cual salen en la ficha
+  const url = m.url || "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent([m.nombre, m.direccion].filter(Boolean).join(" "));
   return `<div class="agency-data">
 ${pad}  <p class="agency-services-title">Ficha en Google Maps</p>
 ${pad}  <div class="agency-maps">
 ${m.nombre ? `${pad}    <p class="agency-maps-name">${escHtml(m.nombre)}</p>\n` : ""}${pad}    <ul class="agency-maps-rows">
 ${filas.map((f) => `${pad}      ${f}`).join("\n")}
 ${pad}    </ul>
-${m.url ? `${pad}    <a class="agency-maps-link" href="${escHtml(m.url)}" target="_blank" rel="nofollow noopener">Ver en Google Maps ↗</a>\n` : ""}${pad}  </div>
+${pad}    <a class="agency-maps-link" href="${escHtml(url)}" target="_blank" rel="nofollow noopener">Ver en Google Maps ↗</a>
+${pad}  </div>
 ${pad}</div>`;
 }
 
@@ -128,7 +131,7 @@ function buildRanking(data, sponsors, h) {
   const ciudad = data.ciudad;
   const ciudadSlug = slugify(ciudad);
   const t = (s) => s.replace(/\{ciudad\}/g, ciudad);
-  const year = data.fecha.slice(0, 4);
+  const year = (data.actualizado || data.fecha).slice(0, 4);
 
   /* ----- agencias: el patrocinador, si lo hay, ocupa siempre el puesto 1 ----- */
 
