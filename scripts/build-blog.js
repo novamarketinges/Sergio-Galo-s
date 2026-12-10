@@ -177,8 +177,10 @@ function head({ title, description, canonical, ogType, ogTitle, ogDescription, e
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   ${MARK}
-  <!-- Google Tag Manager: se carga con la primera interacción o 4 s después de cargar la página -->
-  <script>window.dataLayer=window.dataLayer||[];(function(w,d){var ok=0,ev=['scroll','pointerdown','keydown','touchstart','mousemove'];function gtm(){if(ok)return;ok=1;ev.forEach(function(e){w.removeEventListener(e,gtm)});w.dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});var j=d.createElement('script');j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id=GTM-5MJK9HXR';d.head.appendChild(j)}ev.forEach(function(e){w.addEventListener(e,gtm,{passive:true})});w.addEventListener('load',function(){setTimeout(gtm,4000)})})(window,document);</script>
+  <!-- Consentimiento de cookies (Consent Mode v2): sin aceptar el aviso, Google Analytics no guarda cookies. Sin elección guardada, la página se desenfoca hasta elegir (salvo en las páginas legales) -->
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)};(function(){var v=null;try{var c=JSON.parse(localStorage.getItem('sg_consent'));if(c&&Date.now()-c.ts<31536000000)v=c.v}catch(e){}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:v==='granted'?'granted':'denied'});if(v!=='granted'&&v!=='denied'&&location.pathname.indexOf('/politica-de-')!==0){var h=document.documentElement;h.classList.add('sg-aviso');addEventListener('load',function(){setTimeout(function(){if(!document.querySelector('.cookie-aviso'))h.classList.remove('sg-aviso')},3000)})}})();</script>
+  <!-- Google Tag Manager: se carga en cuanto termina de cargar la página, o antes si hay interacción -->
+  <script>window.dataLayer=window.dataLayer||[];(function(w,d){var ok=0,ev=['scroll','pointerdown','keydown','touchstart','mousemove'];function gtm(){if(ok)return;ok=1;ev.forEach(function(e){w.removeEventListener(e,gtm)});w.dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});var j=d.createElement('script');j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id=GTM-5MJK9HXR';d.head.appendChild(j)}ev.forEach(function(e){w.addEventListener(e,gtm,{passive:true})});w.addEventListener('load',gtm)})(window,document);</script>
   <!-- End Google Tag Manager -->
   <title>${esc(title)}</title>
   <meta name="description" content="${esc(description)}">
@@ -357,6 +359,7 @@ function footer(blogJsV) {
     </div>
     <div class="footer-bottom">
       <span>© ${new Date().getFullYear()} sergiogalos.es</span>
+      <nav class="footer-legal" aria-label="Legal"><a href="/politica-de-privacidad/">Política de privacidad</a><a href="/politica-de-cookies/">Política de cookies</a><button type="button" class="footer-cookies" data-cookie-settings>Configurar cookies</button></nav>
       <span>Consultor SEO · España</span>
     </div>
   </footer>

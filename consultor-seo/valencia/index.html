@@ -3,8 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <!-- Google Tag Manager: se carga con la primera interacción o 4 s después de cargar la página -->
-  <script>window.dataLayer=window.dataLayer||[];(function(w,d){var ok=0,ev=['scroll','pointerdown','keydown','touchstart','mousemove'];function gtm(){if(ok)return;ok=1;ev.forEach(function(e){w.removeEventListener(e,gtm)});w.dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});var j=d.createElement('script');j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id=GTM-5MJK9HXR';d.head.appendChild(j)}ev.forEach(function(e){w.addEventListener(e,gtm,{passive:true})});w.addEventListener('load',function(){setTimeout(gtm,4000)})})(window,document);</script>
+  <!-- Consentimiento de cookies (Consent Mode v2): sin aceptar el aviso, Google Analytics no guarda cookies. Sin elección guardada, la página se desenfoca hasta elegir (salvo en las páginas legales) -->
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)};(function(){var v=null;try{var c=JSON.parse(localStorage.getItem('sg_consent'));if(c&&Date.now()-c.ts<31536000000)v=c.v}catch(e){}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:v==='granted'?'granted':'denied'});if(v!=='granted'&&v!=='denied'&&location.pathname.indexOf('/politica-de-')!==0){var h=document.documentElement;h.classList.add('sg-aviso');addEventListener('load',function(){setTimeout(function(){if(!document.querySelector('.cookie-aviso'))h.classList.remove('sg-aviso')},3000)})}})();</script>
+  <!-- Google Tag Manager: se carga en cuanto termina de cargar la página, o antes si hay interacción -->
+  <script>window.dataLayer=window.dataLayer||[];(function(w,d){var ok=0,ev=['scroll','pointerdown','keydown','touchstart','mousemove'];function gtm(){if(ok)return;ok=1;ev.forEach(function(e){w.removeEventListener(e,gtm)});w.dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});var j=d.createElement('script');j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id=GTM-5MJK9HXR';d.head.appendChild(j)}ev.forEach(function(e){w.addEventListener(e,gtm,{passive:true})});w.addEventListener('load',gtm)})(window,document);</script>
   <!-- End Google Tag Manager -->
   <title>Consultor SEO Valencia | Sergio Galo&#x27;s</title>
   <meta name="description" content="Consultor SEO en Valencia para pymes, ecommerce y empresas exportadoras. Auditoría gratuita, trato directo y planes mensuales desde 300 €. Llama al 644 738 270.">
@@ -22,7 +24,7 @@
   <link rel="preload" href="/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 
-  <link rel="stylesheet" href="/styles.css?v=20261210b">
+  <link rel="stylesheet" href="/styles.css?v=20261210e">
 
   <script type="application/ld+json">
   {
@@ -650,6 +652,7 @@
     </div>
     <div class="footer-bottom">
       <span>© 2026 sergiogalos.es</span>
+      <nav class="footer-legal" aria-label="Legal"><a href="/politica-de-privacidad/">Política de privacidad</a><a href="/politica-de-cookies/">Política de cookies</a><button type="button" class="footer-cookies" data-cookie-settings>Configurar cookies</button></nav>
       <span>Consultor SEO · España</span>
     </div>
   </footer>
@@ -661,8 +664,16 @@
 (function () {
   var PREFIX = "sg_attr_";
   var mem = {};
+  // Sin consentimiento de analítica no se guarda nada en el navegador: los datos solo viven en memoria mientras dura la página
+  function consiente() {
+    try {
+      var c = JSON.parse(window.localStorage.getItem("sg_consent"));
+      return !!c && c.v === "granted" && Date.now() - c.ts < 365 * 24 * 60 * 60 * 1000;
+    } catch (e) { return false; }
+  }
   function store(kind) {
     try {
+      if (!consiente()) throw new Error("sin consentimiento");
       var s = kind === "local" ? window.localStorage : window.sessionStorage;
       s.setItem(PREFIX + "test", "1"); s.removeItem(PREFIX + "test");
       return s;
@@ -718,6 +729,17 @@
   session.pages = (parseInt(session.pages, 10) || 0) + 1;
   set(SS, "session", session);
 
+  // ---- si se acepta o se rechaza el aviso de cookies durante la visita
+  window.addEventListener("sg:consent", function () {
+    LS = store("local"); SS = store("session");
+    if (!consiente()) return;
+    for (var key in mem) {
+      if (!Object.prototype.hasOwnProperty.call(mem, key)) continue;
+      var tipo = key.indexOf("local") === 0 ? "local" : "session";
+      try { (tipo === "local" ? LS : SS).setItem(key.slice(tipo.length), mem[key]); } catch (e) {}
+    }
+  });
+
   // ---- al enviar un formulario con input[name="email"]
   function hidden(form, name, value) {
     var el = form.querySelector('input[name="' + name + '"]');
@@ -755,6 +777,6 @@
   }, true);
 })();
   </script>
-  <script src="/script.js?v=20261210b" defer></script>
+  <script src="/script.js?v=20261210e" defer></script>
 </body>
 </html>

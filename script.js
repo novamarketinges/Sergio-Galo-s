@@ -2,6 +2,162 @@
 
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+/* ---------- Aviso de cookies (Consent Mode v2) ----------
+   Va primero para que un fallo en otra parte del archivo no impida mostrarlo.
+   La elección se guarda 12 meses en localStorage (sg_consent). El valor por defecto
+   (denegado) se fija en el <head> de cada página antes de cargar Google Tag Manager.
+   Ese mismo script del <head> añade la clase sg-aviso a <html> cuando no hay elección,
+   para que la página salga desenfocada desde el primer pintado hasta que se elige. */
+
+(function () {
+  const CLAVE = "sg_consent";
+  const DOCE_MESES = 365 * 24 * 60 * 60 * 1000;
+  let aviso = null;
+  let origen = null;
+
+  const leer = () => {
+    try {
+      const c = JSON.parse(localStorage.getItem(CLAVE));
+      if (c && (c.v === "granted" || c.v === "denied") && Date.now() - c.ts < DOCE_MESES) return c;
+    } catch (e) { /* sin almacenamiento */ }
+    return null;
+  };
+
+  // Al rechazar se borran las cookies de Google Analytics y los datos de origen guardados
+  const borrarAnalitica = () => {
+    try {
+      localStorage.removeItem("sg_attr_first");
+      localStorage.removeItem("sg_attr_visits");
+      sessionStorage.removeItem("sg_attr_session");
+    } catch (e) { /* sin almacenamiento */ }
+    const dominio = location.hostname.replace(/^www\./, "");
+    document.cookie.split(";").forEach((par) => {
+      const nombre = par.split("=")[0].trim();
+      if (!/^_ga(_|$)/.test(nombre)) return;
+      document.cookie = nombre + "=; Max-Age=0; path=/";
+      document.cookie = nombre + "=; Max-Age=0; path=/; domain=." + dominio;
+    });
+  };
+
+  // En las páginas legales el aviso no bloquea nada: tienen que poder leerse antes de elegir
+  const legal = location.pathname.indexOf("/politica-de-") === 0;
+  const raiz = document.documentElement;
+  let bloqueados = [];
+
+  // Desenfoque detrás y resto de la página inactiva (ni clic ni teclado) mientras el aviso está abierto
+  const bloquear = (si) => {
+    raiz.classList.toggle("sg-aviso", si && !legal);
+    bloqueados.forEach((el) => { el.inert = false; });
+    bloqueados = [];
+    if (!si || legal) return;
+    bloqueados = Array.from(document.body.children).filter((el) => el !== aviso && el.tagName !== "SCRIPT" && !el.inert);
+    bloqueados.forEach((el) => { el.inert = true; });
+  };
+
+  const cerrar = () => {
+    if (aviso) aviso.hidden = true;
+    bloquear(false);
+    if (origen && document.contains(origen)) origen.focus();
+    origen = null;
+  };
+
+  const BOTON_ACEPTAR = '<button type="button" class="btn cookie-aceptar" data-consent="granted">Aceptar</button>';
+  const CARA_TRISTE =
+    '<svg class="cookie-triste" viewBox="0 0 64 64" width="52" height="52" aria-hidden="true" focusable="false">' +
+    '<circle cx="32" cy="32" r="30" fill="#ffcc4d"/>' +
+    '<path d="M12 20 L24 14.5 M52 20 L40 14.5" stroke="#0b1526" stroke-width="3.2" stroke-linecap="round" fill="none"/>' +
+    '<circle cx="20" cy="26" r="3.4" fill="#0b1526"/><circle cx="44" cy="26" r="3.4" fill="#0b1526"/>' +
+    '<path d="M17 30 h6 v17 a3 3 0 0 1 -6 0 z M41 30 h6 v17 a3 3 0 0 1 -6 0 z" fill="#8fd0ff"/>' +
+    '<path d="M24.5 52 Q32 37 39.5 52 Q32 48.5 24.5 52 Z" fill="#0b1526"/>' +
+    '<path class="lagrima" d="M20 46 C17.5 51 17.5 53.5 20 55 C22.5 53.5 22.5 51 20 46 Z" fill="#3d8bfd"/>' +
+    '<path class="lagrima lagrima-2" d="M44 46 C41.5 51 41.5 53.5 44 55 C46.5 53.5 46.5 51 44 46 Z" fill="#3d8bfd"/>' +
+    "</svg>";
+
+  // "inicial": aviso con desenfoque detrás. "rechazado": recordatorio con la cara triste, sin bloquear la página
+  const PLANTILLAS = {
+    inicial:
+      '<p class="cookie-aviso-titulo" id="cookie-aviso-titulo">Cookies de analítica</p>' +
+      '<p class="cookie-aviso-texto" id="cookie-aviso-texto">Uso cookies de Google Analytics y guardo en tu navegador desde dónde llegas a la web. Me sirve para saber qué páginas se leen y qué canales traen contactos. Solo se activan si aceptas, y puedes cambiar tu elección cuando quieras en «Configurar cookies», al pie de la página. Más información en la <a href="/politica-de-cookies/">política de cookies</a>.</p>' +
+      '<div class="cookie-aviso-botones">' +
+      '<button type="button" class="btn cookie-rechazar" data-consent="denied">Rechazar</button>' +
+      BOTON_ACEPTAR +
+      "</div>",
+    rechazado:
+      '<button type="button" class="cookie-cerrar" data-cookie-cerrar aria-label="Cerrar este aviso">×</button>' +
+      '<div class="cookie-aviso-cabeza">' + CARA_TRISTE +
+      '<p class="cookie-aviso-titulo" id="cookie-aviso-titulo">Vaya, me dejas a ciegas</p></div>' +
+      '<p class="cookie-aviso-texto" id="cookie-aviso-texto">Respeto tu decisión y no guardo ninguna cookie de analítica. Si cambias de opinión, acéptalas aquí y me ayudarás a saber qué contenido te sirve.</p>' +
+      '<div class="cookie-aviso-botones is-solo">' + BOTON_ACEPTAR + "</div>",
+  };
+
+  const crear = () => {
+    aviso = document.createElement("div");
+    aviso.setAttribute("role", "dialog");
+    aviso.setAttribute("aria-labelledby", "cookie-aviso-titulo");
+    aviso.setAttribute("aria-describedby", "cookie-aviso-texto");
+    aviso.tabIndex = -1;
+    aviso.addEventListener("click", (e) => {
+      const b = e.target.closest("[data-consent]");
+      if (b) guardar(b.getAttribute("data-consent"));
+      else if (e.target.closest("[data-cookie-cerrar]")) descartar();
+    });
+    // Escape solo cierra si ya hay una elección guardada: en la primera visita hay que elegir
+    aviso.addEventListener("keydown", (e) => {
+      if (e.key !== "Escape" || !leer()) return;
+      if (aviso.classList.contains("is-rechazado")) descartar();
+      else cerrar();
+    });
+    document.body.insertBefore(aviso, document.body.firstChild);
+  };
+
+  const mostrar = (estado, foco) => {
+    if (!aviso) crear();
+    const modal = estado === "inicial" && !legal;
+    aviso.className = "cookie-aviso" + (estado === "rechazado" ? " is-rechazado" : "");
+    aviso.innerHTML = PLANTILLAS[estado];
+    if (modal) aviso.setAttribute("aria-modal", "true");
+    else aviso.removeAttribute("aria-modal");
+    aviso.hidden = false;
+    bloquear(modal);
+    if (foco) aviso.focus({ preventScroll: true });
+  };
+
+  const guardar = (v) => {
+    const c = { v, ts: Date.now() };
+    try { localStorage.setItem(CLAVE, JSON.stringify(c)); } catch (e) { /* sin almacenamiento */ }
+    if (typeof window.gtag === "function") window.gtag("consent", "update", { analytics_storage: v });
+    if (v === "denied") borrarAnalitica();
+    try { window.dispatchEvent(new CustomEvent("sg:consent", { detail: c })); } catch (e) { /* navegador antiguo */ }
+    // Al rechazar, la página queda libre pero el recordatorio sigue a la vista por si cambia de opinión
+    if (v === "denied") mostrar("rechazado", true);
+    else cerrar();
+  };
+
+  // La × del recordatorio: se guarda que lo ha cerrado y no vuelve a salir (la elección sigue siendo rechazar)
+  const descartar = () => {
+    const c = leer();
+    if (c) {
+      try { localStorage.setItem(CLAVE, JSON.stringify(Object.assign({}, c, { cerrado: true }))); } catch (e) { /* sin almacenamiento */ }
+    }
+    cerrar();
+  };
+
+  // «Configurar cookies» del pie y de la política de cookies
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-cookie-settings]");
+    if (!b) return;
+    e.preventDefault();
+    origen = b;
+    mostrar("inicial", true);
+  });
+
+  // Sin elección: aviso en cuanto se ejecuta este archivo (la página ya está desenfocada detrás).
+  // Rechazado y sin cerrar: el recordatorio sigue en cada página.
+  const elegido = leer();
+  if (!elegido) mostrar("inicial", !legal);
+  else if (elegido.v === "denied" && !elegido.cerrado) mostrar("rechazado", false);
+})();
+
 /* ---------- Barra de búsqueda: consultas que escriben tus clientes ---------- */
 
 const DEFAULT_QUERIES = [
