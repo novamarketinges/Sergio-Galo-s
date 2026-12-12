@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- generado por scripts/build-blog.js · no editar a mano -->
+  <!-- Consentimiento de cookies (Consent Mode v2): sin aceptar el aviso, Google Analytics no guarda cookies. Sin elección guardada, la página se desenfoca hasta elegir (salvo en las páginas legales) -->
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)};(function(){var v=null;try{var c=JSON.parse(localStorage.getItem('sg_consent'));if(c&&Date.now()-c.ts<31536000000)v=c.v}catch(e){}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:v==='granted'?'granted':'denied'});if(v!=='granted'&&v!=='denied'&&location.pathname.indexOf('/politica-de-')!==0){var h=document.documentElement;h.classList.add('sg-aviso');addEventListener('load',function(){setTimeout(function(){if(!document.querySelector('.cookie-aviso'))h.classList.remove('sg-aviso')},3000)})}})();</script>
+  <!-- Google Tag Manager: se carga al terminar de cargar la página y después del primer pintado con contenido (FCP), o antes si hay interacción -->
+  <script>window.dataLayer=window.dataLayer||[];(function(w,d){var ok=0,ev=['scroll','pointerdown','keydown','touchstart','mousemove'];function gtm(){if(ok)return;ok=1;ev.forEach(function(e){w.removeEventListener(e,gtm)});w.dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});var j=d.createElement('script');j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id=GTM-5MJK9HXR';d.head.appendChild(j)}ev.forEach(function(e){w.addEventListener(e,gtm,{passive:true})});w.addEventListener('load',function(){var P=w.PerformanceObserver;if(P&&P.supportedEntryTypes&&P.supportedEntryTypes.indexOf('paint')>-1){new P(function(l,o){if(l.getEntriesByName('first-contentful-paint').length){o.disconnect();setTimeout(gtm,0)}}).observe({type:'paint',buffered:true})}else{gtm()}})})(window,document);</script>
+  <!-- End Google Tag Manager -->
+  <title>Robots.txt explicado con ejemplos y errores comunes | Sergio Galo's</title>
+  <meta name="description" content="Qué hace el archivo robots.txt, qué no puede hacer, cómo se escribe y los errores que más veo al revisar webs de pequeñas empresas, con ejemplos listos para adaptar.">
+  <link rel="canonical" href="https://sergiogalos.es/blog/robots-txt-guia/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Robots.txt: qué es, para qué sirve y errores que conviene evitar">
+  <meta property="og:description" content="Un archivo de pocas líneas que decide qué puede rastrear Google en tu web. Cómo se escribe, qué límites tiene y los fallos que más se repiten.">
+  <meta property="og:url" content="https://sergiogalos.es/blog/robots-txt-guia/">
+  <meta property="og:image" content="https://sergiogalos.es/images/consultor-seo.png">
+  <meta property="og:locale" content="es_ES">
+  <meta property="article:published_time" content="2026-12-12">
+  <meta property="article:modified_time" content="2026-12-12">
+  <meta property="article:section" content="SEO técnico">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232140e8'/%3E%3Ctext x='32' y='44' font-family='Arial,sans-serif' font-size='36' font-weight='bold' fill='white' text-anchor='middle'%3En%3C/text%3E%3C/svg%3E">
+
+  <link rel="preload" href="/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+
+  <link rel="stylesheet" href="/styles.css?v=20261210f">
+  <link rel="stylesheet" href="/blog/blog.css?v=7d5c83f1">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://sergiogalos.es/#website",
+      "url": "https://sergiogalos.es/",
+      "name": "sergiogalos.es",
+      "inLanguage": "es-ES",
+      "publisher": {
+        "@id": "https://sergiogalos.es/#negocio"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://sergiogalos.es/blog/robots-txt-guia/#articulo",
+      "headline": "Robots.txt: qué es, para qué sirve y errores que conviene evitar",
+      "description": "Qué hace el archivo robots.txt, qué no puede hacer, cómo se escribe y los errores que más veo al revisar webs de pequeñas empresas, con ejemplos listos para adaptar.",
+      "url": "https://sergiogalos.es/blog/robots-txt-guia/",
+      "mainEntityOfPage": "https://sergiogalos.es/blog/robots-txt-guia/",
+      "inLanguage": "es-ES",
+      "datePublished": "2026-12-12",
+      "dateModified": "2026-12-12",
+      "articleSection": "SEO técnico",
+      "wordCount": 1347,
+      "image": "https://sergiogalos.es/images/consultor-seo.png",
+      "author": {
+        "@type": "Person",
+        "@id": "https://sergiogalos.es/sobre-mi/#persona",
+        "name": "Sergio García",
+        "url": "https://sergiogalos.es/sobre-mi/"
+      },
+      "publisher": {
+        "@id": "https://sergiogalos.es/#negocio"
+      },
+      "isPartOf": {
+        "@id": "https://sergiogalos.es/blog/#blog"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://sergiogalos.es/blog/robots-txt-guia/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://sergiogalos.es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://sergiogalos.es/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Robots.txt: qué es, para qué sirve y errores que conviene evitar",
+          "item": "https://sergiogalos.es/blog/robots-txt-guia/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Es obligatorio tener un archivo robots.txt?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Si el archivo no existe, los buscadores entienden que pueden rastrear toda la web. Aun así conviene tenerlo, aunque solo sea para indicar dónde está el sitemap y para que el servidor no devuelva un error cada vez que un rastreador lo pide."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo usar robots.txt para que una página no salga en Google?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No es la herramienta adecuada. Una URL bloqueada puede seguir apareciendo en los resultados si otras páginas la enlazan, normalmente sin descripción. Para que no aparezca hay que permitir el rastreo y añadir una etiqueta noindex, o proteger la página con contraseña."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto tarda Google en ver los cambios del archivo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Google guarda una copia del archivo y la renueva con frecuencia, por lo general en torno a un día. Desde el informe de robots.txt de Search Console puedes pedir que lo vuelva a leer si has corregido un error urgente."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Sirve para bloquear a los rastreadores de inteligencia artificial?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sirve con los que declaran respetarlo. Varias empresas de inteligencia artificial publican el nombre de su rastreador para que puedas bloquearlo con una regla propia. El archivo es una petición y no una barrera técnica, de modo que un robot que decida ignorarlo podrá entrar igualmente."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5MJK9HXR"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+
+  <div class="read-progress" aria-hidden="true"><i></i></div>
+
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="/" class="wordmark" aria-label="sergiogalos.es · inicio">sergiogalos<span class="tld">.es</span></a>
+      <nav aria-label="Principal">
+        <ul class="nav-links">
+          <li class="nav-item"><a href="/#servicios">Servicios</a></li>
+          <li class="nav-item"><a href="/#especializaciones">Especializaciones</a></li>
+          <li class="nav-item"><a href="/#metodo">Método</a></li>
+          <li class="nav-item"><a href="/#planes">Planes</a></li>
+          <li class="nav-item"><a href="/casos-de-exito/">Casos</a></li>
+          <li class="nav-item"><a href="/blog/">Blog</a></li>
+          <li class="nav-item"><a href="/sobre-mi/">Sobre mí</a></li>
+          <li><a class="btn btn-primary btn-sm" href="/contacto/">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <article class="post">
+
+      <!-- ================= CABECERA ================= -->
+      <header class="container post-head">
+        <nav class="crumbs" aria-label="Migas de pan">
+          <a href="/">Inicio</a><span>›</span><a href="/blog/">Blog</a><span>›</span><span aria-current="page">SEO técnico</span>
+        </nav>
+        <div class="post-head-grid">
+          <div class="post-head-copy">
+            <div class="post-meta-top"><a class="chip chip-err" href="/blog/?tema=seo-tecnico">SEO técnico</a><span>7 min de lectura</span></div>
+            <h1 class="post-title">Robots.txt: qué es, para qué sirve y errores que conviene evitar</h1>
+            <p class="post-dek">Un archivo de pocas líneas que decide qué puede rastrear Google en tu web. Cómo se escribe, qué límites tiene y los fallos que más se repiten.</p>
+            <div class="post-byline">
+              <img src="/images/sergio-garcia-avatar.webp" alt="" width="48" height="48">
+              <p><a href="/sobre-mi/" rel="author">Sergio García</a><span>Consultor SEO · <time datetime="2026-12-12">12 de diciembre de 2026</time></span></p>
+            </div>
+          </div>
+          <figure class="post-cover cover" aria-hidden="true"><svg viewBox="0 0 400 240">
+  <rect class="cv-panel" x="56" y="26" width="288" height="188" rx="14"/>
+  <text x="74" y="53">robots.txt · raíz del dominio</text>
+  <rect class="cv-soft" x="72" y="64" width="256" height="29" rx="8"/>
+  <text class="cv-t-ink" x="84" y="82">User-agent: *</text>
+  <rect class="cv-soft" x="72" y="99" width="256" height="29" rx="8"/>
+  <text class="cv-t-ink" x="84" y="117">Disallow: /carrito/</text>
+  <rect class="cv-err-bg" x="258" y="105" width="60" height="17" rx="8.5"/><text class="cv-t-err" x="288" y="117" text-anchor="middle">bloquea</text>
+  <rect class="cv-soft" x="72" y="134" width="256" height="29" rx="8"/>
+  <text class="cv-t-ink" x="84" y="152">Disallow: /*?orden=</text>
+  <rect class="cv-err-bg" x="258" y="140" width="60" height="17" rx="8.5"/><text class="cv-t-err" x="288" y="152" text-anchor="middle">bloquea</text>
+  <rect class="cv-soft" x="72" y="169" width="256" height="29" rx="8"/>
+  <text class="cv-t-ink" x="84" y="187">Allow: /</text>
+  <rect class="cv-ok-bg" x="258" y="175" width="60" height="17" rx="8.5"/><text class="cv-t-ok" x="288" y="187" text-anchor="middle">permite</text>
+</svg></figure>
+        </div>
+      </header>
+
+      <!-- ================= CUERPO ================= -->
+      <div class="post-body-band">
+        <div class="container post-layout">
+
+          <aside class="post-aside">
+            <details class="post-toc" open>
+              <summary>En este artículo</summary>
+              <nav aria-label="Índice del artículo">
+                <ol>
+                  <li><a href="#que-es-y-donde-se-encuentra">Qué es y dónde se encuentra</a></li>
+                  <li><a href="#las-directivas-que-vas-a-usar">Las directivas que vas a usar</a></li>
+                  <li><a href="#lo-que-robots-txt-no-puede-hacer">Lo que robots.txt no puede hacer</a></li>
+                  <li><a href="#ejemplos-que-puedes-adaptar">Ejemplos que puedes adaptar</a></li>
+                  <li><a href="#errores-que-encuentro-con-mas-frecuencia">Errores que encuentro con más frecuencia</a></li>
+                  <li><a href="#como-comprobar-que-funciona">Cómo comprobar que funciona</a></li>
+                  <li><a href="#cuando-merece-la-pena-tocarlo">Cuándo merece la pena tocarlo</a></li>
+                  <li><a href="#preguntas-frecuentes">Preguntas frecuentes</a></li>
+                </ol>
+              </nav>
+            </details>
+            <div class="post-aside-cta">
+              <strong>¿Quieres saber cómo está tu web?</strong>
+              <p>Te envío un diagnóstico con las tres acciones con más impacto para tu caso. Gratis y sin compromiso.</p>
+              <a class="btn btn-primary btn-sm" href="#contacto">Pedir auditoría gratuita</a>
+            </div>
+          </aside>
+
+          <div class="post-content">
+            <aside class="post-takeaways" aria-label="Resumen del artículo">
+              <p class="post-takeaways-title">En resumen</p>
+              <ul>
+                <li>El robots.txt controla qué URLs pueden visitar los rastreadores. No controla qué páginas aparecen en Google.</li>
+                <li>Para sacar una página de los resultados se usa la etiqueta noindex, y para que Google pueda leerla esa página no debe estar bloqueada en robots.txt.</li>
+                <li>La mayoría de webs pequeñas necesita un archivo muy corto. Cuantas más reglas tiene, más fácil es bloquear algo importante sin darse cuenta.</li>
+              </ul>
+            </aside>
+
+            <div class="prose">
+<p>El robots.txt es un archivo de texto que vive en la raíz de tu dominio y les indica a los rastreadores qué partes de la web pueden visitar. Suele tener menos de diez líneas, casi nadie lo abre después de publicar la web y una sola línea mal puesta puede dejar todo el sitio fuera del alcance de Google. Por eso es lo primero que miro cuando una web ha perdido tráfico de golpe.</p>
+
+<p>En esta guía explico qué hace, qué límites tiene y cómo escribirlo sin sustos. No hace falta saber programar para entenderlo.</p>
+
+<h2 id="que-es-y-donde-se-encuentra">Qué es y dónde se encuentra</h2>
+
+<p>Cuando un rastreador como Googlebot llega a tu web, antes de pedir ninguna página busca el archivo en una dirección fija, que es el dominio seguido de <code>/robots.txt</code>. Si lo encuentra, lee las reglas y decide qué URLs puede solicitar. Si no existe, entiende que no hay restricciones.</p>
+
+<p>Hay tres detalles que conviene tener claros desde el principio.</p>
+
+<ul>
+  <li><strong>Solo vale en la raíz.</strong> Un robots.txt colocado dentro de una carpeta no tiene ningún efecto.</li>
+  <li><strong>Cada subdominio tiene el suyo.</strong> El archivo de <code>www.example.com</code> no se aplica a <code>tienda.example.com</code> ni al revés.</li>
+  <li><strong>Es público.</strong> Cualquiera puede leerlo escribiendo la dirección en el navegador. Puedes ver el tuyo ahora mismo.</li>
+</ul>
+
+<h2 id="las-directivas-que-vas-a-usar">Las directivas que vas a usar</h2>
+
+<p>El archivo se organiza en grupos. Cada grupo empieza indicando a qué rastreador se dirige y sigue con las rutas que ese rastreador puede o no puede visitar.</p>
+
+<div class="table-wrap"><table>
+  <thead>
+    <tr><th>Directiva</th><th>Qué hace</th><th>Ejemplo</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>User-agent</td><td>Indica a qué rastreador se aplican las reglas que vienen debajo. El asterisco significa todos</td><td><code>User-agent: *</code></td></tr>
+    <tr><td>Disallow</td><td>Pide que no se rastreen las URLs que empiezan por esa ruta</td><td><code>Disallow: /carrito/</code></td></tr>
+    <tr><td>Allow</td><td>Abre una excepción dentro de una ruta bloqueada</td><td><code>Allow: /wp-admin/admin-ajax.php</code></td></tr>
+    <tr><td>Sitemap</td><td>Señala la dirección completa del sitemap XML</td><td><code>Sitemap: https://www.example.com/sitemap.xml</code></td></tr>
+  </tbody>
+</table></div>
+
+<p>Google admite además dos comodines. El asterisco equivale a cualquier secuencia de caracteres y el símbolo del dólar marca el final de la URL. Con ellos se pueden escribir reglas como <code>Disallow: /*?orden=</code>, que afecta a cualquier dirección que contenga ese parámetro, o <code>Disallow: /*.pdf$</code>, que afecta a las que terminan en esa extensión.</p>
+
+<p>Cuando dos reglas se contradicen, Google aplica la más específica, que en la práctica es la que tiene la ruta más larga. El orden de las líneas dentro del grupo no cambia el resultado. Las rutas distinguen entre mayúsculas y minúsculas, así que <code>/Blog/</code> y <code>/blog/</code> son direcciones distintas para el archivo.</p>
+
+<h2 id="lo-que-robots-txt-no-puede-hacer">Lo que robots.txt no puede hacer</h2>
+
+<p>La mayor parte de los problemas que encuentro nacen de pedirle al archivo algo para lo que no sirve.</p>
+
+<h3>No saca páginas de Google</h3>
+<p>Bloquear el rastreo de una URL impide que Google lea su contenido, pero no impide que la indexe. Si otras páginas la enlazan, puede aparecer en los resultados con la dirección y poco más. Para retirar una página del índice se usa la etiqueta meta robots con el valor <code>noindex</code>, y aquí viene la trampa. Google solo ve esa etiqueta si puede entrar en la página. Si bloqueas la URL en robots.txt y además le pones noindex, nunca llegará a leer la segunda instrucción.</p>
+
+<h3>No protege información</h3>
+<p>El archivo es una petición de buena conducta. Los buscadores serios la respetan, pero no hay nada técnico que impida el acceso. Además, al ser público, listar en él carpetas privadas equivale a publicar un mapa de lo que quieres esconder. Lo que no debe verse se protege con contraseña o se retira del servidor.</p>
+
+<h3>No admite todas las instrucciones que circulan por ahí</h3>
+<p>Google dejó de admitir hace años la directiva noindex dentro de robots.txt y tampoco hace caso de <code>Crawl-delay</code>, que otros buscadores sí interpretan. Si copias un archivo de un tutorial antiguo, es probable que lleve líneas que hoy no hacen nada.</p>
+
+<div class="callout">
+  <span class="callout-title">La regla para no equivocarse</span>
+  Robots.txt decide qué se rastrea. La etiqueta noindex decide qué se indexa. Son dos herramientas distintas y casi nunca deben aplicarse a la vez sobre la misma URL.
+</div>
+
+<h2 id="ejemplos-que-puedes-adaptar">Ejemplos que puedes adaptar</h2>
+
+<p>Para una web corporativa sin zonas privadas ni buscador interno, el archivo puede ser así de corto. Un <code>Disallow</code> vacío significa que no se bloquea nada.</p>
+
+<pre><code>User-agent: *
+Disallow:
+
+Sitemap: https://www.example.com/sitemap.xml</code></pre>
+
+<p>En una tienda online tiene sentido evitar que los rastreadores pierdan tiempo en el carrito, la cuenta de cliente y las combinaciones de ordenación de los listados.</p>
+
+<pre><code>User-agent: *
+Disallow: /carrito/
+Disallow: /mi-cuenta/
+Disallow: /*?orden=
+
+Sitemap: https://www.example.com/sitemap.xml</code></pre>
+
+<p>Y este es el que WordPress genera por defecto, que bloquea el panel de administración y deja abierta la única dirección de esa carpeta que la parte pública necesita.</p>
+
+<pre><code>User-agent: *
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php</code></pre>
+
+<p>Las rutas de los ejemplos son orientativas. Antes de copiar nada, comprueba cómo se llaman esas secciones en tu web, porque cada plataforma usa sus propias direcciones.</p>
+
+<h2 id="errores-que-encuentro-con-mas-frecuencia">Errores que encuentro con más frecuencia</h2>
+
+<ol>
+  <li><strong>El bloqueo total heredado del desarrollo.</strong> Mientras se construye una web es habitual cerrarla con <code>Disallow: /</code>. Si esa línea llega a la versión publicada, Google deja de rastrear todas las páginas. Es el error más grave y también el más fácil de comprobar.</li>
+  <li><strong>Bloquear CSS y JavaScript.</strong> Google necesita esos archivos para ver la página como la ve un usuario. Si las carpetas de recursos del tema o de los plugins están bloqueadas, puede interpretar mal el contenido o la versión móvil.</li>
+  <li><strong>Bloquear páginas que tienen noindex.</strong> Lo he explicado arriba. La página se queda indexada porque Google no puede leer la orden de retirarla.</li>
+  <li><strong>Reglas demasiado amplias.</strong> Una línea como <code>Disallow: /p</code> no bloquea solo una carpeta. Bloquea todo lo que empiece por esa letra, incluidas <code>/productos/</code> y <code>/precios/</code>. Termina siempre las carpetas con una barra.</li>
+  <li><strong>Olvidar que cada subdominio va aparte.</strong> Tras una migración a un subdominio nuevo, el archivo antiguo no viaja con el contenido.</li>
+  <li><strong>Un servidor que falla al entregar el archivo.</strong> Si la dirección del robots.txt devuelve un error de servidor, Google puede frenar el rastreo de toda la web hasta que vuelva a responder. Que el archivo no exista no es un problema. Que dé error sí lo es.</li>
+</ol>
+
+<div class="callout callout-warn">
+  <span class="callout-title">Antes de publicar un rediseño</span>
+  Abre el robots.txt de la web nueva en el navegador el mismo día del lanzamiento. Se tarda diez segundos y evita el fallo que más tráfico hace perder en un cambio de web.
+</div>
+
+<h2 id="como-comprobar-que-funciona">Cómo comprobar que funciona</h2>
+
+<p>Search Console tiene un informe de robots.txt dentro de los ajustes de la propiedad. Muestra qué archivos ha encontrado Google en tu dominio, cuándo los leyó por última vez y si detectó errores o avisos al interpretarlos. Desde ahí también puedes pedir una nueva lectura cuando hayas hecho un cambio.</p>
+
+<p>Para saber si una página concreta está afectada, usa la inspección de URLs. Pega la dirección y mira el apartado de rastreo. Si el archivo la bloquea, lo indica de forma expresa. El informe de páginas también agrupa las URLs afectadas bajo el motivo de bloqueo por robots.txt, y merece la pena repasar esa lista de vez en cuando por si se ha colado alguna página que te interesa posicionar.</p>
+
+<p>Una última comprobación útil es rastrear la web con una herramienta como Screaming Frog, que marca cada URL bloqueada y la línea exacta que la bloquea. Es uno de los puntos que reviso en el segundo paso de una <a href="/blog/auditoria-seo-paso-a-paso/">auditoría SEO</a>.</p>
+
+<h2 id="cuando-merece-la-pena-tocarlo">Cuándo merece la pena tocarlo</h2>
+
+<p>En una web de servicios con unas decenas de páginas, casi nunca. El archivo por defecto de tu gestor de contenidos más la línea del sitemap es suficiente, y cada regla añadida es una oportunidad de equivocarse.</p>
+
+<p>La cosa cambia en webs grandes. Tiendas con filtros que generan miles de combinaciones, buscadores internos o calendarios con páginas infinitas hacen que Google dedique su tiempo a URLs sin valor. Ahí el robots.txt es la forma más directa de orientar el rastreo hacia lo que importa, siempre después de analizar qué se está rastreando de verdad.</p>
+
+<p>Si no tienes claro qué está bloqueando el tuyo o sospechas que una caída de tráfico viene de ahí, lo reviso dentro de mi servicio de <a href="/consultor-seo-tecnico/">SEO técnico</a>.</p>
+            </div>
+
+            <section class="post-faq">
+              <h2 id="preguntas-frecuentes">Preguntas frecuentes</h2>
+              <div class="faq-list">
+                <details class="faq-item">
+                  <summary><h3>¿Es obligatorio tener un archivo robots.txt?</h3></summary>
+                  <p class="faq-body">No. Si el archivo no existe, los buscadores entienden que pueden rastrear toda la web. Aun así conviene tenerlo, aunque solo sea para indicar dónde está el sitemap y para que el servidor no devuelva un error cada vez que un rastreador lo pide.</p>
+                </details>
+                <details class="faq-item">
+                  <summary><h3>¿Puedo usar robots.txt para que una página no salga en Google?</h3></summary>
+                  <p class="faq-body">No es la herramienta adecuada. Una URL bloqueada puede seguir apareciendo en los resultados si otras páginas la enlazan, normalmente sin descripción. Para que no aparezca hay que permitir el rastreo y añadir una etiqueta noindex, o proteger la página con contraseña.</p>
+                </details>
+                <details class="faq-item">
+                  <summary><h3>¿Cuánto tarda Google en ver los cambios del archivo?</h3></summary>
+                  <p class="faq-body">Google guarda una copia del archivo y la renueva con frecuencia, por lo general en torno a un día. Desde el informe de robots.txt de Search Console puedes pedir que lo vuelva a leer si has corregido un error urgente.</p>
+                </details>
+                <details class="faq-item">
+                  <summary><h3>¿Sirve para bloquear a los rastreadores de inteligencia artificial?</h3></summary>
+                  <p class="faq-body">Sirve con los que declaran respetarlo. Varias empresas de inteligencia artificial publican el nombre de su rastreador para que puedas bloquearlo con una regla propia. El archivo es una petición y no una barrera técnica, de modo que un robot que decida ignorarlo podrá entrar igualmente.</p>
+                </details>
+              </div>
+            </section>
+
+            <div class="post-share">
+              <span class="post-share-label">Compartir</span>
+              <button type="button" data-copy-link>Copiar enlace</button>
+              <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fsergiogalos.es%2Fblog%2Frobots-txt-guia%2F" target="_blank" rel="noopener nofollow">LinkedIn</a>
+              <a href="https://wa.me/?text=Robots.txt%3A%20qu%C3%A9%20es%2C%20para%20qu%C3%A9%20sirve%20y%20errores%20que%20conviene%20evitar%20https%3A%2F%2Fsergiogalos.es%2Fblog%2Frobots-txt-guia%2F" target="_blank" rel="noopener nofollow">WhatsApp</a>
+            </div>
+
+            <div class="post-author">
+              <img src="/images/sergio-garcia-avatar.webp" alt="Sergio García, consultor SEO" width="76" height="76" loading="lazy">
+              <div>
+                <p class="post-author-kicker">Escrito por</p>
+                <p class="post-author-name">Sergio García</p>
+                <p class="post-author-bio">Consultor SEO independiente desde 2021. Trabajo con ecommerce, negocios locales y empresas B2B en auditoría técnica, contenidos y SEO local, con trato directo y sin intermediarios.</p>
+                <p class="post-author-links"><a href="/sobre-mi/">Sobre mí →</a><a href="/casos-de-exito/">Casos de éxito →</a></p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </article>
+
+    <!-- ================= RELACIONADOS ================= -->
+    <section class="section post-related" id="relacionados">
+      <div class="container">
+        <div class="post-related-head">
+          <h2>Sigue leyendo</h2>
+          <a href="/blog/">Ver todos los artículos →</a>
+        </div>
+        <div class="blog-grid is-filtered">
+          <article class="post-card" data-tema="seo-tecnico">
+            <a class="post-card-cover cover" href="/blog/auditoria-seo-paso-a-paso/" tabindex="-1" aria-hidden="true"><svg viewBox="0 0 400 240">
+  <rect class="cv-panel" x="56" y="26" width="288" height="188" rx="14"/>
+  <text x="74" y="53">auditoría · 142 URLs rastreadas</text>
+  <rect class="cv-soft" x="72" y="64" width="256" height="29" rx="8"/>
+  <text class="cv-b cv-t-ink" x="84" y="83">Indexación</text>
+  <rect class="cv-ok-bg" x="258" y="70" width="60" height="17" rx="8.5"/><text class="cv-t-ok" x="288" y="82" text-anchor="middle">correcto</text>
+  <rect class="cv-soft" x="72" y="99" width="256" height="29" rx="8"/>
+  <text class="cv-b cv-t-ink" x="84" y="118">Enlazado interno</text>
+  <rect class="cv-warn-bg" x="258" y="105" width="60" height="17" rx="8.5"/><text class="cv-t-warn" x="288" y="117" text-anchor="middle">revisar</text>
+  <rect class="cv-soft" x="72" y="134" width="256" height="29" rx="8"/>
+  <text class="cv-b cv-t-ink" x="84" y="153">Contenido duplicado</text>
+  <rect class="cv-err-bg" x="258" y="140" width="60" height="17" rx="8.5"/><text class="cv-t-err" x="288" y="152" text-anchor="middle">crítico</text>
+  <rect class="cv-soft" x="72" y="169" width="256" height="29" rx="8"/>
+  <text class="cv-b cv-t-ink" x="84" y="188">Velocidad en móvil</text>
+  <rect class="cv-ok-bg" x="258" y="175" width="60" height="17" rx="8.5"/><text class="cv-t-ok" x="288" y="187" text-anchor="middle">correcto</text>
+</svg></a>
+            <div class="post-card-body">
+              <div class="post-card-meta"><span class="chip chip-err">SEO técnico</span><span>6 min de lectura</span></div>
+              <h3><a href="/blog/auditoria-seo-paso-a-paso/">Cómo hacer una auditoría SEO paso a paso</a></h3>
+              <p class="post-card-excerpt">Los seis bloques que reviso en cualquier web antes de proponer una sola acción, en el orden en que conviene mirarlos y con un método para decidir qué se arregla primero.</p>
+              <div class="post-card-foot"><time datetime="2026-12-10">10 dic 2026</time><span class="post-card-more" aria-hidden="true">Leer artículo →</span></div>
+            </div>
+          </article>
+          <article class="post-card" data-tema="seo-tecnico">
+            <a class="post-card-cover cover" href="/blog/core-web-vitals/" tabindex="-1" aria-hidden="true"><svg viewBox="0 0 400 240">
+  <rect class="cv-panel" x="44" y="38" width="312" height="164" rx="14"/>
+  <text x="62" y="64">datos de campo · móvil · 28 días</text>
+  <g transform="translate(108 122)">
+    <circle class="cv-ring-bg" r="27"/><circle class="cv-ring" r="27" stroke-dasharray="136 170" transform="rotate(-90)"/>
+    <text class="cv-big" y="6" text-anchor="middle" style="font-size:15px">1,9 s</text>
+    <text y="52" text-anchor="middle" class="cv-t-ink">LCP</text>
+  </g>
+  <g transform="translate(200 122)">
+    <circle class="cv-ring-bg" r="27"/><circle class="cv-ring is-warn" r="27" stroke-dasharray="96 170" transform="rotate(-90)"/>
+    <text class="cv-big" y="6" text-anchor="middle" style="font-size:15px">260</text>
+    <text y="52" text-anchor="middle" class="cv-t-ink">INP</text>
+  </g>
+  <g transform="translate(292 122)">
+    <circle class="cv-ring-bg" r="27"/><circle class="cv-ring" r="27" stroke-dasharray="150 170" transform="rotate(-90)"/>
+    <text class="cv-big" y="6" text-anchor="middle" style="font-size:15px">0,04</text>
+    <text y="52" text-anchor="middle" class="cv-t-ink">CLS</text>
+  </g>
+</svg></a>
+            <div class="post-card-body">
+              <div class="post-card-meta"><span class="chip chip-err">SEO técnico</span><span>3 min de lectura</span></div>
+              <h3><a href="/blog/core-web-vitals/">Core Web Vitals: qué miden LCP, INP y CLS y cuándo preocuparse</a></h3>
+              <p class="post-card-excerpt">Los tres indicadores con los que Google mide la experiencia de carga, sus umbrales y las causas que más se repiten cuando una web suspende.</p>
+              <div class="post-card-foot"><time datetime="2026-11-28">28 nov 2026</time><span class="post-card-more" aria-hidden="true">Leer artículo →</span></div>
+            </div>
+          </article>
+          <article class="post-card" data-tema="estrategia">
+            <a class="post-card-cover cover" href="/blog/cuanto-tarda-el-seo/" tabindex="-1" aria-hidden="true"><svg viewBox="0 0 400 240">
+  <rect class="cv-panel" x="48" y="28" width="304" height="184" rx="14"/>
+  <text x="66" y="54">tráfico cualificado · 12 meses</text>
+  <line x1="66" y1="176" x2="334" y2="176" stroke="#e3e7ee" stroke-width="1.5"/>
+  <line x1="66" y1="136" x2="334" y2="136" stroke="#e3e7ee" stroke-width="1" stroke-dasharray="3 5"/>
+  <line x1="66" y1="96" x2="334" y2="96" stroke="#e3e7ee" stroke-width="1" stroke-dasharray="3 5"/>
+  <path d="M66 168 C110 166 130 164 156 156 S210 128 244 108 S300 76 334 70 L334 176 L66 176 Z" fill="#2140e8" opacity="0.1"/>
+  <path class="cv-stroke-blue" d="M66 168 C110 166 130 164 156 156 S210 128 244 108 S300 76 334 70"/>
+  <circle cx="156" cy="156" r="4.5" fill="#fff" stroke="#2140e8" stroke-width="2.5"/>
+  <circle class="cv-blue" cx="334" cy="70" r="4.5"/>
+  <text x="66" y="196">mes 1</text><text x="156" y="196" text-anchor="middle">mes 4</text><text x="334" y="196" text-anchor="end">mes 12</text>
+</svg></a>
+            <div class="post-card-body">
+              <div class="post-card-meta"><span class="chip chip-muted">Estrategia</span><span>3 min de lectura</span></div>
+              <h3><a href="/blog/cuanto-tarda-el-seo/">Cuánto tarda el SEO en dar resultados</a></h3>
+              <p class="post-card-excerpt">La respuesta corta es entre cuatro y doce meses. La útil depende de tu punto de partida, de tu competencia y de lo rápido que se apliquen los cambios.</p>
+              <div class="post-card-foot"><time datetime="2026-11-17">17 nov 2026</time><span class="post-card-more" aria-hidden="true">Leer artículo →</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CTA ================= -->
+    <section class="section" id="contacto">
+      <div class="container">
+        <div class="cta-final cta-split reveal">
+          <div class="cta-copy">
+            <h2>¿Lo aplicamos a tu web?</h2>
+            <p>Cuéntame tu caso y pásame tu web. Te diré qué está frenando tu posicionamiento y qué haría primero. La primera auditoría es gratuita.</p>
+            <div class="cta-cols">
+              <div class="cta-col">
+                <h3>Analizo tu web y tu competencia</h3>
+                <ul class="cta-list">
+                  <li><p>Revisión inicial de tu web y comparativa con quien te gana hoy.</p></li>
+                  <li><p>Las tres acciones con más impacto para tu caso, sin compromiso.</p></li>
+                </ul>
+              </div>
+              <div class="cta-col">
+                <h3>Formatos de colaboración</h3>
+                <ul class="cta-list">
+                  <li><p>Auditoría SEO completa desde 900 € o consultoría mensual desde 300 € al mes.</p></li>
+                  <li><p>Proyectos a medida con presupuesto a consultar. Sin permanencia.</p></li>
+                </ul>
+              </div>
+            </div>
+            <p class="cta-phone">¿Prefieres hablar? Llámame al <a href="tel:+34644738270">644 738 270</a> · lunes a viernes de 9 a 20</p>
+          </div>
+          <div class="form-card" id="formulario">
+            <form id="form-contacto" class="form wizard" action="/api/contacto/" method="POST" novalidate data-wizard>
+              <div class="wizard-progress" aria-hidden="true"><i class="is-on"></i><i></i><i></i></div>
+
+              <fieldset class="wizard-step is-active" data-step="1">
+                <p class="wizard-kicker">Paso 1 de 3</p>
+                <p class="wizard-title" data-title-web="¿Cuál es tu web?" data-title-noweb="¿Cómo se llama tu negocio?">¿Cuál es tu web?</p>
+                <label class="field field-web"><span class="visually-hidden">Web</span>
+                  <input type="text" name="url" inputmode="url" placeholder="www.miempresa.com" autocomplete="url" autocapitalize="none" spellcheck="false" required>
+                </label>
+                <label class="field field-business-step" hidden><span class="visually-hidden">Nombre del negocio</span>
+                  <input type="text" name="business" maxlength="120" placeholder="Nombre de tu negocio" autocomplete="organization" disabled>
+                </label>
+                <label class="field field-check">
+                  <input type="checkbox" name="no_web" value="1" id="form-contacto-no-web">
+                  <span>No tengo web</span>
+                </label>
+                <p class="wizard-error" role="alert"></p>
+                <button class="btn btn-primary form-submit wizard-next" type="button">Analizar mi web →</button>
+              </fieldset>
+
+              <fieldset class="wizard-step" data-step="2">
+                <p class="wizard-kicker">Paso 2 de 3</p>
+                <p class="wizard-title">¿Qué quieres conseguir?</p>
+                <div class="wizard-options">
+                  <label class="wizard-option"><input type="radio" name="objetivo" value="local" required><span>Más clientes de mi zona</span></label>
+                  <label class="wizard-option"><input type="radio" name="objetivo" value="ecommerce"><span>Vender más en mi tienda online</span></label>
+                  <label class="wizard-option"><input type="radio" name="objetivo" value="b2b"><span>Conseguir presupuestos de empresas</span></label>
+                  <label class="wizard-option"><input type="radio" name="objetivo" value="no-se"><span>Todavía no lo tengo claro</span></label>
+                </div>
+                <p class="wizard-error" role="alert"></p>
+                <button class="wizard-back" type="button">← Atrás</button>
+              </fieldset>
+
+              <fieldset class="wizard-step" data-step="3">
+                <p class="wizard-kicker">Paso 3 de 3</p>
+                <p class="wizard-title">¿A dónde te lo envío?</p>
+                <label class="field"><span>Nombre *</span><input type="text" name="name" autocomplete="name" required></label>
+                <label class="field"><span>Email *</span><input type="email" name="email" autocomplete="email" required></label>
+                <label class="field"><span>Teléfono *</span><input type="tel" name="phone" required autocomplete="tel" inputmode="tel" minlength="9" pattern="[0-9+\s.\(\)\-]{9,20}" title="Introduce un teléfono válido (mínimo 9 cifras)"></label>
+                <label class="field field-check">
+                  <input type="checkbox" id="form-contacto-terms" name="terms" value="1" required>
+                  <span>He leído y acepto la <a href="/politica-de-privacidad/">política de privacidad</a>.</span>
+                </label>
+                <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+                <button class="btn btn-primary form-submit" type="submit">Enviadme el diagnóstico →</button>
+                <p class="form-status" role="status" aria-live="polite"></p>
+                <button class="wizard-back" type="button">← Atrás</button>
+              </fieldset>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="container footer">
+    <div class="footer-cols">
+      <div class="footer-col">
+        <p class="footer-title">Especializaciones</p>
+        <a href="/consultor-seo-local/">Consultor SEO local</a>
+        <a href="/consultor-seo-ecommerce/">Consultor SEO ecommerce</a>
+        <a href="/consultor-seo-wordpress/">Consultor SEO WordPress</a>
+        <a href="/consultor-seo-shopify/">Consultor SEO Shopify</a>
+        <a href="/consultor-seo-para-pymes/">Consultor SEO para PYMEs</a>
+        <a href="/consultor-seo-b2b/">Consultor SEO B2B</a>
+        <a href="/consultor-seo-tecnico/">Consultor SEO técnico</a>
+        <a href="/consultor-seo-on-page/">Consultor SEO On Page</a>
+        <a href="/consultor-seo-off-page/">Consultor SEO Off Page</a>
+        <a href="/consultor-geo-ia/">Consultor GEO para IA</a>
+        <a href="/consultor-seo-para-empresas/">Consultor SEO para empresas</a>
+        <a href="/consultor-seo-y-sem/">Consultor SEO y SEM</a>
+      </div>
+      <div class="footer-col">
+        <p class="footer-title">Ciudades</p>
+        <a href="/consultor-seo/barcelona/">Barcelona</a>
+        <a href="/consultor-seo/madrid/">Madrid</a>
+        <a href="/consultor-seo/valencia/">Valencia</a>
+        <a href="/consultor-seo/sevilla/">Sevilla</a>
+        <a href="/consultor-seo/zaragoza/">Zaragoza</a>
+        <a href="/consultor-seo/sabadell/">Sabadell</a>
+        <a href="/consultor-seo/malaga/">Málaga</a>
+        <a href="/consultor-seo/asturias/">Asturias</a>
+      </div>
+      <div class="footer-col">
+        <p class="footer-title">Sergio Galo's</p>
+        <a href="/sobre-mi/">Sobre mí</a>
+        <a href="/casos-de-exito/">Casos de éxito</a>
+        <a href="/blog/">Blog</a>
+        <a href="/contacto/">Contacto</a>
+        <a href="tel:+34644738270">644 738 270</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 sergiogalos.es</span>
+      <nav class="footer-legal" aria-label="Legal"><a href="/politica-de-privacidad/">Política de privacidad</a><a href="/politica-de-cookies/">Política de cookies</a><button type="button" class="footer-cookies" data-cookie-settings>Configurar cookies</button></nav>
+      <span>Consultor SEO · España</span>
+    </div>
+  </footer>
+
+  <!-- Atribución de origen de contactos (código propio, sin terceros) -->
+  <script>
+/* sergiogalos.es — atribución de origen de los contactos. Código propio, sin terceros.
+   Se incluye INLINE en todas las páginas (ver inyección en cada index.html). Compatible con navegadores antiguos. */
+(function () {
+  var PREFIX = "sg_attr_";
+  var mem = {};
+  // Sin consentimiento de analítica no se guarda nada en el navegador: los datos solo viven en memoria mientras dura la página
+  function consiente() {
+    try {
+      var c = JSON.parse(window.localStorage.getItem("sg_consent"));
+      return !!c && c.v === "granted" && Date.now() - c.ts < 365 * 24 * 60 * 60 * 1000;
+    } catch (e) { return false; }
+  }
+  function store(kind) {
+    try {
+      if (!consiente()) throw new Error("sin consentimiento");
+      var s = kind === "local" ? window.localStorage : window.sessionStorage;
+      s.setItem(PREFIX + "test", "1"); s.removeItem(PREFIX + "test");
+      return s;
+    } catch (e) {
+      return { getItem: function (k) { return Object.prototype.hasOwnProperty.call(mem, kind + k) ? mem[kind + k] : null; },
+               setItem: function (k, v) { mem[kind + k] = String(v); } };
+    }
+  }
+  var LS = store("local"), SS = store("session");
+  function get(s, k) { try { var v = s.getItem(PREFIX + k); return v ? JSON.parse(v) : null; } catch (e) { return null; } }
+  function set(s, k, v) { try { s.setItem(PREFIX + k, JSON.stringify(v)); } catch (e) {} }
+  function cut(v, n) { v = v == null ? "" : String(v); return v.length > n ? v.slice(0, n) : v; }
+  function param(q, name) {
+    var m = new RegExp("[?&]" + name + "=([^&#]*)").exec(q);
+    if (!m) return "";
+    try { return decodeURIComponent(m[1].replace(/\+/g, " ")); } catch (e) { return m[1]; }
+  }
+
+  // ---- touch de esta carga de página
+  var q = location.search || "";
+  var touch = { ts: new Date().toISOString(), landing: cut(location.pathname + location.search, 300), referrer: "", utm: {}, ids: {} };
+  try {
+    if (document.referrer) {
+      var a = document.createElement("a"); a.href = document.referrer;
+      if (a.hostname && a.hostname !== location.hostname) touch.referrer = cut(document.referrer, 300);
+    }
+  } catch (e) {}
+  var UTM = ["source", "medium", "campaign", "term", "content", "id"], i, v;
+  for (i = 0; i < UTM.length; i++) { v = param(q, "utm_" + UTM[i]); if (v) touch.utm[UTM[i]] = cut(v, 150); }
+  var IDS = ["gclid", "gbraid", "wbraid", "gad_source", "fbclid", "msclkid", "ttclid", "li_fat_id", "twclid", "oppref", "olref"];
+  for (i = 0; i < IDS.length; i++) { v = param(q, IDS[i]); if (v) touch.ids[IDS[i]] = cut(v, 400); }
+  function hasSignal(t) {
+    if (t.referrer) return true;
+    for (var k in t.utm) if (t.utm[k]) return true;
+    for (var j in t.ids) if (t.ids[j]) return true;
+    return false;
+  }
+
+  // ---- primera visita (90 días)
+  var first = get(LS, "first");
+  var ninetyDays = 90 * 24 * 60 * 60 * 1000;
+  if (!first || !first.ts || (Date.now() - new Date(first.ts).getTime()) > ninetyDays) { first = touch; set(LS, "first", first); }
+
+  // ---- sesión
+  var session = get(SS, "session");
+  if (!session || !session.touch) {
+    session = { touch: touch, startedAt: Date.now(), pages: 0 };
+    var visits = parseInt(get(LS, "visits"), 10) || 0;
+    set(LS, "visits", visits + 1);
+  } else if (hasSignal(touch)) {
+    session.touch = touch;
+  }
+  session.pages = (parseInt(session.pages, 10) || 0) + 1;
+  set(SS, "session", session);
+
+  // ---- si se acepta o se rechaza el aviso de cookies durante la visita
+  window.addEventListener("sg:consent", function () {
+    LS = store("local"); SS = store("session");
+    if (!consiente()) return;
+    for (var key in mem) {
+      if (!Object.prototype.hasOwnProperty.call(mem, key)) continue;
+      var tipo = key.indexOf("local") === 0 ? "local" : "session";
+      try { (tipo === "local" ? LS : SS).setItem(key.slice(tipo.length), mem[key]); } catch (e) {}
+    }
+  });
+
+  // ---- al enviar un formulario con input[name="email"]
+  function hidden(form, name, value) {
+    var el = form.querySelector('input[name="' + name + '"]');
+    if (!el) { el = document.createElement("input"); el.type = "hidden"; el.name = name; form.appendChild(el); }
+    if (value !== undefined) el.value = value;
+    return el;
+  }
+  function newEventId() {
+    if (typeof window.oaiqNewEventId === "function") { try { return String(window.oaiqNewEventId()); } catch (e) {} }
+    return "sg-" + Date.now().toString(36) + "-" + Math.random().toString(36).slice(2, 10);
+  }
+  document.addEventListener("submit", function (ev) {
+    var form = ev.target;
+    if (!form || String(form.tagName).toUpperCase() !== "FORM") return;
+    if (!form.querySelector('input[name="email"]')) return;
+    var s = get(SS, "session") || session;
+    var device = {
+      w: screen.width, h: screen.height, vw: window.innerWidth, dpr: window.devicePixelRatio || 1,
+      touch: ("ontouchstart" in window) || (navigator.maxTouchPoints > 0),
+      lang: navigator.language || "", tz: (function () { try { return Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch (e) { return ""; } })()
+    };
+    var attribution = {
+      first: get(LS, "first") || first,
+      session: s.touch,
+      pages: s.pages,
+      secondsOnSite: Math.round((Date.now() - (s.startedAt || Date.now())) / 1000),
+      visits: parseInt(get(LS, "visits"), 10) || 1,
+      device: device
+    };
+    hidden(form, "attribution", JSON.stringify(attribution));
+    hidden(form, "source", cut(location.href, 500));
+    var ev1 = hidden(form, "eventId");
+    if (!ev1.value) ev1.value = newEventId();
+    try { window.sessionStorage.setItem("oaiq_event_id", ev1.value); } catch (e) {}
+  }, true);
+})();
+  </script>
+  <script src="/script.js?v=20261210f" defer></script>
+  <script src="/blog/blog.js?v=48808639" defer></script>
+</body>
+</html>
