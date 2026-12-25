@@ -193,7 +193,9 @@ function head({ title, description, canonical, ogType, ogTitle, ogDescription, e
   <meta property="og:image" content="${SITE}/images/consultor-seo.png">
   <meta property="og:locale" content="es_ES">${extraMeta || ""}
 
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232140e8'/%3E%3Ctext x='32' y='44' font-family='Arial,sans-serif' font-size='36' font-weight='bold' fill='white' text-anchor='middle'%3En%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
   <link rel="preload" href="/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -393,9 +395,31 @@ const WEBSITE = {
   "@id": `${SITE}/#website`,
   "url": `${SITE}/`,
   "name": "sergiogalos.es",
+  "description": "Consultor SEO independiente en España",
   "inLanguage": "es-ES",
   "publisher": { "@id": `${SITE}/#negocio` }
 };
+
+// Cada página define las entidades que cita, porque Google no sigue un @id hasta otra URL.
+const PERSONA = { "@type": "Person", "@id": `${SITE}/sobre-mi/#persona`, "name": AUTHOR.name, "url": `${SITE}${AUTHOR.url}` };
+const LOGO_URL = `${SITE}/images/logo-sergiogalos.png`;
+const NEGOCIO = {
+  "@type": "ProfessionalService",
+  "@id": `${SITE}/#negocio`,
+  "name": "Sergio Galo's, Consultor SEO",
+  "alternateName": "sergiogalos.es",
+  "url": `${SITE}/`,
+  "logo": { "@type": "ImageObject", "@id": `${SITE}/#logo`, "url": LOGO_URL, "contentUrl": LOGO_URL, "width": 512, "height": 512, "caption": "Sergio Galo's" },
+  "image": `${SITE}/images/consultor-seo.png`,
+  "telephone": "+34644738270",
+  "priceRange": "€€",
+  "address": { "@type": "PostalAddress", "addressLocality": "Sabadell", "addressRegion": "Barcelona", "addressCountry": "ES" },
+  "areaServed": { "@type": "Country", "name": "España" },
+  "founder": PERSONA,
+  "sameAs": ["https://www.linkedin.com/in/sergio-garcia-consultor-marketing/"]
+};
+const BLOG_NOMBRE = "Blog de SEO de Sergio Galo's";
+const IMAGEN_POST = { "@type": "ImageObject", "url": `${SITE}/images/consultor-seo.png`, "width": 1067, "height": 1333 };
 
 /* ---------- listado ---------- */
 
@@ -415,6 +439,7 @@ function renderIndex(posts, v) {
     "@context": "https://schema.org",
     "@graph": [
       WEBSITE,
+      NEGOCIO,
       {
         "@type": "CollectionPage",
         "@id": `${canonical}#webpage`,
@@ -431,10 +456,10 @@ function renderIndex(posts, v) {
         "@type": "Blog",
         "@id": `${canonical}#blog`,
         "url": canonical,
-        "name": "Blog de SEO de Sergio Galo's",
+        "name": BLOG_NOMBRE,
         "inLanguage": "es-ES",
         "publisher": { "@id": `${SITE}/#negocio` },
-        "author": { "@id": `${SITE}/sobre-mi/#persona` },
+        "author": PERSONA,
         "blogPost": posts.map((p) => ({
           "@type": "BlogPosting",
           "@id": `${SITE}${p.url}#articulo`,
@@ -510,22 +535,36 @@ function renderPost(p, posts, v) {
 
   const graph = [
     WEBSITE,
+    NEGOCIO,
+    {
+      "@type": "WebPage",
+      "@id": `${canonical}#webpage`,
+      "url": canonical,
+      "name": p.title,
+      "description": p.description,
+      "inLanguage": "es-ES",
+      "isPartOf": { "@id": `${SITE}/#website` },
+      "primaryImageOfPage": IMAGEN_POST,
+      "datePublished": p.date,
+      "dateModified": p.updated,
+      "breadcrumb": { "@id": `${canonical}#breadcrumb` }
+    },
     {
       "@type": "BlogPosting",
       "@id": `${canonical}#articulo`,
       "headline": p.title,
       "description": p.description,
       "url": canonical,
-      "mainEntityOfPage": canonical,
+      "mainEntityOfPage": { "@id": `${canonical}#webpage` },
       "inLanguage": "es-ES",
       "datePublished": p.date,
       "dateModified": p.updated,
       "articleSection": p.tema,
       "wordCount": p.words,
-      "image": `${SITE}/images/consultor-seo.png`,
-      "author": { "@type": "Person", "@id": `${SITE}/sobre-mi/#persona`, "name": AUTHOR.name, "url": `${SITE}${AUTHOR.url}` },
+      "image": IMAGEN_POST,
+      "author": PERSONA,
       "publisher": { "@id": `${SITE}/#negocio` },
-      "isPartOf": { "@id": `${SITE}/blog/#blog` }
+      "isPartOf": { "@type": "Blog", "@id": `${SITE}/blog/#blog`, "name": BLOG_NOMBRE, "url": `${SITE}/blog/` }
     },
     {
       "@type": "BreadcrumbList",

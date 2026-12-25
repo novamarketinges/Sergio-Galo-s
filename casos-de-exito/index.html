@@ -19,7 +19,9 @@
   <meta property="og:image" content="https://sergiogalos.es/images/consultor-seo.png">
   <meta property="og:locale" content="es_ES">
 
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232140e8'/%3E%3Ctext x='32' y='44' font-family='Arial,sans-serif' font-size='36' font-weight='bold' fill='white' text-anchor='middle'%3En%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
   <link rel="preload" href="/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -36,7 +38,47 @@
         "url": "https://sergiogalos.es/",
         "name": "sergiogalos.es",
         "inLanguage": "es-ES",
-        "publisher": { "@id": "https://sergiogalos.es/#negocio" }
+        "publisher": {
+          "@id": "https://sergiogalos.es/#negocio"
+        }
+      },
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://sergiogalos.es/#negocio",
+        "name": "Sergio Galo's, Consultor SEO",
+        "alternateName": "sergiogalos.es",
+        "url": "https://sergiogalos.es/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://sergiogalos.es/#logo",
+          "url": "https://sergiogalos.es/images/logo-sergiogalos.png",
+          "contentUrl": "https://sergiogalos.es/images/logo-sergiogalos.png",
+          "width": 512,
+          "height": 512,
+          "caption": "Sergio Galo's"
+        },
+        "image": "https://sergiogalos.es/images/consultor-seo.png",
+        "telephone": "+34644738270",
+        "priceRange": "€€",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Sabadell",
+          "addressRegion": "Barcelona",
+          "addressCountry": "ES"
+        },
+        "areaServed": {
+          "@type": "Country",
+          "name": "España"
+        },
+        "founder": {
+          "@type": "Person",
+          "@id": "https://sergiogalos.es/sobre-mi/#persona",
+          "name": "Sergio García",
+          "url": "https://sergiogalos.es/sobre-mi/"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/sergio-garcia-consultor-marketing/"
+        ]
       },
       {
         "@type": "CollectionPage",
@@ -45,11 +87,22 @@
         "name": "Casos de éxito SEO · Resultados reales de proyectos",
         "description": "Casos de éxito de consultoría SEO: ecommerce, negocios locales, B2B, WordPress y migraciones. Punto de partida, acciones y resultados medidos.",
         "inLanguage": "es-ES",
-        "isPartOf": { "@id": "https://sergiogalos.es/#website" },
-        "primaryImageOfPage": { "@type": "ImageObject", "url": "https://sergiogalos.es/images/consultor-seo.png" },
-        "about": { "@id": "https://sergiogalos.es/#negocio" },
-        "breadcrumb": { "@id": "https://sergiogalos.es/casos-de-exito/#breadcrumb" },
-        "mainEntity": { "@id": "https://sergiogalos.es/casos-de-exito/#lista" }
+        "isPartOf": {
+          "@id": "https://sergiogalos.es/#website"
+        },
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://sergiogalos.es/images/consultor-seo.png"
+        },
+        "about": {
+          "@id": "https://sergiogalos.es/#negocio"
+        },
+        "breadcrumb": {
+          "@id": "https://sergiogalos.es/casos-de-exito/#breadcrumb"
+        },
+        "mainEntity": {
+          "@id": "https://sergiogalos.es/casos-de-exito/#lista"
+        }
       },
       {
         "@type": "ItemList",
@@ -58,28 +111,89 @@
         "itemListOrder": "https://schema.org/ItemListUnordered",
         "numberOfItems": 6,
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Ecommerce de equipamiento profesional: +112 % de tráfico orgánico en 9 meses", "url": "https://sergiogalos.es/casos-de-exito/#caso-ecommerce" },
-          { "@type": "ListItem", "position": 2, "name": "Clínica dental en Barcelona: del puesto 11 al top 3 del mapa", "url": "https://sergiogalos.es/casos-de-exito/#caso-local" },
-          { "@type": "ListItem", "position": 3, "name": "Fabricante industrial: leads cualificados desde Google con un 61 % menos de coste", "url": "https://sergiogalos.es/casos-de-exito/#caso-b2b" },
-          { "@type": "ListItem", "position": 4, "name": "Blog con 900 artículos: +64 % de tráfico con menos URLs", "url": "https://sergiogalos.es/casos-de-exito/#caso-wordpress" },
-          { "@type": "ListItem", "position": 5, "name": "Empresa de reformas: 2,4 veces más solicitudes de presupuesto", "url": "https://sergiogalos.es/casos-de-exito/#caso-pyme" },
-          { "@type": "ListItem", "position": 6, "name": "Portal inmobiliario: tráfico recuperado y superado tras una migración", "url": "https://sergiogalos.es/casos-de-exito/#caso-tecnico" }
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Ecommerce de equipamiento profesional: +112 % de tráfico orgánico en 9 meses",
+            "url": "https://sergiogalos.es/casos-de-exito/#caso-ecommerce"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Clínica dental en Barcelona: del puesto 11 al top 3 del mapa",
+            "url": "https://sergiogalos.es/casos-de-exito/#caso-local"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Fabricante industrial: leads cualificados desde Google con un 61 % menos de coste",
+            "url": "https://sergiogalos.es/casos-de-exito/#caso-b2b"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Blog con 900 artículos: +64 % de tráfico con menos URLs",
+            "url": "https://sergiogalos.es/casos-de-exito/#caso-wordpress"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Empresa de reformas: 2,4 veces más solicitudes de presupuesto",
+            "url": "https://sergiogalos.es/casos-de-exito/#caso-pyme"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "Portal inmobiliario: tráfico recuperado y superado tras una migración",
+            "url": "https://sergiogalos.es/casos-de-exito/#caso-tecnico"
+          }
         ]
       },
       {
         "@type": "BreadcrumbList",
         "@id": "https://sergiogalos.es/casos-de-exito/#breadcrumb",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://sergiogalos.es/" },
-          { "@type": "ListItem", "position": 2, "name": "Casos de éxito", "item": "https://sergiogalos.es/casos-de-exito/" }
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Inicio",
+            "item": "https://sergiogalos.es/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Casos de éxito",
+            "item": "https://sergiogalos.es/casos-de-exito/"
+          }
         ]
       },
       {
         "@type": "FAQPage",
         "mainEntity": [
-          { "@type": "Question", "name": "¿Por qué no aparecen los nombres de los clientes?", "acceptedAnswer": { "@type": "Answer", "text": "Por confidencialidad, ya que la estrategia SEO de un negocio es información competitiva y no la publico sin permiso. En cada caso describo el sector, el punto de partida, las acciones y los resultados tal como se midieron." } },
-          { "@type": "Question", "name": "¿Puedo hablar con alguno de estos clientes?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. Puedo facilitar referencias de clientes que han dado su consentimiento para ello, en función de tu sector y del tipo de proyecto que tengas en mente. Pídemelo en la primera conversación." } },
-          { "@type": "Question", "name": "¿Conseguiré los mismos resultados?", "acceptedAnswer": { "@type": "Answer", "text": "Nadie puede prometerlo. Dependen del punto de partida, la competencia y el tiempo. Lo que sí puedo asegurar es el método, que se basa en un diagnóstico riguroso, prioridades por impacto y medición mensual de lo que afecta a tu negocio." } }
+          {
+            "@type": "Question",
+            "name": "¿Por qué no aparecen los nombres de los clientes?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Por confidencialidad. La estrategia SEO de un negocio es información competitiva y no la publico sin permiso. Los casos describen el sector, el punto de partida, las acciones y los resultados tal como se midieron, que es lo que necesitas para saber si tu proyecto se parece."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Puedo hablar con alguno de estos clientes?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí. Puedo facilitar referencias de clientes que han dado su consentimiento para ello, en función de tu sector y del tipo de proyecto que tengas en mente. Pídemelo en la primera conversación."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Conseguiré los mismos resultados?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nadie puede garantizarlo, porque dependen del punto de partida, de la competencia y del tiempo. Lo que sí garantizo es el método que llevó a estos resultados: un diagnóstico medido, prioridades por impacto y seguimiento mensual de lo que afecta a tu negocio."
+            }
+          }
         ]
       }
     ]

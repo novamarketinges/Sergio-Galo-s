@@ -19,7 +19,9 @@
   <meta property="og:image" content="https://sergiogalos.es/images/consultor-seo.png">
   <meta property="og:locale" content="es_ES">
 
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232140e8'/%3E%3Ctext x='32' y='44' font-family='Arial,sans-serif' font-size='36' font-weight='bold' fill='white' text-anchor='middle'%3En%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
   <link rel="preload" href="/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -36,7 +38,47 @@
         "url": "https://sergiogalos.es/",
         "name": "sergiogalos.es",
         "inLanguage": "es-ES",
-        "publisher": { "@id": "https://sergiogalos.es/#negocio" }
+        "publisher": {
+          "@id": "https://sergiogalos.es/#negocio"
+        }
+      },
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://sergiogalos.es/#negocio",
+        "name": "Sergio Galo's, Consultor SEO",
+        "alternateName": "sergiogalos.es",
+        "url": "https://sergiogalos.es/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://sergiogalos.es/#logo",
+          "url": "https://sergiogalos.es/images/logo-sergiogalos.png",
+          "contentUrl": "https://sergiogalos.es/images/logo-sergiogalos.png",
+          "width": 512,
+          "height": 512,
+          "caption": "Sergio Galo's"
+        },
+        "image": "https://sergiogalos.es/images/consultor-seo.png",
+        "telephone": "+34644738270",
+        "priceRange": "€€",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Sabadell",
+          "addressRegion": "Barcelona",
+          "addressCountry": "ES"
+        },
+        "areaServed": {
+          "@type": "Country",
+          "name": "España"
+        },
+        "founder": {
+          "@type": "Person",
+          "@id": "https://sergiogalos.es/sobre-mi/#persona",
+          "name": "Sergio García",
+          "url": "https://sergiogalos.es/sobre-mi/"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/sergio-garcia-consultor-marketing/"
+        ]
       },
       {
         "@type": "WebPage",
@@ -45,10 +87,19 @@
         "name": "Consultor SEO para empresas | Dirección, método y resultados · Sergio Galo's",
         "description": "Consultor SEO para empresas y equipos de marketing internos. Auditoría, plan estratégico a 12 meses, dirección SEO del equipo, SEO técnico e internacional y reporting a dirección. Auditoría gratuita.",
         "inLanguage": "es-ES",
-        "isPartOf": { "@id": "https://sergiogalos.es/#website" },
-        "primaryImageOfPage": { "@type": "ImageObject", "url": "https://sergiogalos.es/images/consultor-seo.png" },
-        "about": { "@id": "https://sergiogalos.es/consultor-seo-para-empresas/#servicio" },
-        "breadcrumb": { "@id": "https://sergiogalos.es/consultor-seo-para-empresas/#breadcrumb" }
+        "isPartOf": {
+          "@id": "https://sergiogalos.es/#website"
+        },
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://sergiogalos.es/images/consultor-seo.png"
+        },
+        "about": {
+          "@id": "https://sergiogalos.es/consultor-seo-para-empresas/#servicio"
+        },
+        "breadcrumb": {
+          "@id": "https://sergiogalos.es/consultor-seo-para-empresas/#breadcrumb"
+        }
       },
       {
         "@type": "Service",
@@ -57,32 +108,119 @@
         "serviceType": "Consultoría SEO para empresas",
         "url": "https://sergiogalos.es/consultor-seo-para-empresas/",
         "description": "Dirección estratégica SEO para empresas: auditoría y plan a 12 meses, dirección de equipos internos, SEO técnico para webs corporativas, SEO internacional y reporting a dirección.",
-        "provider": { "@id": "https://sergiogalos.es/#negocio" },
-        "brand": { "@id": "https://sergiogalos.es/#negocio" },
+        "provider": {
+          "@id": "https://sergiogalos.es/#negocio"
+        },
+        "brand": {
+          "@id": "https://sergiogalos.es/#negocio"
+        },
         "image": "https://sergiogalos.es/images/consultor-seo.png",
-        "areaServed": { "@type": "Country", "name": "España" },
-        "audience": { "@type": "BusinessAudience", "audienceType": "Empresas medianas y grandes con equipo de marketing interno o sin él" },
+        "areaServed": {
+          "@type": "Country",
+          "name": "España"
+        },
+        "audience": {
+          "@type": "BusinessAudience",
+          "audienceType": "Empresas medianas y grandes con equipo de marketing interno o sin él"
+        },
         "offers": [
-          { "@type": "Offer", "name": "Consultoría SEO mensual", "price": "300", "priceCurrency": "EUR", "availability": "https://schema.org/InStock", "url": "https://sergiogalos.es/contacto/", "priceSpecification": { "@type": "UnitPriceSpecification", "price": "300", "priceCurrency": "EUR", "minPrice": "300", "unitText": "mes", "description": "Desde 300 € al mes. Presupuesto cerrado según alcance." } },
-          { "@type": "Offer", "name": "Auditoría SEO", "price": "900", "priceCurrency": "EUR", "availability": "https://schema.org/InStock", "url": "https://sergiogalos.es/contacto/", "priceSpecification": { "@type": "PriceSpecification", "price": "900", "priceCurrency": "EUR", "minPrice": "900", "description": "Desde 900 €." } },
-          { "@type": "Offer", "name": "Proyectos SEO a medida", "availability": "https://schema.org/InStock", "url": "https://sergiogalos.es/contacto/", "description": "Precio a consultar según alcance." }
+          {
+            "@type": "Offer",
+            "name": "Consultoría SEO mensual",
+            "price": "300",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock",
+            "url": "https://sergiogalos.es/contacto/",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": "300",
+              "priceCurrency": "EUR",
+              "minPrice": "300",
+              "unitText": "mes",
+              "description": "Desde 300 € al mes. Presupuesto cerrado según alcance."
+            }
+          },
+          {
+            "@type": "Offer",
+            "name": "Auditoría SEO",
+            "price": "900",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock",
+            "url": "https://sergiogalos.es/contacto/",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "price": "900",
+              "priceCurrency": "EUR",
+              "minPrice": "900",
+              "description": "Desde 900 €."
+            }
+          },
+          {
+            "@type": "Offer",
+            "name": "Proyectos SEO a medida",
+            "availability": "https://schema.org/InStock",
+            "url": "https://sergiogalos.es/contacto/",
+            "description": "Precio a consultar según alcance."
+          }
         ],
-        "availableChannel": { "@type": "ServiceChannel", "serviceUrl": "https://sergiogalos.es/contacto/", "servicePhone": { "@type": "ContactPoint", "telephone": "+34644738270" }, "availableLanguage": ["es", "ca"] }
+        "availableChannel": {
+          "@type": "ServiceChannel",
+          "serviceUrl": "https://sergiogalos.es/contacto/",
+          "servicePhone": {
+            "@type": "ContactPoint",
+            "telephone": "+34644738270"
+          },
+          "availableLanguage": [
+            "es",
+            "ca"
+          ]
+        }
       },
       {
         "@type": "BreadcrumbList",
         "@id": "https://sergiogalos.es/consultor-seo-para-empresas/#breadcrumb",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://sergiogalos.es/" },
-          { "@type": "ListItem", "position": 2, "name": "Consultor SEO para empresas", "item": "https://sergiogalos.es/consultor-seo-para-empresas/" }
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Inicio",
+            "item": "https://sergiogalos.es/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Consultor SEO para empresas",
+            "item": "https://sergiogalos.es/consultor-seo-para-empresas/"
+          }
         ]
       },
       {
         "@type": "FAQPage",
         "mainEntity": [
-          { "@type": "Question", "name": "¿Trabajas con el equipo de marketing interno?", "acceptedAnswer": { "@type": "Answer", "text": "Sí, y para una empresa con equipo es la opción más rentable. Me encargo de la dirección estratégica, la parte técnica y las prioridades, mientras tu equipo ejecuta contenidos y tareas siguiendo procedimientos claros. Si no tienes equipo, lo ejecuto yo junto a tu desarrollador." } },
-          { "@type": "Question", "name": "¿Qué diferencia hay con contratar una agencia?", "acceptedAnswer": { "@type": "Answer", "text": "Hablas con quien decide y ejecuta, sin gestor de cuenta ni rotación de equipo. El conocimiento se queda en tu empresa, porque trabajo con tu equipo y documento cada procedimiento, y no hay margen de estructura intermedia." } },
-          { "@type": "Question", "name": "¿Cuánto tarda en dar resultados el SEO en una empresa?", "acceptedAnswer": { "@type": "Answer", "text": "Lo normal es ver los primeros resultados entre el tercer y el sexto mes, o antes si la web ya tiene autoridad y hay problemas técnicos que desbloquear. Planteo el plan a doce meses, con hitos cada trimestre que presento a dirección con las cifras que le importan: leads, ventas y coste por adquisición." } }
+          {
+            "@type": "Question",
+            "name": "¿Trabajas con el equipo de marketing interno?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí, y es el formato más rentable para una empresa con equipo. Yo aporto la dirección estratégica, la parte técnica y la priorización, y tu equipo ejecuta contenidos y tareas con procedimientos y briefings claros. Si no hay equipo, ejecuto yo con tu desarrollador. En los dos casos tienes un solo interlocutor."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué diferencia hay con contratar una agencia?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Hablas con quien decide y ejecuta, sin gestor de cuenta ni rotación de equipo. El conocimiento se queda en tu empresa, porque trabajo con tu equipo y documento cada procedimiento, y no pagas el margen de una estructura intermedia. A cambio, no vendo diseño, redes ni \"marketing 360\": solo SEO."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cuánto tarda en dar resultados el SEO en una empresa?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Los primeros resultados suelen verse entre el tercer y el sexto mes, antes si la web ya tiene autoridad y hay problemas técnicos que desbloquear. El plan se plantea a doce meses, con hitos trimestrales que reporto a dirección en términos de negocio: leads, ventas y coste de adquisición."
+            }
+          }
         ]
       }
     ]

@@ -19,7 +19,9 @@
   <meta property="og:image" content="https://sergiogalos.es/images/consultor-seo.png">
   <meta property="og:locale" content="es_ES">
 
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232140e8'/%3E%3Ctext x='32' y='44' font-family='Arial,sans-serif' font-size='36' font-weight='bold' fill='white' text-anchor='middle'%3En%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
   <link rel="preload" href="/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -64,7 +66,6 @@
         "@id": "https://sergiogalos.es/#negocio",
         "name": "Sergio Galo's, Consultor SEO",
         "url": "https://sergiogalos.es/",
-        "email": "hola@novamarketing.es",
         "image": "https://sergiogalos.es/images/consultor-seo.png",
         "description": "Consultoría SEO para negocios: auditoría técnica, SEO On Page, autoridad y enlaces, SEO local y GEO/AEO para buscadores con IA.",
         "areaServed": [
@@ -73,12 +74,20 @@
             "name": "España"
           }
         ],
-        "priceRange": "$$",
+        "priceRange": "€€",
         "founder": {
           "@id": "https://sergiogalos.es/sobre-mi/#persona"
         },
         "alternateName": "sergiogalos.es",
-        "logo": "https://sergiogalos.es/images/consultor-seo.png",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://sergiogalos.es/#logo",
+          "url": "https://sergiogalos.es/images/logo-sergiogalos.png",
+          "contentUrl": "https://sergiogalos.es/images/logo-sergiogalos.png",
+          "width": 512,
+          "height": 512,
+          "caption": "Sergio Galo's"
+        },
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Sabadell",
@@ -241,7 +250,6 @@
         "contactPoint": {
           "@type": "ContactPoint",
           "telephone": "+34644738270",
-          "email": "hola@novamarketing.es",
           "contactType": "customer service",
           "availableLanguage": [
             "es",
@@ -287,8 +295,7 @@
         "sameAs": [
           "https://www.linkedin.com/in/sergio-garcia-consultor-marketing/"
         ],
-        "telephone": "+34644738270",
-        "email": "hola@novamarketing.es"
+        "telephone": "+34644738270"
       },
       {
         "@type": "FAQPage",
@@ -298,7 +305,7 @@
             "name": "¿Cuánto tiempo tarda el SEO en dar resultados?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Depende de dónde partas y de la competencia, aunque lo habitual es notar movimiento en 3 a 6 meses y resultados consolidados a partir del sexto. Es una inversión acumulativa, porque lo que posicionas hoy te sigue trayendo clientes mañana sin pagar por cada clic."
+              "text": "Depende del punto de partida y de la competencia, pero lo normal es ver movimiento en 3 a 6 meses y resultados consolidados a partir del sexto. El SEO es una inversión que se acumula. Lo que posicionas hoy sigue trayendo clientes mañana sin pagar por cada clic."
             }
           },
           {
@@ -306,7 +313,7 @@
             "name": "¿Cuánto cuesta contratar un consultor SEO?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "La consultoría mensual parte desde 300 € al mes, la auditoría SEO completa desde 900 € y los proyectos a medida se presupuestan a consultar. El importe final varía según el alcance, el tamaño de la web y la competencia del sector, y siempre recibes un presupuesto cerrado antes de empezar."
+              "text": "La consultoría mensual parte desde 300 € al mes, la auditoría SEO completa desde 900 € y los proyectos a medida se presupuestan a consultar. El importe final depende del alcance, del tamaño de la web y de la competencia del sector. Antes de empezar siempre te entrego un presupuesto cerrado, así no hay sorpresas."
             }
           },
           {
@@ -314,7 +321,7 @@
             "name": "¿Por qué un consultor y no una agencia SEO?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Con un consultor tratas directamente con la persona que ejecuta tu proyecto, sin gestores de cuenta ni procesos genéricos. Las decisiones se toman con tu negocio delante y con acceso completo a los datos."
+              "text": "Con un consultor hablas directamente con quien ejecuta tu proyecto. No hay gestores de cuenta ni procesos genéricos pensados para decenas de clientes a la vez. Cada decisión se toma mirando tu negocio y con acceso total a los datos."
             }
           },
           {
@@ -322,7 +329,7 @@
             "name": "¿Trabajas con mi sector y tipo de web?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Trabajo con ecommerce, webs corporativas, negocios locales y empresas B2B sobre WordPress, Shopify, PrestaShop o desarrollos a medida. Si tras la auditoría creo que el SEO no es tu mejor inversión ahora, te lo diré con claridad."
+              "text": "Trabajo con ecommerce, webs corporativas, negocios locales y empresas B2B sobre WordPress, Shopify, PrestaShop o desarrollos a medida. Si tras la auditoría creo que el SEO no es tu mejor inversión ahora mismo, te lo diré con la misma claridad."
             }
           },
           {
@@ -330,7 +337,7 @@
             "name": "¿Qué necesito para empezar a trabajar contigo?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Solo tu web y acceso a Google Search Console y Google Analytics. Con eso preparo la auditoría inicial gratuita y, si decidimos seguir, definimos juntos la hoja de ruta."
+              "text": "Solo tu web y acceso a Google Search Console y Google Analytics. Con eso preparo la auditoría inicial gratuita y, si decidimos seguir, definimos juntos la hoja de ruta y el formato de colaboración."
             }
           }
         ]

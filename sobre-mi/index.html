@@ -19,7 +19,9 @@
   <meta property="og:image" content="https://sergiogalos.es/images/consultor-seo.png">
   <meta property="og:locale" content="es_ES">
 
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232140e8'/%3E%3Ctext x='32' y='44' font-family='Arial,sans-serif' font-size='36' font-weight='bold' fill='white' text-anchor='middle'%3En%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
   <link rel="preload" href="/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -36,7 +38,47 @@
         "url": "https://sergiogalos.es/",
         "name": "sergiogalos.es",
         "inLanguage": "es-ES",
-        "publisher": { "@id": "https://sergiogalos.es/#negocio" }
+        "publisher": {
+          "@id": "https://sergiogalos.es/#negocio"
+        }
+      },
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://sergiogalos.es/#negocio",
+        "name": "Sergio Galo's, Consultor SEO",
+        "alternateName": "sergiogalos.es",
+        "url": "https://sergiogalos.es/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://sergiogalos.es/#logo",
+          "url": "https://sergiogalos.es/images/logo-sergiogalos.png",
+          "contentUrl": "https://sergiogalos.es/images/logo-sergiogalos.png",
+          "width": 512,
+          "height": 512,
+          "caption": "Sergio Galo's"
+        },
+        "image": "https://sergiogalos.es/images/consultor-seo.png",
+        "telephone": "+34644738270",
+        "priceRange": "€€",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Sabadell",
+          "addressRegion": "Barcelona",
+          "addressCountry": "ES"
+        },
+        "areaServed": {
+          "@type": "Country",
+          "name": "España"
+        },
+        "founder": {
+          "@type": "Person",
+          "@id": "https://sergiogalos.es/sobre-mi/#persona",
+          "name": "Sergio García",
+          "url": "https://sergiogalos.es/sobre-mi/"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/sergio-garcia-consultor-marketing/"
+        ]
       },
       {
         "@type": "ProfilePage",
@@ -45,10 +87,19 @@
         "name": "Sobre mí · Sergio García, consultor SEO independiente",
         "description": "Soy Sergio García, consultor SEO independiente desde 2021 con base en Sabadell. Trabajo con negocios de toda España con trato directo, datos antes que promesas y un solo interlocutor.",
         "inLanguage": "es-ES",
-        "isPartOf": { "@id": "https://sergiogalos.es/#website" },
-        "primaryImageOfPage": { "@type": "ImageObject", "url": "https://sergiogalos.es/images/consultor-seo.png" },
-        "mainEntity": { "@id": "https://sergiogalos.es/sobre-mi/#persona" },
-        "breadcrumb": { "@id": "https://sergiogalos.es/sobre-mi/#breadcrumb" }
+        "isPartOf": {
+          "@id": "https://sergiogalos.es/#website"
+        },
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://sergiogalos.es/images/consultor-seo.png"
+        },
+        "mainEntity": {
+          "@id": "https://sergiogalos.es/sobre-mi/#persona"
+        },
+        "breadcrumb": {
+          "@id": "https://sergiogalos.es/sobre-mi/#breadcrumb"
+        }
       },
       {
         "@type": "Person",
@@ -60,28 +111,91 @@
         "url": "https://sergiogalos.es/sobre-mi/",
         "image": "https://sergiogalos.es/images/consultor-seo.png",
         "telephone": "+34644738270",
-        "sameAs": ["https://www.linkedin.com/in/sergio-garcia-consultor-marketing/"],
-        "worksFor": { "@id": "https://sergiogalos.es/#negocio" },
-        "homeLocation": { "@type": "Place", "name": "Sabadell, Barcelona" },
-        "address": { "@type": "PostalAddress", "addressLocality": "Sabadell", "addressRegion": "Barcelona", "addressCountry": "ES" },
-        "nationality": { "@type": "Country", "name": "España" },
-        "knowsLanguage": ["es", "ca"],
-        "knowsAbout": ["SEO", "SEO técnico", "SEO local", "SEO para ecommerce", "WordPress", "Shopify", "Google Ads", "Core Web Vitals", "Datos estructurados", "Google Business Profile", "Investigación de palabras clave", "Linkbuilding", "GEO y AI Overviews"]
+        "sameAs": [
+          "https://www.linkedin.com/in/sergio-garcia-consultor-marketing/"
+        ],
+        "worksFor": {
+          "@id": "https://sergiogalos.es/#negocio"
+        },
+        "homeLocation": {
+          "@type": "Place",
+          "name": "Sabadell, Barcelona"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Sabadell",
+          "addressRegion": "Barcelona",
+          "addressCountry": "ES"
+        },
+        "nationality": {
+          "@type": "Country",
+          "name": "España"
+        },
+        "knowsLanguage": [
+          "es",
+          "ca"
+        ],
+        "knowsAbout": [
+          "SEO",
+          "SEO técnico",
+          "SEO local",
+          "SEO para ecommerce",
+          "WordPress",
+          "Shopify",
+          "Google Ads",
+          "Core Web Vitals",
+          "Datos estructurados",
+          "Google Business Profile",
+          "Investigación de palabras clave",
+          "Linkbuilding",
+          "GEO y AI Overviews"
+        ]
       },
       {
         "@type": "BreadcrumbList",
         "@id": "https://sergiogalos.es/sobre-mi/#breadcrumb",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://sergiogalos.es/" },
-          { "@type": "ListItem", "position": 2, "name": "Sobre mí", "item": "https://sergiogalos.es/sobre-mi/" }
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Inicio",
+            "item": "https://sergiogalos.es/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Sobre mí",
+            "item": "https://sergiogalos.es/sobre-mi/"
+          }
         ]
       },
       {
         "@type": "FAQPage",
         "mainEntity": [
-          { "@type": "Question", "name": "¿Trabajas solo o tienes equipo?", "acceptedAnswer": { "@type": "Answer", "text": "Trabajo solo en la parte estratégica y técnica, que es la que decide el resultado. Para volúmenes grandes de contenido o desarrollo me apoyo en colaboradores de confianza, siempre bajo mi supervisión y con un único interlocutor para ti: yo." } },
-          { "@type": "Question", "name": "¿Dónde atiendes?", "acceptedAnswer": { "@type": "Answer", "text": "Tengo base en Sabadell y me reúno en persona en Barcelona y el Vallès. Con el resto de España trabajo en remoto, con videollamadas e informes compartidos, y me desplazo a cualquier ciudad si el proyecto lo requiere." } },
-          { "@type": "Question", "name": "¿Cómo empezamos a trabajar?", "acceptedAnswer": { "@type": "Answer", "text": "Con una auditoría gratuita. Me envías tu web, la analizo y te explico qué oportunidad tienes en Google. Si encaja seguir, te propongo un formato (auditoría completa desde 900 €, consultoría mensual desde 300 € al mes o proyecto a medida a consultar) con presupuesto cerrado y sin permanencia." } }
+          {
+            "@type": "Question",
+            "name": "¿Trabajas solo o tienes equipo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Trabajo solo en la parte estratégica y técnica, que es la que decide el resultado. Para volúmenes grandes de contenido o desarrollo me apoyo en colaboradores de confianza, siempre bajo mi supervisión y con un único interlocutor para ti: yo."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Dónde atiendes?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tengo base en Sabadell y me reúno en persona en Barcelona y el Vallès. Con el resto de España trabajo en remoto, con videollamadas e informes compartidos, y me desplazo a cualquier ciudad si el proyecto lo requiere."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cómo empezamos a trabajar?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Con una auditoría gratuita. Me pasas tu web, la reviso y te cuento dónde está tu oportunidad en Google. Si tiene sentido seguir, te propongo un formato: auditoría completa desde 900 €, consultoría mensual desde 300 € al mes o proyecto a medida a consultar, siempre con presupuesto cerrado y sin permanencia."
+            }
+          }
         ]
       }
     ]

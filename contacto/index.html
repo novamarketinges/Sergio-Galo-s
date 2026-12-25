@@ -19,7 +19,9 @@
   <meta property="og:image" content="https://sergiogalos.es/images/consultor-seo.png">
   <meta property="og:locale" content="es_ES">
 
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232140e8'/%3E%3Ctext x='32' y='44' font-family='Arial,sans-serif' font-size='36' font-weight='bold' fill='white' text-anchor='middle'%3En%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
   <link rel="preload" href="/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -36,7 +38,9 @@
         "url": "https://sergiogalos.es/",
         "name": "sergiogalos.es",
         "inLanguage": "es-ES",
-        "publisher": { "@id": "https://sergiogalos.es/#negocio" }
+        "publisher": {
+          "@id": "https://sergiogalos.es/#negocio"
+        }
       },
       {
         "@type": "ContactPage",
@@ -45,11 +49,22 @@
         "name": "Contacto · Solicita tu auditoría SEO gratuita",
         "description": "Pide tu auditoría SEO gratuita. Analizo tu web y a tu competencia y te indico por dónde conviene empezar. Te respondo en menos de 24 horas.",
         "inLanguage": "es-ES",
-        "isPartOf": { "@id": "https://sergiogalos.es/#website" },
-        "primaryImageOfPage": { "@type": "ImageObject", "url": "https://sergiogalos.es/images/consultor-seo.png" },
-        "about": { "@id": "https://sergiogalos.es/#negocio" },
-        "breadcrumb": { "@id": "https://sergiogalos.es/contacto/#breadcrumb" },
-        "mainEntity": { "@id": "https://sergiogalos.es/#negocio" }
+        "isPartOf": {
+          "@id": "https://sergiogalos.es/#website"
+        },
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://sergiogalos.es/images/consultor-seo.png"
+        },
+        "about": {
+          "@id": "https://sergiogalos.es/#negocio"
+        },
+        "breadcrumb": {
+          "@id": "https://sergiogalos.es/contacto/#breadcrumb"
+        },
+        "mainEntity": {
+          "@id": "https://sergiogalos.es/#negocio"
+        }
       },
       {
         "@type": "ProfessionalService",
@@ -57,29 +72,105 @@
         "name": "Sergio Galo's, Consultor SEO",
         "url": "https://sergiogalos.es/",
         "telephone": "+34644738270",
-        "email": "hola@novamarketing.es",
         "image": "https://sergiogalos.es/images/consultor-seo.png",
-        "address": { "@type": "PostalAddress", "addressLocality": "Sabadell", "addressRegion": "Barcelona", "addressCountry": "ES" },
-        "areaServed": { "@type": "Country", "name": "España" },
-        "openingHoursSpecification": [{ "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "20:00" }],
-        "contactPoint": { "@type": "ContactPoint", "telephone": "+34644738270", "email": "hola@novamarketing.es", "contactType": "customer service", "availableLanguage": ["es", "ca"], "areaServed": "ES" },
-        "sameAs": ["https://www.linkedin.com/in/sergio-garcia-consultor-marketing/"],
-        "founder": { "@id": "https://sergiogalos.es/sobre-mi/#persona" }
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Sabadell",
+          "addressRegion": "Barcelona",
+          "addressCountry": "ES"
+        },
+        "areaServed": {
+          "@type": "Country",
+          "name": "España"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "09:00",
+            "closes": "20:00"
+          }
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+34644738270",
+          "contactType": "customer service",
+          "availableLanguage": [
+            "es",
+            "ca"
+          ],
+          "areaServed": "ES"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/sergio-garcia-consultor-marketing/"
+        ],
+        "founder": {
+          "@type": "Person",
+          "@id": "https://sergiogalos.es/sobre-mi/#persona",
+          "name": "Sergio García",
+          "url": "https://sergiogalos.es/sobre-mi/"
+        },
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://sergiogalos.es/#logo",
+          "url": "https://sergiogalos.es/images/logo-sergiogalos.png",
+          "contentUrl": "https://sergiogalos.es/images/logo-sergiogalos.png",
+          "width": 512,
+          "height": 512,
+          "caption": "Sergio Galo's"
+        }
       },
       {
         "@type": "BreadcrumbList",
         "@id": "https://sergiogalos.es/contacto/#breadcrumb",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://sergiogalos.es/" },
-          { "@type": "ListItem", "position": 2, "name": "Contacto", "item": "https://sergiogalos.es/contacto/" }
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Inicio",
+            "item": "https://sergiogalos.es/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Contacto",
+            "item": "https://sergiogalos.es/contacto/"
+          }
         ]
       },
       {
         "@type": "FAQPage",
         "mainEntity": [
-          { "@type": "Question", "name": "¿La auditoría inicial es realmente gratis?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. Reviso tu web, tu visibilidad actual y quién te gana en Google, y te cuento las tres oportunidades más claras que veo. Sin compromiso y con recomendaciones que puedes aplicar aunque no trabajemos juntos. La auditoría SEO completa, con rastreo exhaustivo y plan de acción detallado, es un servicio de pago desde 900 €." } },
-          { "@type": "Question", "name": "¿Cuánto tardas en responder?", "acceptedAnswer": { "@type": "Answer", "text": "Menos de 24 horas en días laborables, y te respondo yo, no un formulario automático. Si prefieres hablar directamente, puedes llamarme al 644 738 270 de lunes a viernes de 9 a 20." } },
-          { "@type": "Question", "name": "¿Necesito tener web para contactar?", "acceptedAnswer": { "@type": "Answer", "text": "No es imprescindible. Si todavía no tienes web o la estás rediseñando, es el mejor momento para hablar. El SEO rinde mucho más cuando entra antes de escribir la primera línea de código que cuando llega después del lanzamiento." } }
+          {
+            "@type": "Question",
+            "name": "¿La auditoría inicial es realmente gratis?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí. Reviso tu web, tu visibilidad actual y quién te gana en Google, y te cuento las tres oportunidades más claras que veo. Sin compromiso y con recomendaciones que puedes aplicar aunque no trabajemos juntos. La auditoría SEO completa, con rastreo exhaustivo y plan de acción detallado, es un servicio de pago desde 900 €."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cuánto tardas en responder?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Menos de 24 horas en días laborables, y te respondo yo, no un formulario automático. Si prefieres hablar directamente, puedes llamarme al 644 738 270 de lunes a viernes de 9 a 20, o escribirme por WhatsApp."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Necesito tener web para contactar?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No es imprescindible. Si todavía no tienes web o la estás rediseñando, es el mejor momento para hablar. El SEO rinde mucho más cuando entra antes de escribir la primera línea de código que cuando llega después del lanzamiento."
+            }
+          }
         ]
       }
     ]

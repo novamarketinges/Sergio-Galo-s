@@ -69,6 +69,10 @@ ${url ? `${pad}    <a class="agency-maps-link" href="${escHtml(url)}" target="_b
 ${pad}</div>`;
 }
 
+/* Agencia que ocupa el puesto 1 en todos los listados de agencias, salvo que el JSON
+   indique otra en "patrocinador" (o null para dejarlo sin puesto destacado). */
+const DESTACADA = "nova-marketing";
+
 /* Textos por servicio. {ciudad} se sustituye por el nombre de la ciudad. */
 const SERVICIOS = {
   "seo": {
@@ -133,9 +137,10 @@ function buildRanking(data, sponsors, h) {
 
   const list = [];
   let sponsor = null;
-  if (data.patrocinador) {
-    const sp = sponsors[data.patrocinador];
-    if (!sp) throw new Error(`el patrocinador "${data.patrocinador}" no está en contenido/patrocinadores.json`);
+  const destacada = data.patrocinador === undefined ? DESTACADA : data.patrocinador;
+  if (destacada) {
+    const sp = sponsors[destacada];
+    if (!sp) throw new Error(`el patrocinador "${destacada}" no está en contenido/patrocinadores.json`);
     const sede = (sp.sedes && sp.sedes[ciudadSlug]) || {};
     sponsor = {
       nombre: sp.nombre,
@@ -144,7 +149,8 @@ function buildRanking(data, sponsors, h) {
       dominio: sp.web.replace(/^https?:\/\//, "").replace(/\/$/, ""),
       telefono: sp.telefono || "",
       ciudad,
-      direccion: sede.direccion || "",
+      direccion: sede.direccion || sp.ubicacion || "",
+      conSede: !!sede.direccion,
       resenas: mapsOk(sede.maps) && sede.maps.valoracion
         ? `${Number(sede.maps.valoracion).toFixed(1).replace(".", ",")} en Google · ${sede.maps.resenas} reseñas en la ficha de ${ciudad}`
         : sede.resenas || "",
@@ -162,6 +168,8 @@ function buildRanking(data, sponsors, h) {
     list.push(Object.assign({ servicios: [], direccion: "", dato: "", ciudad }, a));
   }
   const n = list.length;
+  // la destacada no tiene oficina en esta ciudad: los textos no pueden decir que todas la tienen
+  const fuera = !!sponsor && !sponsor.conSede;
 
   /* ----- tarjetas ----- */
 
@@ -213,7 +221,9 @@ function buildRanking(data, sponsors, h) {
 
   /* ----- texto ----- */
 
-  const intro = (data.intro || []).map((p) => `<p>${p}</p>`).join("\n");
+  const intro = (data.intro || [])
+    .map((p) => (fuera ? p.replace(/^Esta lista reúne agencias/, `Esta lista reúne a ${esc(sponsor.nombre)}, la agencia que dirijo, y a agencias`) : p))
+    .map((p) => `<p>${p}</p>`).join("\n");
   const consultorSlug = data.consultor || ciudadSlug;
   const consultorLocal = fs.existsSync(path.join(h.ROOT, "consultor-seo", consultorSlug, "index.html"));
   const consultorCiudad = consultorLocal ? `/consultor-seo/${consultorSlug}/` : S.consultor;
@@ -274,7 +284,7 @@ ${list.map((a, i) => (a.patrocinado ? sponsorCard(a) : card(a, i))).join("\n")}
 
 <h2 id="metodologia">Cómo se ha elaborado esta lista</h2>
 
-<p>Para entrar en la selección, una agencia tiene que cumplir tres condiciones.</p>
+<p>${fuera ? `${esc(sponsor.nombre)} ocupa el puesto destacado y trabaja desde sus oficinas de Sabadell y Barcelona. El resto de agencias tiene que cumplir tres condiciones para entrar en la selección.` : "Para entrar en la selección, una agencia tiene que cumplir tres condiciones."}</p>
 
 <ul>
 ${S.criterios.map((c) => `  <li>${t(c)}</li>`).join("\n")}
@@ -338,10 +348,10 @@ ${S.elegir.map((e) => `  <li><strong>${e[0]}</strong> ${e[1]}</li>`).join("\n")}
   return {
     title: `Las ${n} mejores ${S.agencias} de ${ciudad}`,
     metaTitle: `Mejores ${S.agencias} de ${ciudad} en ${year} | Sergio Galo's`,
-    description: `Selección de ${n} ${S.agencias} con oficina en ${ciudad}. Servicios, especialidad y datos de cada una, y los criterios para elegir bien antes de pedir presupuesto.`,
-    excerpt: `${n} ${S.agencias} con oficina en ${ciudad}, con los servicios y los datos de cada una y los criterios que conviene revisar antes de pedir presupuesto.`,
+    description: `Selección de ${n} ${S.agencias} ${fuera ? "para empresas de" : "con oficina en"} ${ciudad}. Servicios, especialidad y datos de cada una, y los criterios para elegir bien antes de pedir presupuesto.`,
+    excerpt: `${n} ${S.agencias} ${fuera ? "para empresas de" : "con oficina en"} ${ciudad}, con los servicios y los datos de cada una y los criterios que conviene revisar antes de pedir presupuesto.`,
     takeaways: [
-      `La lista reúne ${n} ${S.agencias} con presencia en ${ciudad}, con datos tomados de la web de cada una.`,
+      fuera ? `La lista reúne a ${sponsor.nombre} y ${n - 1} ${S.agencias} con presencia en ${ciudad}, con datos tomados de la web de cada una.` : `La lista reúne ${n} ${S.agencias} con presencia en ${ciudad}, con datos tomados de la web de cada una.`,
       sponsor ? `El primer puesto es un espacio destacado. El resto sigue un orden editorial.` : `El orden de la lista responde a un criterio editorial.`,
       `Antes de decidir, pide casos de tu sector, pregunta quién llevará tu cuenta y revisa las condiciones de salida.`
     ],

@@ -14,7 +14,6 @@ Copia un archivo existente, cámbiale el nombre y edita:
   "servicio": "seo",
   "ciudad": "Valencia",
   "fecha": "2026-12-10",
-  "patrocinador": "nova-marketing",
   "intro": ["Primer párrafo propio de la ciudad.", "Segundo párrafo."],
   "agencias": [
     {
@@ -32,11 +31,17 @@ Copia un archivo existente, cámbiale el nombre y edita:
 - `servicio` admite `seo` y `marketing-digital`. Los textos comunes (criterios, cómo elegir, preguntas frecuentes) están en `scripts/rankings.js`. Para un servicio nuevo, añade allí otro bloque.
 - El título, la descripción, la tabla resumen, la portada y los datos estructurados se generan solos.
 
+## Quién ocupa el puesto 1
+
+- Listados de agencias (SEO, marketing digital o cualquier otro servicio): **siempre Nova Marketing** (novamarketing.es). Sale sola, sin escribir nada en el JSON (constante `DESTACADA` de `scripts/rankings.js`).
+- Listados de consultores (mejor consultor SEO, mejor consultor de marketing digital…): **siempre Sergio, con esta web** (sergiogalos.es). Aún no hay ninguno. Al crear el primero hay que añadir su servicio en `scripts/rankings.js` y su ficha en `patrocinadores.json`.
+- El recuadro «Transparencia», que dice que Nova es la agencia de Sergio, se mantiene siempre.
+
 ## Puesto destacado
 
-- Si el listado tiene `patrocinador`, esa agencia ocupa el puesto 1 con la tarjeta destacada y la etiqueta "Agencia destacada". La palabra "patrocinado" no aparece en la página. No hay que incluirla en `agencias`.
-- Sin `patrocinador`, el puesto 1 es una tarjeta normal y el texto de transparencia cambia solo.
-- Los patrocinadores se definen en `contenido/patrocinadores.json` (nombre, enlaces por servicio, descripción, puntos destacados y `sedes` con la dirección y las reseñas de cada ciudad). Si se añade una ciudad con patrocinador, conviene añadir también su sede.
+- `patrocinador` solo hace falta para poner a otra agencia. La destacada ocupa el puesto 1 con la tarjeta destacada y la etiqueta "Agencia destacada". La palabra "patrocinado" no aparece en la página. No hay que incluirla en `agencias`.
+- Con `"patrocinador": null`, el puesto 1 es una tarjeta normal y el texto de transparencia cambia solo.
+- Los patrocinadores se definen en `contenido/patrocinadores.json` (nombre, enlaces por servicio, descripción, puntos destacados y `sedes` con la dirección y las reseñas de cada ciudad). Si la destacada no tiene sede en la ciudad, se muestra su `ubicacion` y los textos se adaptan para no decir que tiene oficina allí.
 - Las reseñas de Google de `sedes` son un dato que cambia. Revísalo de vez en cuando.
 
 ## Publicación programada
@@ -45,7 +50,7 @@ Un listado o artículo con `fecha` futura no se genera hasta que llega ese día 
 
 El campo opcional `consultor` indica la carpeta de `/consultor-seo/` que se enlaza cuando no coincide con el nombre (por ejemplo `la-coruna` para A Coruña).
 
-Ninguna agencia aparece en más de 2 listados.
+Ninguna agencia aparece en más de 2 listados, salvo Nova Marketing, que está en todos.
 
 ## Servicios (píldoras)
 
