@@ -256,7 +256,9 @@ function buildRanking(data, sponsors, h) {
     sponsor = {
       nombre: sp.nombre,
       marca: sp.marca || sp.nombre,
-      web: (sp.enlaces && sp.enlaces[data.servicio]) || sp.web,
+      web: sp.interno && fs.existsSync(path.join(h.ROOT, "consultor-seo", data.consultor || ciudadSlug, "index.html"))
+        ? `${SITE}/consultor-seo/${data.consultor || ciudadSlug}/`
+        : (sp.enlaces && sp.enlaces[data.servicio]) || sp.web,
       dominio: sp.web.replace(/^https?:\/\//, "").replace(/\/$/, ""),
       telefono: sp.telefono || "",
       ciudad,
@@ -289,10 +291,11 @@ function buildRanking(data, sponsors, h) {
   const L = S.persona
     ? { col: "Consultor", badge: "Consultor destacado", mini: "Destacado", para: "Para consultores", pregunta: `¿Eres ${S.agencia} y quieres aparecer en este listado?`, tuNombre: "tu nombre y tu web", campoNombre: "Nombre profesional o marca *", campoWeb: "Tu web *", placeholder: "www.miweb.com", cuenta: "Cuéntame quién eres y te respondo con los pasos.", mensaje: "Servicios, especialidad y lo que quieras añadir" }
     : { col: "Agencia", badge: "Agencia destacada", mini: "Destacada", para: "Para agencias", pregunta: X ? `¿Tienes una agencia ${X.especialidad} y quieres aparecer en este listado?` : `¿Tienes una agencia en ${ciudad} y quieres aparecer en este listado?`, tuNombre: "el nombre y la web de tu agencia", campoNombre: "Nombre de la agencia *", campoWeb: "Web de la agencia *", placeholder: "www.miagencia.com", cuenta: "Cuéntame qué agencia es y te respondo con los pasos.", mensaje: X ? "Servicios, casos del sector y lo que quieras añadir" : `Servicios, oficina en ${ciudad} y lo que quieras añadir` };
+  const enCiudad = !!S.persona && ciudad !== "España";
   const lugar = X ? X.para : `de ${ciudad}`;
   const listadoDe = X || S.persona ? `${S.agencias} ${lugar}` : ciudad;
-  const conQue = X ? X.trabajan : S.persona ? `de ${ciudad}` : fuera ? `para empresas de ${ciudad}` : `con oficina en ${ciudad}`;
-  const criterios = X ? [`Trabajan en España y su web indica ${X.trabajan}, o tienen casos o servicios para ese sector.`].concat(S.criterios.slice(1)) : S.criterios;
+  const conQue = X ? X.trabajan : S.persona ? (enCiudad ? `para negocios de ${ciudad}` : `de ${ciudad}`) : fuera ? `para empresas de ${ciudad}` : `con oficina en ${ciudad}`;
+  const criterios = X ? [`Trabajan en España y su web indica ${X.trabajan}, o tienen casos o servicios para ese sector.`].concat(S.criterios.slice(1)) : enCiudad ? ["Tienen su base en {ciudad} o en su área, o atienden en remoto a negocios de la zona."].concat(S.criterios.slice(1)) : S.criterios;
   const elegir = X ? X.elegir : S.elegir;
   const faq = X ? X.faq[data.servicio] : S.faq;
 

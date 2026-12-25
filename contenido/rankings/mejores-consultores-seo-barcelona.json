@@ -1,0 +1,114 @@
+{
+  "servicio": "consultor-seo",
+  "ciudad": "Barcelona",
+  "enlace": "Consultores SEO de Barcelona",
+  "fecha": "2026-12-25",
+  "intro": [
+    "En Barcelona hay consultores SEO para todo tipo de proyectos. Algunos trabajan con plataformas que reciben millones de visitas y otros con comercios, despachos y pymes de barrio. Lo importante es encontrar a quien haya resuelto un problema como el tuyo.",
+    "Esta lista reúne a consultores que trabajan en Barcelona, con la especialidad de cada uno. Me incluyo en primer lugar porque es mi web. Trabajo desde Sabadell y me reúno en persona en Barcelona y el Vallès."
+  ],
+  "agencias": [
+    {
+      "nombre": "Esteve Castells",
+      "web": "https://estevecastells.com/",
+      "direccion": "Barcelona",
+      "servicios": [
+        "SEO",
+        "SEO técnico",
+        "GEO e IA"
+      ],
+      "descripcion": "Consultor independiente de SEO y GEO con base en Barcelona. Trabaja con webs grandes, marketplaces, portales de clasificados y SaaS, y asesora a startups en su crecimiento. Fue responsable de SEO de Adevinta durante cinco años y es fundador de LLM Pulse, una herramienta que mide la visibilidad en buscadores con IA.",
+      "dato": "Antiguo Head of SEO de Adevinta"
+    },
+    {
+      "nombre": "Natzir Turrado",
+      "web": "https://natzir.com/",
+      "direccion": "Barcelona y proyectos internacionales",
+      "servicios": [
+        "SEO",
+        "SEO técnico",
+        "CRO"
+      ],
+      "descripcion": "Consultor SEO y CRO freelance que trabaja en remoto con grandes marcas y puede desplazarse en Barcelona. Une SEO técnico, experiencia de usuario y ciencia de datos, y suele ocuparse de webs que han perdido tráfico orgánico. Es ponente habitual en eventos del sector.",
+      "dato": "16 años de experiencia, según su web"
+    },
+    {
+      "nombre": "Xavier Castellnou",
+      "web": "https://xaviercastellnou.es/",
+      "direccion": "Barcelona",
+      "servicios": [
+        "SEO",
+        "Auditoría SEO",
+        "GEO e IA"
+      ],
+      "descripcion": "Consultor SEO freelance que se dedica al marketing digital desde 2006, con experiencia en agencias y en el lado del cliente. Separa su trabajo en auditorías cerradas y posicionamiento continuo, y cuenta con otros profesionales cuando hace falta desarrollo o redacción.",
+      "dato": "Imparte formación SEO en escuelas de negocio y universidades"
+    },
+    {
+      "nombre": "Adrià Torreño",
+      "web": "https://adriatorreno.com/",
+      "direccion": "Barcelona",
+      "servicios": [
+        "SEO",
+        "SEO internacional",
+        "Contenidos"
+      ],
+      "descripcion": "Consultor SEO freelance que ha trabajado en proyectos nacionales e internacionales de finanzas, seguros, moda, inmobiliario, viajes y SaaS. Parte de un análisis del negocio, los clientes y la competencia para diseñar una estrategia centrada en contactos y ventas.",
+      "dato": "Más de 10 años en marketing digital y más de 60 proyectos, según su web"
+    },
+    {
+      "nombre": "Marc Royo",
+      "web": "https://marcroyo.com/",
+      "direccion": "Barcelona",
+      "servicios": [
+        "SEO",
+        "SEO técnico",
+        "SEO local",
+        "Link building",
+        "GEO e IA"
+      ],
+      "descripcion": "Consultor SEO freelance que trabaja con empresas y autónomos de toda España. Cubre auditoría técnica, estudio de palabras clave, arquitectura web, contenidos, enlaces y SEO local. Ofrece también mentorías para quien prefiere aprender a hacerlo por su cuenta.",
+      "dato": "Más de 50 proyectos SEO, según su web"
+    },
+    {
+      "nombre": "Albert Martínez",
+      "web": "https://albertmartinez.digital/",
+      "direccion": "Barcelona",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "SEO para ecommerce",
+        "Link building",
+        "Diseño web"
+      ],
+      "descripcion": "Diseñador web y consultor SEO freelance que trabaja sin permanencia. Ofrece auditorías, SEO local, contenidos, enlaces y SEO técnico, sueltos o dentro de un plan mensual, y también lleva tiendas online. Publica sus tarifas en la web.",
+      "dato": "Auditoría desde 700 € y SEO mensual desde 300 €, según su web"
+    },
+    {
+      "nombre": "Mònica Cabaní",
+      "web": "https://monicacabani.com/",
+      "direccion": "Barcelona",
+      "servicios": [
+        "SEO",
+        "Auditoría SEO",
+        "Diseño web"
+      ],
+      "descripcion": "Consultora SEO y diseñadora de webs en WordPress que trabaja con pymes y autónomos de España y de otros países. Se ocupa del estudio de palabras clave, los contenidos, los aspectos técnicos y la velocidad de carga. Su web está disponible también en catalán.",
+      "dato": "Más de 9 años de experiencia, según su web"
+    },
+    {
+      "nombre": "Sonia Romeu",
+      "web": "https://soniaromeu.com/",
+      "direccion": "Barcelona",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "Contenidos",
+        "Diseño web"
+      ],
+      "descripcion": "Consultora freelance de marketing digital que gestiona en persona cada proyecto. Trabaja con pymes, autónomos y empresas de servicios que quieren mejorar la calidad de su tráfico orgánico. Revisa la demanda, la arquitectura de contenidos y la parte técnica, y ordena las mejoras por prioridad.",
+      "dato": ""
+    }
+  ]
+}
