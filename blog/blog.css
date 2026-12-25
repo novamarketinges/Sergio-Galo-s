@@ -992,6 +992,11 @@
   color: rgba(255, 255, 255, 0.6);
 }
 
+.cover .cv-link { cursor: pointer; }
+.cover .cv-link rect:first-child { transition: fill 0.18s ease; }
+.cover .cv-link:hover .cv-soft { fill: var(--niebla); }
+.cover .cv-link:hover .cv-blue { fill: var(--marino, #16284a); }
+.cover .cv-link:focus-visible { outline: 2px solid var(--azul); outline-offset: 2px; border-radius: 8px; }
 .cover .cv-num { font-family: var(--font-mono); font-weight: 500; }
 
 @media (max-width: 720px) {

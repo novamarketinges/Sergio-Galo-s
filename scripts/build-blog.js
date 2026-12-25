@@ -380,7 +380,7 @@ ${attribution}
 function card(p, { featured = false, level = "h3" } = {}) {
   return `
           <article class="post-card${featured ? " is-featured" : ""}" data-tema="${p.temaSlug}">
-            <a class="post-card-cover cover" href="${p.url}" tabindex="-1" aria-hidden="true">${p.cover}</a>
+            <a class="post-card-cover cover" href="${p.url}" tabindex="-1" aria-hidden="true">${p.cover.replace(/ data-ficha="[^"]*"/g, "")}</a>
             <div class="post-card-body">
               <div class="post-card-meta"><span class="chip ${CHIP[p.temaSlug] || "chip-blue"}">${esc(p.tema)}</span><span>${p.minutes} min de lectura</span></div>
               <${level}><a href="${p.url}">${esc(p.title)}</a></${level}>
@@ -522,6 +522,11 @@ ${cta("¿Prefieres que lo mire yo?", "Pásame tu web y te digo qué está frenan
 
 /* ---------- artículo ---------- */
 
+// portada de los listados: cada fila baja a su ficha dentro de la misma página
+function coverConEnlaces(svg) {
+  return svg.replace(/<g data-ficha="([^"]*)">([\s\S]*?)<\/g>/g, '<a class="cv-link" href="#$1">$2</a>');
+}
+
 function renderPost(p, posts, v) {
   const canonical = `${SITE}${p.url}`;
   const chip = CHIP[p.temaSlug] || "chip-blue";
@@ -620,7 +625,7 @@ function renderPost(p, posts, v) {
               <p><a href="${AUTHOR.url}" rel="author">${AUTHOR.name}</a><span>${AUTHOR.role} · <time datetime="${p.date}">${fecha(p.date)}</time>${updated}</span></p>
             </div>
           </div>
-          <figure class="post-cover cover" aria-hidden="true">${p.cover}</figure>
+          <figure class="post-cover cover"${p.ranking ? "" : ' aria-hidden="true"'}>${coverConEnlaces(p.cover)}</figure>
         </div>
       </header>
 

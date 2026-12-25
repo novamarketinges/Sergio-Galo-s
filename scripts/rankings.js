@@ -444,9 +444,9 @@ ${elegir.map((e) => `  <li><strong>${e[0]}</strong> ${e[1]}</li>`).join("\n")}
   const rows = list.slice(0, 4).map((a, i) => {
     const y = 68 + i * 36;
     const first = i === 0 && !!a.patrocinado;
-    return `<rect class="${first ? "cv-blue" : "cv-soft"}" x="72" y="${y}" width="256" height="30" rx="8"/>
+    return `<g data-ficha="${slugify(a.nombre)}"><rect class="${first ? "cv-blue" : "cv-soft"}" x="72" y="${y}" width="256" height="30" rx="8"/>
   <text class="cv-b ${first ? "cv-t-white" : "cv-t-ink"}" x="84" y="${y + 19}"><tspan class="cv-num">${i + 1}</tspan>  ${esc(a.nombre.length > 24 ? a.nombre.slice(0, 23) + "…" : a.nombre)}</text>
-  ${first && a.patrocinado ? `<rect x="252" y="${y + 7}" width="66" height="16" rx="8" fill="#fff" opacity="0.18"/><text class="cv-t-white" x="285" y="${y + 18.5}" text-anchor="middle" style="font-size:8.5px">${L.mini.toLowerCase()}</text>` : ""}`;
+  ${first && a.patrocinado ? `<rect x="252" y="${y + 7}" width="66" height="16" rx="8" fill="#fff" opacity="0.18"/><text class="cv-t-white" x="285" y="${y + 18.5}" text-anchor="middle" style="font-size:8.5px">${L.mini.toLowerCase()}</text>` : ""}</g>`;
   }).join("\n  ");
   const cover = `<svg viewBox="0 0 400 240">
   <rect class="cv-panel" x="56" y="22" width="288" height="196" rx="14"/>
