@@ -149,7 +149,7 @@ function buildRanking(data, sponsors, h) {
       dominio: sp.web.replace(/^https?:\/\//, "").replace(/\/$/, ""),
       telefono: sp.telefono || "",
       ciudad,
-      direccion: sede.direccion || sp.ubicacion || "",
+      direccion: sede.direccion || "",
       conSede: !!sede.direccion,
       resenas: mapsOk(sede.maps) && sede.maps.valoracion
         ? `${Number(sede.maps.valoracion).toFixed(1).replace(".", ",")} en Google · ${sede.maps.resenas} reseñas en la ficha de ${ciudad}`
@@ -185,7 +185,7 @@ function buildRanking(data, sponsors, h) {
   <div class="agency-sponsor-grid">
     <div class="agency-sponsor-main">
       <h3><span class="agency-brand">${esc(a.marca)}</span>${esc(a.nombre)}</h3>
-      <p class="agency-place">${esc(a.direccion || a.ciudad)}</p>
+      ${a.direccion ? `<p class="agency-place">${esc(a.direccion)}</p>` : ""}
       ${descHtml(a.descripcion, "      ")}
       ${srvHtml(a.servicios, "chip-srv", "      ")}
       ${mapsHtml(a.maps, "      ")}
@@ -284,7 +284,7 @@ ${list.map((a, i) => (a.patrocinado ? sponsorCard(a) : card(a, i))).join("\n")}
 
 <h2 id="metodologia">Cómo se ha elaborado esta lista</h2>
 
-<p>${fuera ? `${esc(sponsor.nombre)} ocupa el puesto destacado y trabaja desde sus oficinas de Sabadell y Barcelona. El resto de agencias tiene que cumplir tres condiciones para entrar en la selección.` : "Para entrar en la selección, una agencia tiene que cumplir tres condiciones."}</p>
+<p>${fuera ? `${esc(sponsor.nombre)} ocupa el puesto destacado. El resto de agencias tiene que cumplir tres condiciones para entrar en la selección.` : "Para entrar en la selección, una agencia tiene que cumplir tres condiciones."}</p>
 
 <ul>
 ${S.criterios.map((c) => `  <li>${t(c)}</li>`).join("\n")}

@@ -41,7 +41,7 @@ Copia un archivo existente, cámbiale el nombre y edita:
 
 - `patrocinador` solo hace falta para poner a otra agencia. La destacada ocupa el puesto 1 con la tarjeta destacada y la etiqueta "Agencia destacada". La palabra "patrocinado" no aparece en la página. No hay que incluirla en `agencias`.
 - Con `"patrocinador": null`, el puesto 1 es una tarjeta normal y el texto de transparencia cambia solo.
-- Los patrocinadores se definen en `contenido/patrocinadores.json` (nombre, enlaces por servicio, descripción, puntos destacados y `sedes` con la dirección y las reseñas de cada ciudad). Si la destacada no tiene sede en la ciudad, se muestra su `ubicacion` y los textos se adaptan para no decir que tiene oficina allí.
+- Los patrocinadores se definen en `contenido/patrocinadores.json` (nombre, enlaces por servicio, descripción, puntos destacados y `sedes` con la dirección y las reseñas de cada ciudad). Si la destacada no tiene sede en la ciudad, no se muestra ninguna ubicación y los textos se adaptan para no decir que tiene oficina allí.
 - Las reseñas de Google de `sedes` son un dato que cambia. Revísalo de vez en cuando.
 
 ## Publicación programada
