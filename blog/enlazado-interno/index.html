@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- generado por scripts/build-blog.js · no editar a mano -->
+  <!-- Consentimiento de cookies (Consent Mode v2): sin aceptar el aviso, Google Analytics no guarda cookies. Sin elección guardada, la página se desenfoca hasta elegir (salvo en las páginas legales) -->
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)};(function(){var v=null;try{var c=JSON.parse(localStorage.getItem('sg_consent'));if(c&&Date.now()-c.ts<31536000000)v=c.v}catch(e){}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:v==='granted'?'granted':'denied'});if(v!=='granted'&&v!=='denied'&&location.pathname.indexOf('/politica-de-')!==0){var h=document.documentElement;h.classList.add('sg-aviso');addEventListener('load',function(){setTimeout(function(){if(!document.querySelector('.cookie-aviso'))h.classList.remove('sg-aviso')},3000)})}})();</script>
+  <!-- Google Tag Manager: se carga al terminar de cargar la página y después del primer pintado con contenido (FCP), o antes si hay interacción -->
+  <script>window.dataLayer=window.dataLayer||[];(function(w,d){var ok=0,ev=['scroll','pointerdown','keydown','touchstart','mousemove'];function gtm(){if(ok)return;ok=1;ev.forEach(function(e){w.removeEventListener(e,gtm)});w.dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});var j=d.createElement('script');j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id=GTM-5MJK9HXR';d.head.appendChild(j)}ev.forEach(function(e){w.addEventListener(e,gtm,{passive:true})});w.addEventListener('load',function(){var P=w.PerformanceObserver;if(P&&P.supportedEntryTypes&&P.supportedEntryTypes.indexOf('paint')>-1){new P(function(l,o){if(l.getEntriesByName('first-contentful-paint').length){o.disconnect();setTimeout(gtm,0)}}).observe({type:'paint',buffered:true})}else{gtm()}})})(window,document);</script>
+  <!-- End Google Tag Manager -->
+  <title>Enlazado interno en SEO, guía práctica | Sergio Galo's</title>
+  <meta name="description" content="Por qué los enlaces internos influyen en el posicionamiento, cómo elegir el texto ancla, qué son las páginas pilar y las huérfanas y un método de cuatro pasos.">
+  <link rel="canonical" href="https://sergiogalos.es/blog/enlazado-interno/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Enlazado interno: cómo repartir la fuerza de tu web entre las páginas que importan">
+  <meta property="og:description" content="Los enlaces entre tus propias páginas le dicen a Google cuáles son importantes y de qué tratan. Cómo usarlos bien, con un método de cuatro pasos que puedes aplicar esta semana.">
+  <meta property="og:url" content="https://sergiogalos.es/blog/enlazado-interno/">
+  <meta property="og:image" content="https://sergiogalos.es/images/consultor-seo.png">
+  <meta property="og:locale" content="es_ES">
+  <meta property="article:published_time" content="2026-12-25">
+  <meta property="article:modified_time" content="2026-12-25">
+  <meta property="article:section" content="SEO On Page">
+
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+  <link rel="preload" href="/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+
+  <link rel="stylesheet" href="/styles.css?v=20261210f">
+  <link rel="stylesheet" href="/blog/blog.css?v=7d5c83f1">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://sergiogalos.es/#website",
+      "url": "https://sergiogalos.es/",
+      "name": "sergiogalos.es",
+      "description": "Consultor SEO independiente en España",
+      "inLanguage": "es-ES",
+      "publisher": {
+        "@id": "https://sergiogalos.es/#negocio"
+      }
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://sergiogalos.es/#negocio",
+      "name": "Sergio Galo's, Consultor SEO",
+      "alternateName": "sergiogalos.es",
+      "url": "https://sergiogalos.es/",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://sergiogalos.es/#logo",
+        "url": "https://sergiogalos.es/images/logo-sergiogalos.png",
+        "contentUrl": "https://sergiogalos.es/images/logo-sergiogalos.png",
+        "width": 512,
+        "height": 512,
+        "caption": "Sergio Galo's"
+      },
+      "image": "https://sergiogalos.es/images/consultor-seo.png",
+      "telephone": "+34644738270",
+      "priceRange": "€€",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Sabadell",
+        "addressRegion": "Barcelona",
+        "addressCountry": "ES"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "España"
+      },
+      "founder": {
+        "@type": "Person",
+        "@id": "https://sergiogalos.es/sobre-mi/#persona",
+        "name": "Sergio García",
+        "url": "https://sergiogalos.es/sobre-mi/"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/sergio-garcia-consultor-marketing/"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://sergiogalos.es/blog/enlazado-interno/#webpage",
+      "url": "https://sergiogalos.es/blog/enlazado-interno/",
+      "name": "Enlazado interno: cómo repartir la fuerza de tu web entre las páginas que importan",
+      "description": "Por qué los enlaces internos influyen en el posicionamiento, cómo elegir el texto ancla, qué son las páginas pilar y las huérfanas y un método de cuatro pasos.",
+      "inLanguage": "es-ES",
+      "isPartOf": {
+        "@id": "https://sergiogalos.es/#website"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://sergiogalos.es/images/consultor-seo.png",
+        "width": 1067,
+        "height": 1333
+      },
+      "datePublished": "2026-12-25",
+      "dateModified": "2026-12-25",
+      "breadcrumb": {
+        "@id": "https://sergiogalos.es/blog/enlazado-interno/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://sergiogalos.es/blog/enlazado-interno/#articulo",
+      "headline": "Enlazado interno: cómo repartir la fuerza de tu web entre las páginas que importan",
+      "description": "Por qué los enlaces internos influyen en el posicionamiento, cómo elegir el texto ancla, qué son las páginas pilar y las huérfanas y un método de cuatro pasos.",
+      "url": "https://sergiogalos.es/blog/enlazado-interno/",
+      "mainEntityOfPage": {
+        "@id": "https://sergiogalos.es/blog/enlazado-interno/#webpage"
+      },
+      "inLanguage": "es-ES",
+      "datePublished": "2026-12-25",
+      "dateModified": "2026-12-25",
+      "articleSection": "SEO On Page",
+      "wordCount": 1284,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://sergiogalos.es/images/consultor-seo.png",
+        "width": 1067,
+        "height": 1333
+      },
+      "author": {
+        "@type": "Person",
+        "@id": "https://sergiogalos.es/sobre-mi/#persona",
+        "name": "Sergio García",
+        "url": "https://sergiogalos.es/sobre-mi/"
+      },
+      "publisher": {
+        "@id": "https://sergiogalos.es/#negocio"
+      },
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://sergiogalos.es/blog/#blog",
+        "name": "Blog de SEO de Sergio Galo's",
+        "url": "https://sergiogalos.es/blog/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://sergiogalos.es/blog/enlazado-interno/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://sergiogalos.es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://sergiogalos.es/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Enlazado interno: cómo repartir la fuerza de tu web entre las páginas que importan",
+          "item": "https://sergiogalos.es/blog/enlazado-interno/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Cuántos enlaces internos debe tener una página?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No hay un número correcto. Depende de la longitud del contenido y de cuántas páginas relacionadas existan. El criterio que utilizo es que cada enlace tenga sentido para quien está leyendo. Si el enlace ayuda a seguir el tema o a dar el siguiente paso, se queda. Si está solo para sumar, sobra."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Los enlaces del menú cuentan igual que los del texto?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Los dos cuentan, pero aportan cosas distintas. El menú indica qué páginas son las principales de la web porque aparece en todas partes. Los enlaces dentro del texto añaden contexto, ya que están rodeados de contenido sobre el mismo tema y llevan un texto ancla más descriptivo. Una página importante debería recibir de los dos tipos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo usar siempre el mismo texto ancla para una página?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En los enlaces internos no pasa nada por repetir un texto ancla descriptivo. Aun así, lo natural es que varíe un poco según la frase en la que va el enlace. Lo que conviene evitar es usar el mismo texto ancla para enlazar a dos páginas diferentes, porque le das a Google una señal contradictoria."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Hay que poner nofollow en algún enlace interno?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Por norma general, no. El atributo nofollow en enlaces internos impide que esa señal llegue a tus propias páginas. Si no quieres que Google indexe una página, la herramienta adecuada es la directiva noindex en la propia página, no quitarle fuerza a los enlaces que apuntan a ella."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5MJK9HXR"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+
+  <div class="read-progress" aria-hidden="true"><i></i></div>
+
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="/" class="wordmark" aria-label="sergiogalos.es · inicio">sergiogalos<span class="tld">.es</span></a>
+      <nav aria-label="Principal">
+        <ul class="nav-links">
+          <li class="nav-item"><a href="/#servicios">Servicios</a></li>
+          <li class="nav-item"><a href="/#especializaciones">Especializaciones</a></li>
+          <li class="nav-item"><a href="/#metodo">Método</a></li>
+          <li class="nav-item"><a href="/#planes">Planes</a></li>
+          <li class="nav-item"><a href="/casos-de-exito/">Casos</a></li>
+          <li class="nav-item"><a href="/blog/">Blog</a></li>
+          <li class="nav-item"><a href="/sobre-mi/">Sobre mí</a></li>
+          <li><a class="btn btn-primary btn-sm" href="/contacto/">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <article class="post">
+
+      <!-- ================= CABECERA ================= -->
+      <header class="container post-head">
+        <nav class="crumbs" aria-label="Migas de pan">
+          <a href="/">Inicio</a><span>›</span><a href="/blog/">Blog</a><span>›</span><span aria-current="page">SEO On Page</span>
+        </nav>
+        <div class="post-head-grid">
+          <div class="post-head-copy">
+            <div class="post-meta-top"><a class="chip chip-blue" href="/blog/?tema=seo-on-page">SEO On Page</a><span>6 min de lectura</span></div>
+            <h1 class="post-title">Enlazado interno: cómo repartir la fuerza de tu web entre las páginas que importan</h1>
+            <p class="post-dek">Los enlaces entre tus propias páginas le dicen a Google cuáles son importantes y de qué tratan. Cómo usarlos bien, con un método de cuatro pasos que puedes aplicar esta semana.</p>
+            <div class="post-byline">
+              <img src="/images/sergio-garcia-avatar.webp" alt="" width="48" height="48">
+              <p><a href="/sobre-mi/" rel="author">Sergio García</a><span>Consultor SEO · <time datetime="2026-12-25">25 de diciembre de 2026</time></span></p>
+            </div>
+          </div>
+          <figure class="post-cover cover" aria-hidden="true"><svg viewBox="0 0 400 240">
+  <rect class="cv-panel" x="56" y="24" width="288" height="192" rx="14"/>
+  <line x1="200" y1="72" x2="112" y2="132" stroke="#c9d1dc" stroke-width="2"/>
+  <line x1="200" y1="72" x2="200" y2="132" stroke="#c9d1dc" stroke-width="2"/>
+  <line x1="200" y1="72" x2="288" y2="132" stroke="#c9d1dc" stroke-width="2"/>
+  <path class="cv-stroke-blue" d="M112 146 Q156 172 200 146" style="stroke-width:2"/>
+  <rect class="cv-blue" x="150" y="44" width="100" height="30" rx="15"/>
+  <text class="cv-t-white" x="200" y="63" text-anchor="middle">página pilar</text>
+  <rect class="cv-mist" x="74" y="118" width="76" height="28" rx="8"/>
+  <text class="cv-t-ink" x="112" y="136" text-anchor="middle">precios</text>
+  <rect class="cv-mist" x="162" y="118" width="76" height="28" rx="8"/>
+  <text class="cv-t-ink" x="200" y="136" text-anchor="middle">tipos</text>
+  <rect class="cv-mist" x="250" y="118" width="76" height="28" rx="8"/>
+  <text class="cv-t-ink" x="288" y="136" text-anchor="middle">cuidados</text>
+  <rect class="cv-err-bg" x="74" y="172" width="252" height="28" rx="8"/>
+  <text class="cv-t-err" x="200" y="190" text-anchor="middle">página huérfana · 0 enlaces</text>
+</svg></figure>
+        </div>
+      </header>
+
+      <!-- ================= CUERPO ================= -->
+      <div class="post-body-band">
+        <div class="container post-layout">
+
+          <aside class="post-aside">
+            <details class="post-toc" open>
+              <summary>En este artículo</summary>
+              <nav aria-label="Índice del artículo">
+                <ol>
+                  <li><a href="#por-que-importa-el-enlazado-interno">Por qué importa el enlazado interno</a></li>
+                  <li><a href="#los-tipos-de-enlaces-internos">Los tipos de enlaces internos</a></li>
+                  <li><a href="#el-texto-ancla">El texto ancla</a></li>
+                  <li><a href="#paginas-pilar">Páginas pilar</a></li>
+                  <li><a href="#paginas-huerfanas-y-paginas-enterradas">Páginas huérfanas y páginas enterradas</a></li>
+                  <li><a href="#un-metodo-sencillo-en-cuatro-pasos">Un método sencillo en cuatro pasos</a></li>
+                  <li><a href="#errores-habituales">Errores habituales</a></li>
+                  <li><a href="#preguntas-frecuentes">Preguntas frecuentes</a></li>
+                </ol>
+              </nav>
+            </details>
+            <div class="post-aside-cta">
+              <strong>¿Quieres saber cómo está tu web?</strong>
+              <p>Te envío un diagnóstico con las tres acciones con más impacto para tu caso. Gratis y sin compromiso.</p>
+              <a class="btn btn-primary btn-sm" href="#contacto">Pedir auditoría gratuita</a>
+            </div>
+          </aside>
+
+          <div class="post-content">
+            <aside class="post-takeaways" aria-label="Resumen del artículo">
+              <p class="post-takeaways-title">En resumen</p>
+              <ul>
+                <li>Google descubre las páginas siguiendo enlaces y da más importancia a las que reciben más enlaces desde otras páginas relevantes de tu web.</li>
+                <li>El texto ancla debe describir la página de destino. Un enlace que dice haz clic aquí desaprovecha esa información.</li>
+                <li>Una página pilar agrupa un tema y enlaza a las páginas de detalle, que a su vez enlazan de vuelta.</li>
+                <li>Las páginas huérfanas, sin ningún enlace interno, casi nunca posicionan. Se detectan cruzando un rastreo con el sitemap.</li>
+              </ul>
+            </aside>
+
+            <div class="prose">
+<p>Cuando se habla de enlaces en SEO casi todo el mundo piensa en conseguir que otras webs te enlacen. Los enlaces que van de una página a otra dentro de tu propia web reciben mucha menos atención y, sin embargo, son los únicos que controlas por completo. Puedes decidir desde dónde salen, a dónde van y con qué palabras.</p>
+
+<p>En muchas webs de pequeñas empresas el enlazado interno se limita al menú y al pie de página. El resultado es que las páginas más rentables reciben la misma atención que el aviso legal. Corregirlo no cuesta dinero y suele ser de las primeras cosas que propongo.</p>
+
+<h2 id="por-que-importa-el-enlazado-interno">Por qué importa el enlazado interno</h2>
+
+<p>Los enlaces internos cumplen cuatro funciones a la vez.</p>
+
+<ul>
+  <li><strong>Permiten que Google encuentre tus páginas.</strong> El rastreador llega a una página, sigue los enlaces que contiene y así descubre las demás. Una página a la que no apunta ningún enlace depende solo del sitemap para ser encontrada.</li>
+  <li><strong>Indican qué páginas son importantes.</strong> Una página enlazada desde la portada, el menú y varios artículos recibe más peso que otra a la que solo se llega desde una entrada antigua del blog.</li>
+  <li><strong>Dan contexto.</strong> El texto del enlace y el contenido que lo rodea ayudan a Google a entender de qué trata la página de destino.</li>
+  <li><strong>Guían al usuario.</strong> Un buen enlace lleva a la persona al siguiente paso lógico, que muchas veces es la página donde puede pedir presupuesto o comprar.</li>
+</ul>
+
+<p>Las tres primeras afectan al posicionamiento. La cuarta afecta a las ventas, que es el motivo por el que tienes la web.</p>
+
+<h2 id="los-tipos-de-enlaces-internos">Los tipos de enlaces internos</h2>
+
+<div class="table-wrap"><table>
+  <thead>
+    <tr><th>Tipo</th><th>Para qué sirve</th><th>A tener en cuenta</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Menú principal</td><td>Marca las páginas principales de la web</td><td>Si metes cuarenta páginas, ninguna destaca</td></tr>
+    <tr><td>Migas de pan</td><td>Muestran la jerarquía y enlazan a la categoría superior</td><td>Muy útiles en tiendas y webs con varios niveles</td></tr>
+    <tr><td>Enlaces en el texto</td><td>Aportan contexto y un texto ancla descriptivo</td><td>Son los que más se descuidan</td></tr>
+    <tr><td>Bloques de relacionados</td><td>Conectan artículos o productos del mismo tema</td><td>Revisa que de verdad estén relacionados</td></tr>
+    <tr><td>Pie de página</td><td>Acceso a páginas legales y de contacto</td><td>No es el sitio para una lista de palabras clave</td></tr>
+  </tbody>
+</table></div>
+
+<p>El menú y el pie se configuran una vez. Los enlaces dentro del texto hay que ponerlos a mano y por eso faltan en casi todas las webs.</p>
+
+<h2 id="el-texto-ancla">El texto ancla</h2>
+
+<p>El texto ancla es la parte visible y clicable de un enlace. Google lo utiliza como pista sobre el contenido de la página a la que apunta, así que conviene que la describa.</p>
+
+<p>Compara estas dos frases. "Para ver nuestros precios haz clic aquí" y "Consulta los precios de los implantes dentales". En la primera el enlace no dice nada. En la segunda, tanto el usuario como Google saben qué hay al otro lado antes de entrar.</p>
+
+<p>Algunas pautas que sigo.</p>
+
+<ul>
+  <li>El ancla describe el destino con las palabras que usaría un cliente.</li>
+  <li>Va integrada en una frase que se lee con naturalidad. Si para meter el enlace tienes que retorcer la frase, busca otro sitio.</li>
+  <li>No hace falta que sea siempre idéntica. Variaciones como "implantes dentales", "tratamiento con implantes" o "cuánto cuesta un implante" son normales y útiles.</li>
+  <li>Dos páginas distintas no deberían recibir el mismo texto ancla. Si enlazas "implantes dentales" unas veces al servicio y otras a un artículo, le dices a Google que las dos tratan de lo mismo.</li>
+  <li>Cuando el enlace es una imagen, el texto alternativo de la imagen hace el papel de ancla.</li>
+</ul>
+
+<h2 id="paginas-pilar">Páginas pilar</h2>
+
+<p>Una página pilar, que también verás llamada página hub, es la página principal de un tema. Lo presenta de forma completa y enlaza a otras páginas que desarrollan cada parte con detalle. Esas páginas de detalle enlazan de vuelta a la pilar.</p>
+
+<p>Pongamos una clínica dental. La página del servicio de implantes sería la pilar. A su alrededor habría páginas o artículos sobre los tipos de implante, el precio, el postoperatorio y las alternativas. Cada uno enlaza al servicio con un ancla descriptiva y el servicio enlaza a todos.</p>
+
+<p>Esta estructura tiene dos ventajas. Google ve un grupo de páginas conectadas sobre el mismo asunto, lo que refuerza a la principal. Y el usuario que llega por una duda concreta encuentra con un clic la página donde puede pedir cita.</p>
+
+<blockquote>Cada artículo del blog debería enlazar al menos a una página de servicio o de categoría. Si no hay ninguna con la que tenga relación, pregúntate para qué se escribió.</blockquote>
+
+<h2 id="paginas-huerfanas-y-paginas-enterradas">Páginas huérfanas y páginas enterradas</h2>
+
+<p>Una página huérfana existe, pero ninguna otra página de la web la enlaza. Suele ocurrir con páginas creadas para una campaña, con servicios que se sacaron del menú en un rediseño o con artículos antiguos que han desaparecido del listado del blog.</p>
+
+<p>Para encontrarlas, lanza un rastreador como Screaming Frog sobre tu dominio y compara las URLs que encuentra con las que aparecen en el sitemap o en Search Console. Las que están en el sitemap y no salen en el rastreo son huérfanas, porque el rastreador solo llega a donde llegan los enlaces.</p>
+
+<p>Las páginas enterradas son un caso menos extremo. Reciben algún enlace, pero hacen falta cinco o seis clics desde la portada para llegar. Si esa página es importante para el negocio, conviene acercarla enlazándola desde páginas que estén más arriba.</p>
+
+<h2 id="un-metodo-sencillo-en-cuatro-pasos">Un método sencillo en cuatro pasos</h2>
+
+<ol>
+  <li><strong>Elige tus páginas prioritarias.</strong> Entre cinco y diez. Las que traen clientes o las que quieres que los traigan. Servicios, categorías principales y algún contenido que funcione muy bien.</li>
+  <li><strong>Mira cuántos enlaces internos reciben.</strong> El informe de enlaces de Search Console tiene un apartado de enlaces internos con las páginas más enlazadas. Si tus páginas prioritarias no están entre las primeras y sí lo están la política de privacidad o una etiqueta del blog, ya tienes el diagnóstico.</li>
+  <li><strong>Busca desde dónde enlazarlas.</strong> Escribe en Google <code>site:tudominio.es "implantes"</code>, cambiando el dominio y la palabra por los tuyos. Verás las páginas de tu web que mencionan ese tema. Las que lo mencionan sin enlazar a la página prioritaria son tus oportunidades.</li>
+  <li><strong>Añade los enlaces.</strong> Entra en cada una, localiza la frase y enlaza con un ancla descriptiva. Empieza por las páginas con más visitas, que son las que más peso transmiten.</li>
+</ol>
+
+<p>A partir de ahí, conviértelo en costumbre. Cada vez que publiques una página nueva, añade enlaces desde ella hacia las que ya existen y vuelve a dos o tres páginas antiguas para enlazar a la nueva.</p>
+
+<div class="callout callout-ok">
+  <span class="callout-title">Una tarde bien invertida</span>
+  Para una web pequeña, los cuatro pasos caben en una tarde. No necesitas herramientas de pago ni tocar el diseño.
+</div>
+
+<h2 id="errores-habituales">Errores habituales</h2>
+
+<ul>
+  <li><strong>Enlaces internos que apuntan a redirecciones o a páginas que ya no existen.</strong> Se corrigen cambiando el enlace por la URL final.</li>
+  <li><strong>Enlaces que no son enlaces.</strong> Botones que funcionan con JavaScript y no tienen una etiqueta <code>a</code> con su atributo <code>href</code>. El usuario puede pulsarlos, pero Google puede no seguirlos.</li>
+  <li><strong>Enlazar todo con todo.</strong> Un bloque con cincuenta enlaces al final de cada página no ayuda a nadie. Si todo es importante, nada lo es.</li>
+  <li><strong>Olvidar los enlaces hacia las páginas de negocio.</strong> Blogs con cientos de artículos que se enlazan entre ellos y nunca al servicio.</li>
+</ul>
+
+<div class="callout callout-warn">
+  <span class="callout-title">Cuidado con los plugins automáticos</span>
+  Hay herramientas que convierten en enlace cada aparición de una palabra. Suelen generar decenas de enlaces idénticos sin contexto. Prefiero pocos enlaces puestos a mano.
+</div>
+
+<p>El enlazado interno es uno de los bloques que reviso en cualquier <a href="/blog/auditoria-seo-paso-a-paso/">auditoría SEO</a> y una parte central del trabajo de <a href="/consultor-seo-on-page/">SEO On Page</a>. Si tienes una web con años de contenido acumulado, es muy probable que haya páginas valiosas a las que simplemente no llega ningún enlace.</p>
+            </div>
+
+            <section class="post-faq">
+              <h2 id="preguntas-frecuentes">Preguntas frecuentes</h2>
+              <div class="faq-list">
+                <details class="faq-item">
+                  <summary><h3>¿Cuántos enlaces internos debe tener una página?</h3></summary>
+                  <p class="faq-body">No hay un número correcto. Depende de la longitud del contenido y de cuántas páginas relacionadas existan. El criterio que utilizo es que cada enlace tenga sentido para quien está leyendo. Si el enlace ayuda a seguir el tema o a dar el siguiente paso, se queda. Si está solo para sumar, sobra.</p>
+                </details>
+                <details class="faq-item">
+                  <summary><h3>¿Los enlaces del menú cuentan igual que los del texto?</h3></summary>
+                  <p class="faq-body">Los dos cuentan, pero aportan cosas distintas. El menú indica qué páginas son las principales de la web porque aparece en todas partes. Los enlaces dentro del texto añaden contexto, ya que están rodeados de contenido sobre el mismo tema y llevan un texto ancla más descriptivo. Una página importante debería recibir de los dos tipos.</p>
+                </details>
+                <details class="faq-item">
+                  <summary><h3>¿Puedo usar siempre el mismo texto ancla para una página?</h3></summary>
+                  <p class="faq-body">En los enlaces internos no pasa nada por repetir un texto ancla descriptivo. Aun así, lo natural es que varíe un poco según la frase en la que va el enlace. Lo que conviene evitar es usar el mismo texto ancla para enlazar a dos páginas diferentes, porque le das a Google una señal contradictoria.</p>
+                </details>
+                <details class="faq-item">
+                  <summary><h3>¿Hay que poner nofollow en algún enlace interno?</h3></summary>
+                  <p class="faq-body">Por norma general, no. El atributo nofollow en enlaces internos impide que esa señal llegue a tus propias páginas. Si no quieres que Google indexe una página, la herramienta adecuada es la directiva noindex en la propia página, no quitarle fuerza a los enlaces que apuntan a ella.</p>
+                </details>
+              </div>
+            </section>
+
+            <div class="post-share">
+              <span class="post-share-label">Compartir</span>
+              <button type="button" data-copy-link>Copiar enlace</button>
+              <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fsergiogalos.es%2Fblog%2Fenlazado-interno%2F" target="_blank" rel="noopener nofollow">LinkedIn</a>
+              <a href="https://wa.me/?text=Enlazado%20interno%3A%20c%C3%B3mo%20repartir%20la%20fuerza%20de%20tu%20web%20entre%20las%20p%C3%A1ginas%20que%20importan%20https%3A%2F%2Fsergiogalos.es%2Fblog%2Fenlazado-interno%2F" target="_blank" rel="noopener nofollow">WhatsApp</a>
+            </div>
+
+            <div class="post-author">
+              <img src="/images/sergio-garcia-avatar.webp" alt="Sergio García, consultor SEO" width="76" height="76" loading="lazy">
+              <div>
+                <p class="post-author-kicker">Escrito por</p>
+                <p class="post-author-name">Sergio García</p>
+                <p class="post-author-bio">Consultor SEO independiente desde 2021. Trabajo con ecommerce, negocios locales y empresas B2B en auditoría técnica, contenidos y SEO local, con trato directo y sin intermediarios.</p>
+                <p class="post-author-links"><a href="/sobre-mi/">Sobre mí →</a><a href="/casos-de-exito/">Casos de éxito →</a></p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </article>
+
+    <!-- ================= RELACIONADOS ================= -->
+    <section class="section post-related" id="relacionados">
+      <div class="container">
+        <div class="post-related-head">
+          <h2>Sigue leyendo</h2>
+          <a href="/blog/">Ver todos los artículos →</a>
+        </div>
+        <div class="blog-grid is-filtered">
+          <article class="post-card" data-tema="seo-on-page">
+            <a class="post-card-cover cover" href="/blog/titulos-y-meta-descripciones/" tabindex="-1" aria-hidden="true"><svg viewBox="0 0 400 240">
+  <rect class="cv-panel" x="56" y="28" width="288" height="126" rx="14"/>
+  <circle class="cv-mist" cx="82" cy="54" r="10"/>
+  <text x="100" y="51">tumarca.es</text>
+  <text x="100" y="63" style="font-size:8.5px">servicios · fontanería</text>
+  <text class="cv-b cv-t-blue" x="72" y="90" style="font-size:13px">Fontanero en Gijón, urgencias 24 h</text>
+  <rect class="cv-line" x="72" y="104" width="250" height="7" rx="3.5"/>
+  <rect class="cv-line" x="72" y="118" width="230" height="7" rx="3.5"/>
+  <rect class="cv-line" x="72" y="132" width="150" height="7" rx="3.5"/>
+  <rect class="cv-ok-bg" x="56" y="170" width="138" height="34" rx="10"/>
+  <text class="cv-t-ok" x="125" y="191" text-anchor="middle">título · se lee entero</text>
+  <rect class="cv-warn-bg" x="206" y="170" width="138" height="34" rx="10"/>
+  <text class="cv-t-warn" x="275" y="191" text-anchor="middle">descripción · cortada</text>
+</svg></a>
+            <div class="post-card-body">
+              <div class="post-card-meta"><span class="chip chip-blue">SEO On Page</span><span>7 min de lectura</span></div>
+              <h3><a href="/blog/titulos-y-meta-descripciones/">Cómo escribir títulos y meta descripciones que consigan clics</a></h3>
+              <p class="post-card-excerpt">Son dos líneas de texto en la página de resultados y de ellas depende buena parte de tus clics. Qué hace Google con ellas, cómo las escribo y qué fallos conviene evitar.</p>
+              <div class="post-card-foot"><time datetime="2026-12-15">15 dic 2026</time><span class="post-card-more" aria-hidden="true">Leer artículo →</span></div>
+            </div>
+          </article>
+          <article class="post-card" data-tema="seo-on-page">
+            <a class="post-card-cover cover" href="/blog/intencion-de-busqueda/" tabindex="-1" aria-hidden="true"><svg viewBox="0 0 400 240">
+  <rect class="cv-panel" x="56" y="24" width="288" height="36" rx="18"/>
+  <circle cx="80" cy="42" r="6" fill="none" stroke="#5b6472" stroke-width="2"/><line x1="84.5" y1="46.5" x2="89" y2="51" stroke="#5b6472" stroke-width="2" stroke-linecap="round"/>
+  <text class="cv-t-ink" x="100" y="46" style="font-size:12px">comprar zapatillas trail</text>
+  <rect class="cv-panel" x="56" y="72" width="288" height="44" rx="10"/>
+  <rect class="cv-line" x="70" y="83" width="90" height="6" rx="3"/><rect class="cv-line" x="70" y="97" width="180" height="8" rx="4"/>
+  <rect class="cv-soft" x="280" y="85" width="52" height="17" rx="8.5"/><text x="306" y="97" text-anchor="middle">guía</text>
+  <rect class="cv-mist" x="56" y="122" width="288" height="44" rx="10"/>
+  <rect class="cv-blue" x="70" y="133" width="90" height="6" rx="3" opacity="0.35"/><rect class="cv-blue" x="70" y="147" width="180" height="8" rx="4"/>
+  <rect class="cv-blue" x="272" y="135" width="60" height="17" rx="8.5"/><text class="cv-t-white" x="302" y="147" text-anchor="middle">tienda</text>
+  <rect class="cv-panel" x="56" y="172" width="288" height="44" rx="10"/>
+  <rect class="cv-line" x="70" y="183" width="90" height="6" rx="3"/><rect class="cv-line" x="70" y="197" width="180" height="8" rx="4"/>
+  <rect class="cv-soft" x="272" y="185" width="60" height="17" rx="8.5"/><text x="302" y="197" text-anchor="middle">tienda</text>
+</svg></a>
+            <div class="post-card-body">
+              <div class="post-card-meta"><span class="chip chip-blue">SEO On Page</span><span>3 min de lectura</span></div>
+              <h3><a href="/blog/intencion-de-busqueda/">Intención de búsqueda: cómo saber qué quiere ver Google en cada keyword</a></h3>
+              <p class="post-card-excerpt">Antes de escribir una página hay que saber qué espera encontrar quien busca. Un método de cinco minutos para leer la página de resultados y no trabajar a ciegas.</p>
+              <div class="post-card-foot"><time datetime="2026-10-10">10 oct 2026</time><span class="post-card-more" aria-hidden="true">Leer artículo →</span></div>
+            </div>
+          </article>
+          <article class="post-card" data-tema="seo-tecnico">
+            <a class="post-card-cover cover" href="/blog/auditoria-seo-paso-a-paso/" tabindex="-1" aria-hidden="true"><svg viewBox="0 0 400 240">
+  <rect class="cv-panel" x="56" y="26" width="288" height="188" rx="14"/>
+  <text x="74" y="53">auditoría · 142 URLs rastreadas</text>
+  <rect class="cv-soft" x="72" y="64" width="256" height="29" rx="8"/>
+  <text class="cv-b cv-t-ink" x="84" y="83">Indexación</text>
+  <rect class="cv-ok-bg" x="258" y="70" width="60" height="17" rx="8.5"/><text class="cv-t-ok" x="288" y="82" text-anchor="middle">correcto</text>
+  <rect class="cv-soft" x="72" y="99" width="256" height="29" rx="8"/>
+  <text class="cv-b cv-t-ink" x="84" y="118">Enlazado interno</text>
+  <rect class="cv-warn-bg" x="258" y="105" width="60" height="17" rx="8.5"/><text class="cv-t-warn" x="288" y="117" text-anchor="middle">revisar</text>
+  <rect class="cv-soft" x="72" y="134" width="256" height="29" rx="8"/>
+  <text class="cv-b cv-t-ink" x="84" y="153">Contenido duplicado</text>
+  <rect class="cv-err-bg" x="258" y="140" width="60" height="17" rx="8.5"/><text class="cv-t-err" x="288" y="152" text-anchor="middle">crítico</text>
+  <rect class="cv-soft" x="72" y="169" width="256" height="29" rx="8"/>
+  <text class="cv-b cv-t-ink" x="84" y="188">Velocidad en móvil</text>
+  <rect class="cv-ok-bg" x="258" y="175" width="60" height="17" rx="8.5"/><text class="cv-t-ok" x="288" y="187" text-anchor="middle">correcto</text>
+</svg></a>
+            <div class="post-card-body">
+              <div class="post-card-meta"><span class="chip chip-err">SEO técnico</span><span>6 min de lectura</span></div>
+              <h3><a href="/blog/auditoria-seo-paso-a-paso/">Cómo hacer una auditoría SEO paso a paso</a></h3>
+              <p class="post-card-excerpt">Los seis bloques que reviso en cualquier web antes de proponer una sola acción, en el orden en que conviene mirarlos y con un método para decidir qué se arregla primero.</p>
+              <div class="post-card-foot"><time datetime="2026-12-10">10 dic 2026</time><span class="post-card-more" aria-hidden="true">Leer artículo →</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CTA ================= -->
+    <section class="section" id="contacto">
+      <div class="container">
+        <div class="cta-final cta-split reveal">
+          <div class="cta-copy">
+            <h2>¿Lo aplicamos a tu web?</h2>
+            <p>Cuéntame tu caso y pásame tu web. Te diré qué está frenando tu posicionamiento y qué haría primero. La primera auditoría es gratuita.</p>
+            <div class="cta-cols">
+              <div class="cta-col">
+                <h3>Analizo tu web y tu competencia</h3>
+                <ul class="cta-list">
+                  <li><p>Revisión inicial de tu web y comparativa con quien te gana hoy.</p></li>
+                  <li><p>Las tres acciones con más impacto para tu caso, sin compromiso.</p></li>
+                </ul>
+              </div>
+              <div class="cta-col">
+                <h3>Formatos de colaboración</h3>
+                <ul class="cta-list">
+                  <li><p>Auditoría SEO completa desde 900 € o consultoría mensual desde 300 € al mes.</p></li>
+                  <li><p>Proyectos a medida con presupuesto a consultar. Sin permanencia.</p></li>
+                </ul>
+              </div>
+            </div>
+            <p class="cta-phone">¿Prefieres hablar? Llámame al <a href="tel:+34644738270">644 738 270</a> · lunes a viernes de 9 a 20</p>
+          </div>
+          <div class="form-card" id="formulario">
+            <form id="form-contacto" class="form wizard" action="/api/contacto/" method="POST" novalidate data-wizard>
+              <div class="wizard-progress" aria-hidden="true"><i class="is-on"></i><i></i><i></i></div>
+
+              <fieldset class="wizard-step is-active" data-step="1">
+                <p class="wizard-kicker">Paso 1 de 3</p>
+                <p class="wizard-title" data-title-web="¿Cuál es tu web?" data-title-noweb="¿Cómo se llama tu negocio?">¿Cuál es tu web?</p>
+                <label class="field field-web"><span class="visually-hidden">Web</span>
+                  <input type="text" name="url" inputmode="url" placeholder="www.miempresa.com" autocomplete="url" autocapitalize="none" spellcheck="false" required>
+                </label>
+                <label class="field field-business-step" hidden><span class="visually-hidden">Nombre del negocio</span>
+                  <input type="text" name="business" maxlength="120" placeholder="Nombre de tu negocio" autocomplete="organization" disabled>
+                </label>
+                <label class="field field-check">
+                  <input type="checkbox" name="no_web" value="1" id="form-contacto-no-web">
+                  <span>No tengo web</span>
+                </label>
+                <p class="wizard-error" role="alert"></p>
+                <button class="btn btn-primary form-submit wizard-next" type="button">Analizar mi web →</button>
+              </fieldset>
+
+              <fieldset class="wizard-step" data-step="2">
+                <p class="wizard-kicker">Paso 2 de 3</p>
+                <p class="wizard-title">¿Qué quieres conseguir?</p>
+                <div class="wizard-options">
+                  <label class="wizard-option"><input type="radio" name="objetivo" value="local" required><span>Más clientes de mi zona</span></label>
+                  <label class="wizard-option"><input type="radio" name="objetivo" value="ecommerce"><span>Vender más en mi tienda online</span></label>
+                  <label class="wizard-option"><input type="radio" name="objetivo" value="b2b"><span>Conseguir presupuestos de empresas</span></label>
+                  <label class="wizard-option"><input type="radio" name="objetivo" value="no-se"><span>Todavía no lo tengo claro</span></label>
+                </div>
+                <p class="wizard-error" role="alert"></p>
+                <button class="wizard-back" type="button">← Atrás</button>
+              </fieldset>
+
+              <fieldset class="wizard-step" data-step="3">
+                <p class="wizard-kicker">Paso 3 de 3</p>
+                <p class="wizard-title">¿A dónde te lo envío?</p>
+                <label class="field"><span>Nombre *</span><input type="text" name="name" autocomplete="name" required></label>
+                <label class="field"><span>Email *</span><input type="email" name="email" autocomplete="email" required></label>
+                <label class="field"><span>Teléfono *</span><input type="tel" name="phone" required autocomplete="tel" inputmode="tel" minlength="9" pattern="[0-9+\s.\(\)\-]{9,20}" title="Introduce un teléfono válido (mínimo 9 cifras)"></label>
+                <label class="field field-check">
+                  <input type="checkbox" id="form-contacto-terms" name="terms" value="1" required>
+                  <span>He leído y acepto la <a href="/politica-de-privacidad/">política de privacidad</a>.</span>
+                </label>
+                <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+                <button class="btn btn-primary form-submit" type="submit">Enviadme el diagnóstico →</button>
+                <p class="form-status" role="status" aria-live="polite"></p>
+                <button class="wizard-back" type="button">← Atrás</button>
+              </fieldset>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="container footer">
+    <div class="footer-cols">
+      <div class="footer-col">
+        <p class="footer-title">Especializaciones</p>
+        <a href="/consultor-seo-local/">Consultor SEO local</a>
+        <a href="/consultor-seo-ecommerce/">Consultor SEO ecommerce</a>
+        <a href="/consultor-seo-wordpress/">Consultor SEO WordPress</a>
+        <a href="/consultor-seo-shopify/">Consultor SEO Shopify</a>
+        <a href="/consultor-seo-para-pymes/">Consultor SEO para PYMEs</a>
+        <a href="/consultor-seo-b2b/">Consultor SEO B2B</a>
+        <a href="/consultor-seo-tecnico/">Consultor SEO técnico</a>
+        <a href="/consultor-seo-on-page/">Consultor SEO On Page</a>
+        <a href="/consultor-seo-off-page/">Consultor SEO Off Page</a>
+        <a href="/consultor-geo-ia/">Consultor GEO para IA</a>
+        <a href="/consultor-seo-para-empresas/">Consultor SEO para empresas</a>
+        <a href="/consultor-seo-y-sem/">Consultor SEO y SEM</a>
+      </div>
+      <div class="footer-col">
+        <p class="footer-title">Ciudades</p>
+        <a href="/consultor-seo/barcelona/">Barcelona</a>
+        <a href="/consultor-seo/madrid/">Madrid</a>
+        <a href="/consultor-seo/valencia/">Valencia</a>
+        <a href="/consultor-seo/sevilla/">Sevilla</a>
+        <a href="/consultor-seo/zaragoza/">Zaragoza</a>
+        <a href="/consultor-seo/sabadell/">Sabadell</a>
+        <a href="/consultor-seo/malaga/">Málaga</a>
+        <a href="/consultor-seo/asturias/">Asturias</a>
+      </div>
+      <div class="footer-col">
+        <p class="footer-title">Sergio Galo's</p>
+        <a href="/sobre-mi/">Sobre mí</a>
+        <a href="/casos-de-exito/">Casos de éxito</a>
+        <a href="/blog/">Blog</a>
+        <a href="/contacto/">Contacto</a>
+        <a href="tel:+34644738270">644 738 270</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 sergiogalos.es</span>
+      <nav class="footer-legal" aria-label="Legal"><a href="/politica-de-privacidad/">Política de privacidad</a><a href="/politica-de-cookies/">Política de cookies</a><button type="button" class="footer-cookies" data-cookie-settings>Configurar cookies</button></nav>
+      <span>Consultor SEO · España</span>
+    </div>
+  </footer>
+
+  <!-- Atribución de origen de contactos (código propio, sin terceros) -->
+  <script>
+/* sergiogalos.es — atribución de origen de los contactos. Código propio, sin terceros.
+   Se incluye INLINE en todas las páginas (ver inyección en cada index.html). Compatible con navegadores antiguos. */
+(function () {
+  var PREFIX = "sg_attr_";
+  var mem = {};
+  // Sin consentimiento de analítica no se guarda nada en el navegador: los datos solo viven en memoria mientras dura la página
+  function consiente() {
+    try {
+      var c = JSON.parse(window.localStorage.getItem("sg_consent"));
+      return !!c && c.v === "granted" && Date.now() - c.ts < 365 * 24 * 60 * 60 * 1000;
+    } catch (e) { return false; }
+  }
+  function store(kind) {
+    try {
+      if (!consiente()) throw new Error("sin consentimiento");
+      var s = kind === "local" ? window.localStorage : window.sessionStorage;
+      s.setItem(PREFIX + "test", "1"); s.removeItem(PREFIX + "test");
+      return s;
+    } catch (e) {
+      return { getItem: function (k) { return Object.prototype.hasOwnProperty.call(mem, kind + k) ? mem[kind + k] : null; },
+               setItem: function (k, v) { mem[kind + k] = String(v); } };
+    }
+  }
+  var LS = store("local"), SS = store("session");
+  function get(s, k) { try { var v = s.getItem(PREFIX + k); return v ? JSON.parse(v) : null; } catch (e) { return null; } }
+  function set(s, k, v) { try { s.setItem(PREFIX + k, JSON.stringify(v)); } catch (e) {} }
+  function cut(v, n) { v = v == null ? "" : String(v); return v.length > n ? v.slice(0, n) : v; }
+  function param(q, name) {
+    var m = new RegExp("[?&]" + name + "=([^&#]*)").exec(q);
+    if (!m) return "";
+    try { return decodeURIComponent(m[1].replace(/\+/g, " ")); } catch (e) { return m[1]; }
+  }
+
+  // ---- touch de esta carga de página
+  var q = location.search || "";
+  var touch = { ts: new Date().toISOString(), landing: cut(location.pathname + location.search, 300), referrer: "", utm: {}, ids: {} };
+  try {
+    if (document.referrer) {
+      var a = document.createElement("a"); a.href = document.referrer;
+      if (a.hostname && a.hostname !== location.hostname) touch.referrer = cut(document.referrer, 300);
+    }
+  } catch (e) {}
+  var UTM = ["source", "medium", "campaign", "term", "content", "id"], i, v;
+  for (i = 0; i < UTM.length; i++) { v = param(q, "utm_" + UTM[i]); if (v) touch.utm[UTM[i]] = cut(v, 150); }
+  var IDS = ["gclid", "gbraid", "wbraid", "gad_source", "fbclid", "msclkid", "ttclid", "li_fat_id", "twclid", "oppref", "olref"];
+  for (i = 0; i < IDS.length; i++) { v = param(q, IDS[i]); if (v) touch.ids[IDS[i]] = cut(v, 400); }
+  function hasSignal(t) {
+    if (t.referrer) return true;
+    for (var k in t.utm) if (t.utm[k]) return true;
+    for (var j in t.ids) if (t.ids[j]) return true;
+    return false;
+  }
+
+  // ---- primera visita (90 días)
+  var first = get(LS, "first");
+  var ninetyDays = 90 * 24 * 60 * 60 * 1000;
+  if (!first || !first.ts || (Date.now() - new Date(first.ts).getTime()) > ninetyDays) { first = touch; set(LS, "first", first); }
+
+  // ---- sesión
+  var session = get(SS, "session");
+  if (!session || !session.touch) {
+    session = { touch: touch, startedAt: Date.now(), pages: 0 };
+    var visits = parseInt(get(LS, "visits"), 10) || 0;
+    set(LS, "visits", visits + 1);
+  } else if (hasSignal(touch)) {
+    session.touch = touch;
+  }
+  session.pages = (parseInt(session.pages, 10) || 0) + 1;
+  set(SS, "session", session);
+
+  // ---- si se acepta o se rechaza el aviso de cookies durante la visita
+  window.addEventListener("sg:consent", function () {
+    LS = store("local"); SS = store("session");
+    if (!consiente()) return;
+    for (var key in mem) {
+      if (!Object.prototype.hasOwnProperty.call(mem, key)) continue;
+      var tipo = key.indexOf("local") === 0 ? "local" : "session";
+      try { (tipo === "local" ? LS : SS).setItem(key.slice(tipo.length), mem[key]); } catch (e) {}
+    }
+  });
+
+  // ---- al enviar un formulario con input[name="email"]
+  function hidden(form, name, value) {
+    var el = form.querySelector('input[name="' + name + '"]');
+    if (!el) { el = document.createElement("input"); el.type = "hidden"; el.name = name; form.appendChild(el); }
+    if (value !== undefined) el.value = value;
+    return el;
+  }
+  function newEventId() {
+    if (typeof window.oaiqNewEventId === "function") { try { return String(window.oaiqNewEventId()); } catch (e) {} }
+    return "sg-" + Date.now().toString(36) + "-" + Math.random().toString(36).slice(2, 10);
+  }
+  document.addEventListener("submit", function (ev) {
+    var form = ev.target;
+    if (!form || String(form.tagName).toUpperCase() !== "FORM") return;
+    if (!form.querySelector('input[name="email"]')) return;
+    var s = get(SS, "session") || session;
+    var device = {
+      w: screen.width, h: screen.height, vw: window.innerWidth, dpr: window.devicePixelRatio || 1,
+      touch: ("ontouchstart" in window) || (navigator.maxTouchPoints > 0),
+      lang: navigator.language || "", tz: (function () { try { return Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch (e) { return ""; } })()
+    };
+    var attribution = {
+      first: get(LS, "first") || first,
+      session: s.touch,
+      pages: s.pages,
+      secondsOnSite: Math.round((Date.now() - (s.startedAt || Date.now())) / 1000),
+      visits: parseInt(get(LS, "visits"), 10) || 1,
+      device: device
+    };
+    hidden(form, "attribution", JSON.stringify(attribution));
+    hidden(form, "source", cut(location.href, 500));
+    var ev1 = hidden(form, "eventId");
+    if (!ev1.value) ev1.value = newEventId();
+    try { window.sessionStorage.setItem("oaiq_event_id", ev1.value); } catch (e) {}
+  }, true);
+})();
+  </script>
+  <script src="/script.js?v=20261210f" defer></script>
+  <script src="/blog/blog.js?v=48808639" defer></script>
+</body>
+</html>
