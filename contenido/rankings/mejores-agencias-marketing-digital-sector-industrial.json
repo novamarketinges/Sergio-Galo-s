@@ -1,0 +1,111 @@
+{
+  "servicio": "marketing-digital",
+  "ciudad": "España",
+  "sector": "industrial",
+  "enlace": "Marketing industrial",
+  "fecha": "2026-12-25",
+  "intro": [
+    "Una empresa industrial no vende como una tienda. Sus clientes son ingenieros, jefes de compras y distribuidores que buscan datos técnicos, plazos y confianza, y muchas webs del sector no les dan nada de eso.",
+    "Esta lista reúne agencias de marketing digital que trabajan con empresas industriales, varias de ellas especializadas en B2B. Al final tienes los criterios para compararlas."
+  ],
+  "agencias": [
+    {
+      "nombre": "BCM Marketing",
+      "web": "https://www.bcm.marketing/",
+      "direccion": "Barcelona",
+      "servicios": [
+        "SEO",
+        "Google Ads",
+        "Diseño web",
+        "Contenidos",
+        "Inbound y automatización",
+        "Email marketing",
+        "Redes sociales",
+        "Branding"
+      ],
+      "descripcion": "Agencia de marketing B2B industrial de Barcelona. Trabaja para fabricantes, distribuidores, constructoras y empresas tecnológicas con SEO, Google Ads, diseño web, inbound, email marketing y contenidos técnicos. Combina conocimientos de marketing y de ingeniería en su consultoría y ofrece también comunicación y relación con medios del sector.",
+      "dato": "25 años de experiencia y más de 2.000 proyectos, según su web"
+    },
+    {
+      "nombre": "nothingAD",
+      "web": "https://nothingad.com/",
+      "direccion": "Ronda Universitat, 12 · Barcelona",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "GEO e IA",
+        "Google Ads",
+        "Analítica web",
+        "Inbound y automatización"
+      ],
+      "descripcion": "Consultora de marketing B2B industrial fundada en 2007. Ofrece estrategia, marketing industrial, inbound, SEO, SEM y automatización con CRM, y se coordina con el equipo interno del cliente. Trabaja con un método propio de seis fases y ha desarrollado una suite de IA para marketing B2B.",
+      "dato": "Oficinas en Barcelona, Madrid y Navarra"
+    },
+    {
+      "nombre": "Digitus",
+      "web": "https://digitus.tv/",
+      "direccion": "Avinguda Sos Baynat, Espaitec 1 · 12006 Castelló de la Plana",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO internacional",
+        "Contenidos",
+        "GEO e IA",
+        "Google Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Inbound y automatización",
+        "Branding"
+      ],
+      "descripcion": "Agencia de marketing B2B e industrial con estudio en Castelló de la Plana. Trabaja con empresas de maquinaria, metal, envase, instalaciones, energía, química e ingeniería. Funciona como departamento de marketing externo, con un proyecto inicial seguido de una cuota mensual y un único interlocutor.",
+      "dato": "En activo desde 2005."
+    },
+    {
+      "nombre": "ARTIC",
+      "web": "https://articagency.com/",
+      "direccion": "Carrer del Cardenal Reig, 24 · 08028 Barcelona",
+      "servicios": [
+        "SEO",
+        "GEO e IA",
+        "Google Ads",
+        "Social Ads",
+        "Diseño web",
+        "CRO"
+      ],
+      "descripcion": "Agencia de marketing B2B e industrial con oficinas en la provincia de Barcelona y en Tarragona. Trabaja SEO, posicionamiento en asistentes de IA, campañas en Google, Meta y LinkedIn, diseño web y CRO. Suma automatización con IA, desarrollo de aplicaciones a medida e implantación de Holded.",
+      "dato": "Google Premier Partner y agente digitalizador"
+    },
+    {
+      "nombre": "Èmfasi",
+      "web": "https://www.emfasi.com/",
+      "direccion": "Rambla, 62 · 08201 Sabadell",
+      "servicios": [
+        "SEO",
+        "GEO e IA",
+        "Google Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Analítica web"
+      ],
+      "descripcion": "Agencia de Sabadell con una línea de marketing para empresas industriales B2B. Parte de un diagnóstico con plan de acción y lo ejecuta con SEO, publicidad en Google, redes sociales, desarrollo web y analítica. Lleva 26 años en el sector y ha gestionado migraciones SEO de catálogos de producto.",
+      "dato": "Muestra las insignias de Google Partner y Semrush Partner Agency"
+    },
+    {
+      "nombre": "Brunet Publicitat",
+      "web": "https://brunetpublicitat.com/",
+      "direccion": "Sant Oleguer, 77C · 08202 Sabadell",
+      "servicios": [
+        "SEO",
+        "SEO técnico",
+        "Auditoría SEO",
+        "Contenidos",
+        "Google Ads",
+        "Redes sociales",
+        "Branding"
+      ],
+      "descripcion": "Agencia de marketing y publicidad de Sabadell que trabaja sobre todo con pymes del Vallès y con empresas B2B e industriales. Une SEO, Google Ads, redes sociales, branding y web con publicidad exterior y otros soportes. Presenta un presupuesto cerrado y asigna un único interlocutor.",
+      "dato": "Más de 30 años de experiencia"
+    }
+  ]
+}

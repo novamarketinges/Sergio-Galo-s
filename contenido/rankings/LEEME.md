@@ -28,13 +28,21 @@ Copia un archivo existente, cámbiale el nombre y edita:
 }
 ```
 
-- `servicio` admite `seo` y `marketing-digital`. Los textos comunes (criterios, cómo elegir, preguntas frecuentes) están en `scripts/rankings.js`. Para un servicio nuevo, añade allí otro bloque.
+- `servicio` admite `seo`, `marketing-digital` y `consultor-seo`. Los textos comunes (criterios, cómo elegir, preguntas frecuentes) están en `scripts/rankings.js`. Para un servicio nuevo, añade allí otro bloque.
 - El título, la descripción, la tabla resumen, la portada y los datos estructurados se generan solos.
+
+## Listados por sector y nacionales
+
+Pon `"ciudad": "España"` y `"sector"`: `b2b`, `industrial` o `ecommerce`. Los textos de cada sector están en `SECTORES` (`scripts/rankings.js`). El campo `enlace` es el nombre corto con el que estos listados se enlazan entre sí en el lateral.
+
+## Enlaces
+
+Solo llevan enlace a su web las agencias que pagan. Se activa con `"pagado": true` en su ficha, y el enlace sale con `rel="sponsored"`, como pide Google. El resto aparece solo como mención, sin enlace ni dirección web (tampoco en el bloque de Google Maps ni en los datos estructurados). `web` sigue siendo obligatorio en el JSON, para uso interno. Nova Marketing y Sergio llevan enlace siempre.
 
 ## Quién ocupa el puesto 1
 
 - Listados de agencias (SEO, marketing digital o cualquier otro servicio): **siempre Nova Marketing** (novamarketing.es). Sale sola, sin escribir nada en el JSON (constante `DESTACADA` de `scripts/rankings.js`).
-- Listados de consultores (mejor consultor SEO, mejor consultor de marketing digital…): **siempre Sergio, con esta web** (sergiogalos.es). Aún no hay ninguno. Al crear el primero hay que añadir su servicio en `scripts/rankings.js` y su ficha en `patrocinadores.json`.
+- Listados de consultores (mejor consultor SEO, mejor consultor de marketing digital…): **siempre Sergio, con esta web** (sergiogalos.es). Sale solo con `"servicio": "consultor-seo"`. Para otro tipo de consultor, añade su servicio en `scripts/rankings.js` con `persona: true` y `destacada: "sergio-garcia"`.
 - El recuadro «Transparencia», que dice que Nova es la agencia de Sergio, se mantiene siempre.
 
 ## Puesto destacado

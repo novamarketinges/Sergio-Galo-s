@@ -1,0 +1,132 @@
+{
+  "servicio": "seo",
+  "ciudad": "España",
+  "sector": "industrial",
+  "enlace": "SEO industrial",
+  "fecha": "2026-12-25",
+  "intro": [
+    "Los compradores industriales buscan en Google con mucha precisión. Escriben la pieza, el material, la norma o la aplicación, y esperan encontrar un fabricante que responda. Ese detalle es lo que diferencia el SEO industrial del resto.",
+    "Esta lista reúne agencias SEO que trabajan con empresas industriales, con los servicios que ofrece cada una y los datos que publican en su propia web. Al final tienes los criterios que yo usaría para compararlas."
+  ],
+  "agencias": [
+    {
+      "nombre": "BCM Marketing",
+      "web": "https://www.bcm.marketing/",
+      "direccion": "Barcelona",
+      "servicios": [
+        "SEO",
+        "Contenidos",
+        "Google Ads",
+        "Diseño web",
+        "Inbound y automatización"
+      ],
+      "descripcion": "Agencia de marketing B2B industrial con un servicio de posicionamiento SEO pensado para fabricantes, distribuidores, constructoras y empresas tecnológicas. Lo apoya con contenidos técnicos, como artículos, casos de éxito y documentación para el comprador industrial, y con webs que incluyen SEO desde el primer día.",
+      "dato": "25 años de experiencia, según su web"
+    },
+    {
+      "nombre": "Lanbro",
+      "web": "https://www.lanbro.es/",
+      "direccion": "Plaza de España 13, 2º · 01001 Vitoria-Gasteiz",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "GEO e IA",
+        "Google Ads",
+        "Social Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online",
+        "Analítica web"
+      ],
+      "descripcion": "Agencia de SEO y diseño web de Vitoria-Gasteiz, con segunda oficina en Bilbao y una línea específica para el sector industrial que une SEO, diseño web, software y estrategia digital internacional. Investiga mercado y palabras clave antes de fijar un calendario de contenidos y envía informes mensuales.",
+      "dato": "Más de 15 años de experiencia en posicionamiento web"
+    },
+    {
+      "nombre": "ARTIC",
+      "web": "https://articagency.com/",
+      "direccion": "Carrer del Cardenal Reig, 24 · 08028 Barcelona",
+      "servicios": [
+        "SEO",
+        "GEO e IA",
+        "Google Ads",
+        "Diseño web",
+        "CRO"
+      ],
+      "descripcion": "Agencia de marketing B2B e industrial con oficinas en la provincia de Barcelona y en Tarragona. Posiciona empresas en Google y en asistentes como ChatGPT, Gemini o Perplexity, y optimiza la web para que las visitas se conviertan en contactos.",
+      "dato": "Google Premier Partner"
+    },
+    {
+      "nombre": "Actúa Marketing Digital",
+      "web": "https://www.actua.es/",
+      "direccion": "Avda. Ferrandis Salvador, 50 · 12100 Grau de Castellón",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Auditoría SEO",
+        "SEO internacional",
+        "Link building",
+        "Google Ads",
+        "Diseño web",
+        "Tiendas online",
+        "Branding"
+      ],
+      "descripcion": "Agencia con oficina en el Grau de Castellón que ofrece SEO internacional con arquitectura en varios idiomas para fabricantes que exportan. Realiza auditorías con los problemas ordenados por impacto y agrupa las palabras clave por páginas concretas. Completa el servicio con Google Ads y diseño web.",
+      "dato": "Agencia Google Partner."
+    },
+    {
+      "nombre": "FCSEO",
+      "web": "https://fcseo.es/",
+      "direccion": "Calle Cubillo 102, Pol. Ind. Ctra. Motilla · 16004 Cuenca",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "Auditoría SEO",
+        "SEO para ecommerce",
+        "Link building",
+        "GEO e IA",
+        "Google Ads",
+        "Diseño web",
+        "Tiendas online",
+        "CRO",
+        "Branding"
+      ],
+      "descripcion": "Agencia SEO de Cuenca que trabaja con fabricantes, tiendas online y empresas de servicios de toda España. Su diagnóstico cruza el catálogo con costes, ventas y gasto publicitario, y de ahí sale un plan a doce meses. Ofrece SEO, GEO, link building, migraciones y CRO.",
+      "dato": "Gestiona tiendas online propias desde 2014"
+    },
+    {
+      "nombre": "Berzerk",
+      "web": "https://www.berzerk.es/",
+      "direccion": "Plaça Glorieta, 1 · 03203 Elx",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Auditoría SEO",
+        "SEO internacional",
+        "Link building",
+        "Tiendas online"
+      ],
+      "descripcion": "Agencia de Elche especializada en SEO, inteligencia artificial y Shopify que trabaja con pymes industriales y empresas B2B, entre otros clientes. Ofrece auditoría, puesta a punto inicial de la web, consultoría periódica, SEO internacional y trabajo de enlaces en medios y directorios del sector.",
+      "dato": ""
+    },
+    {
+      "nombre": "A10web",
+      "web": "https://a10web.es/",
+      "direccion": "Avenida Irlanda 13-B, 4ºB · 45005 Toledo",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Link building",
+        "Diseño web",
+        "Tiendas online",
+        "Vídeo y fotografía",
+        "Branding"
+      ],
+      "descripcion": "Estudio de diseño web y SEO con oficinas en Toledo y Zamora que atiende a pymes de toda España en remoto, con proyectos en industria, comercio y salud, entre otros sectores. Dentro del SEO ofrece auditoría, SEO técnico, contenidos y link building, con informes mensuales de posiciones y contactos.",
+      "dato": "Tiene otra oficina en Zamora"
+    }
+  ]
+}

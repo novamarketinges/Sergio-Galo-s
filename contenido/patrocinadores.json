@@ -63,5 +63,43 @@
       }
     },
     "relacion": "Nova Marketing es la agencia que dirige Sergio, el autor de este blog."
+  },
+  "sergio-garcia": {
+    "nombre": "Sergio García",
+    "marca": "sergiogalos.es",
+    "web": "https://sergiogalos.es/",
+    "enlaces": {
+      "consultor-seo": "https://sergiogalos.es/sobre-mi/"
+    },
+    "interno": true,
+    "boton": "Ver cómo trabajo",
+    "telefono": "644 73 82 70",
+    "servicios": [
+      "SEO",
+      "SEO local",
+      "SEO técnico",
+      "Auditoría SEO",
+      "SEO para ecommerce",
+      "GEO e IA"
+    ],
+    "descripcion": {
+      "consultor-seo": "Consultor SEO independiente desde 2021. Trabaja con negocios locales, tiendas online, pymes y empresas B2B de toda España en auditoría técnica, contenidos y SEO local, y coordina el SEO con Google Ads cuando el proyecto lo necesita. También ayuda a que los buscadores con IA citen a sus clientes. Quien analiza la web es quien ejecuta el trabajo y quien atiende al cliente, con informes centrados en contactos, coste por cliente y posiciones."
+    },
+    "puntos": [
+      [
+        "Sin permanencia",
+        "puedes parar cuando quieras"
+      ],
+      [
+        "Trato directo",
+        "con quien hace el trabajo"
+      ],
+      [
+        "Desde 300 € al mes",
+        "y auditoría completa desde 900 €"
+      ]
+    ],
+    "sedes": {},
+    "relacion": "Sergio García es el autor de este blog, así que aparece primero en su propia lista."
   }
 }

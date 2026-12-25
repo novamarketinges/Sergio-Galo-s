@@ -1,6 +1,6 @@
 /* sergiogalos.es · listados de agencias por servicio y ciudad.
    Lo usa scripts/build-blog.js. Cada archivo de contenido/rankings/*.json
-   se convierte en un artículo del blog con el tema "Agencias".
+   se convierte en un artículo del blog con el tema "Agencias" (o "Consultores").
    Formato de los datos: ver contenido/rankings/LEEME.md */
 
 const fs = require("fs");
@@ -50,12 +50,12 @@ const ICONO = {
   web: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm6.9 6h-2.95a15.7 15.7 0 0 0-1.38-3.56A8 8 0 0 1 18.9 8ZM12 4.04A14 14 0 0 1 13.9 8h-3.8A14 14 0 0 1 12 4.04ZM4.26 14a8.2 8.2 0 0 1 0-4h3.38a16.5 16.5 0 0 0 0 4H4.26Zm.82 2h2.95a15.7 15.7 0 0 0 1.38 3.56A8 8 0 0 1 5.08 16ZM8.03 8H5.08a8 8 0 0 1 4.33-3.56A15.7 15.7 0 0 0 8.03 8ZM12 19.96A14 14 0 0 1 10.1 16h3.8A14 14 0 0 1 12 19.96ZM14.34 14H9.66a14.7 14.7 0 0 1 0-4h4.68a14.7 14.7 0 0 1 0 4Zm.25 5.56A15.7 15.7 0 0 0 15.97 16h2.95a8 8 0 0 1-4.33 3.56ZM16.36 14a16.5 16.5 0 0 0 0-4h3.38a8.2 8.2 0 0 1 0 4h-3.38Z"/></svg>'
 };
 /* Bloque con los datos tal cual aparecen en la ficha de Google Maps: nombre, dirección, teléfono y web. */
-function mapsHtml(m, pad) {
+function mapsHtml(m, pad, conEnlace) {
   if (!mapsOk(m)) return "";
   const filas = [];
   if (m.direccion) filas.push(`<li>${ICONO.dir}<span>${escHtml(m.direccion)}</span></li>`);
   if (m.telefono) filas.push(`<li>${ICONO.tel}<a href="tel:${String(m.telefono).replace(/[^+\d]/g, "")}">${escHtml(m.telefono)}</a></li>`);
-  if (m.web) filas.push(`<li>${ICONO.web}<a href="${escHtml(m.web)}" target="_blank" rel="nofollow noopener">${escHtml(m.web)}</a></li>`);
+  if (m.web && conEnlace) filas.push(`<li>${ICONO.web}<a href="${escHtml(m.web)}" target="_blank" rel="nofollow noopener">${escHtml(m.web)}</a></li>`);
   // el enlace a Maps solo sale en las fichas que ha pasado el cliente (manual: true).
   // Sin enlace a la ficha, búsqueda en Maps con el nombre y la dirección tal cual salen en ella.
   const url = !m.manual ? "" : m.url || "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent([m.nombre, m.direccion].filter(Boolean).join(" "));
@@ -120,12 +120,123 @@ const SERVICIOS = {
       ["¿Qué servicios debería incluir?", "Lo habitual es SEO, campañas de pago en Google y redes sociales, diseño o mejora de la web y analítica. No todos los negocios necesitan todos los canales. Una pyme local suele obtener más resultado con SEO local y Google Ads que con una gran estrategia de contenidos."],
       ["¿Hace falta que la agencia esté en {ciudad}?", "No es imprescindible, porque casi todo el trabajo se hace en remoto. La cercanía ayuda si valoras las reuniones presenciales o si necesitas producción de fotos y vídeo en tu negocio."]
     ]
+  },
+  "consultor-seo": {
+    nombre: "consultoría SEO",
+    agencias: "consultores SEO",
+    agencia: "consultor SEO",
+    consultor: "/sobre-mi/",
+    destacada: "sergio-garcia",
+    persona: true,
+    criterios: [
+      "Trabajan como consultores SEO en España, por cuenta propia o al frente de su consultora.",
+      "Tienen web propia, activa y a su nombre o al de su consultora.",
+      "Publican información que se puede comprobar, como trayectoria, servicios, clientes, libros o ponencias."
+    ],
+    elegir: [
+      ["Comprueba quién hace el trabajo.", "Algunos consultores ejecutan todo ellos mismos y otros dirigen un equipo. Las dos opciones son válidas, pero conviene saberlo antes de firmar."],
+      ["Busca experiencia en tu tipo de web.", "Un medio de comunicación, una tienda online y un negocio local tienen problemas distintos. Pide un caso parecido al tuyo."],
+      ["Aclara qué entrega.", "Hay consultores que solo diagnostican y otros que también implementan. Si no tienes equipo técnico, necesitas al segundo."],
+      ["Desconfía de las garantías.", "Nadie puede garantizar una posición concreta en Google. Sí se puede comprometer un plan, unos plazos de trabajo y una forma de medir."],
+      ["Pregunta por la disponibilidad.", "Una sola persona puede llevar un número limitado de proyectos. Acuerda horas, reuniones y tiempos de respuesta."]
+    ],
+    faq: [
+      ["¿Cuánto cobra un consultor SEO en España?", "Depende de la experiencia, del tamaño de la web y de si incluye la ejecución. Lo habitual es trabajar con una cuota mensual, un precio cerrado por auditoría o una tarifa por horas. Como referencia, mi consultoría mensual parte de 300 € al mes y la auditoría completa de 900 €."],
+      ["¿Qué diferencia hay entre un consultor y una agencia SEO?", "Con un consultor hablas con la persona que analiza tu web y toma las decisiones. Una agencia aporta más manos y perfiles distintos, algo útil cuando hay mucho volumen de contenidos o desarrollo."],
+      ["¿Hace falta que el consultor esté en mi ciudad?", "No. El SEO se trabaja en remoto sin problema. La cercanía ayuda si valoras las reuniones en persona o si tu negocio depende de búsquedas locales."]
+    ]
+  }
+};
+
+/* Listados por sector (campo "sector" del JSON, con "ciudad": "España").
+   criterios, elegir y preguntas sustituyen a los del servicio. */
+const SECTORES = {
+  "b2b": {
+    nombre: "B2B",
+    para: "para empresas B2B",
+    trabajan: "que trabajan con empresas B2B",
+    especialidad: "que trabaja con empresas B2B",
+    consultor: ["/consultor-seo-b2b/", "consultor SEO B2B"],
+    elegir: [
+      ["Pregunta cómo define un contacto cualificado.", "En B2B diez formularios de empresas que encajan valen más que cien de curiosos. La agencia debería acordar contigo qué cuenta y qué no."],
+      ["Comprueba que entiende tu ciclo de venta.", "Si la decisión tarda meses y pasa por varias personas, hacen falta contenidos para cada fase y paciencia con los plazos."],
+      ["Pide que conecte el marketing con tu CRM.", "Sin ese dato no se sabe qué canal trae clientes, solo cuál trae formularios."],
+      ["Mira cómo escribe sobre temas técnicos.", "Pide ejemplos de contenidos para un comprador profesional y pregunta quién los redacta y quién los revisa."],
+      ["Lee las condiciones de salida.", "Comprueba si hay permanencia y quién se queda con los contenidos, las cuentas y los datos."]
+    ],
+    faq: {
+      "seo": [
+        ["¿Funciona el SEO para empresas B2B?", "Sí, cuando tus compradores buscan en Google soluciones, proveedores o comparativas. Las búsquedas B2B suelen tener poco volumen, pero cada contacto puede valer mucho, así que importa más elegir bien las palabras clave que sumar visitas."],
+        ["¿Cuánto tarda en dar contactos?", "Depende de la competencia y del estado de la web. Las primeras mejoras suelen verse en unos meses, y a eso hay que sumar tu propio ciclo de venta hasta cerrar el cliente."],
+        ["¿Qué contenidos necesita una web B2B?", "Páginas de servicio o de producto claras, páginas por sector o aplicación, casos de cliente y artículos que respondan a las dudas técnicas que plantea un comprador antes de pedir oferta."]
+      ],
+      "marketing-digital": [
+        ["¿Qué canales funcionan mejor en B2B?", "Depende de cómo te busquen. Si hay demanda activa, SEO y Google Ads suelen ser el punto de partida. Si tienes identificadas las cuentas a las que quieres vender, encajan mejor LinkedIn y el account based marketing."],
+        ["¿Qué diferencia hay entre marketing B2B y B2C?", "En B2B compran empresas, con más personas implicadas, importes mayores y procesos más largos. El objetivo no suele ser la venta inmediata, sino generar conversaciones comerciales con las empresas adecuadas."],
+        ["¿Necesito un CRM antes de contratar una agencia?", "No es imprescindible para empezar, pero ayuda mucho. Sin un registro de contactos y ventas no se puede saber qué acciones traen clientes."]
+      ]
+    }
+  },
+  "industrial": {
+    nombre: "sector industrial",
+    para: "para el sector industrial",
+    trabajan: "que trabajan con empresas industriales",
+    especialidad: "que trabaja con empresas industriales",
+    consultor: ["/consultor-seo-b2b/", "consultor SEO B2B e industrial"],
+    elegir: [
+      ["Pide casos de fabricantes o ingenierías.", "Vender maquinaria o componentes no se parece a vender servicios locales. Pregunta qué se hizo y cuántas solicitudes de oferta llegaron."],
+      ["Comprueba cómo recoge el conocimiento técnico.", "Los buenos contenidos industriales salen de hablar con tus ingenieros y comerciales. Pregunta cómo organizan esas entrevistas y quién valida los textos."],
+      ["Revisa qué haría con tu catálogo.", "Referencias, fichas técnicas y PDF suelen estar mal aprovechados. Una propuesta seria debería mencionarlos."],
+      ["Pregunta por la exportación.", "Si vendes fuera, necesitas a alguien que sepa trabajar una web en varios idiomas y mercados."],
+      ["Acuerda qué se mide.", "Solicitudes de oferta, llamadas y contactos de distribuidores dicen más que las visitas."]
+    ],
+    faq: {
+      "seo": [
+        ["¿Tiene sentido el SEO para una empresa industrial?", "Sí, si tus clientes buscan proveedores, productos o soluciones técnicas en Google. Son búsquedas con poco volumen y muy concretas, por lo que una web bien trabajada puede captar contactos de mucho valor."],
+        ["¿Qué palabras clave usa un comprador industrial?", "Suelen ser muy específicas: tipo de máquina o pieza, material, norma, medida, aplicación o la palabra fabricante. El equipo comercial es la mejor fuente para encontrarlas."],
+        ["¿Conviene publicar las fichas técnicas en la web?", "Sí, mejor como página que solo en PDF. Una página propia por producto, con especificaciones, aplicaciones y descarga del documento, es más fácil de encontrar y de consultar."]
+      ],
+      "marketing-digital": [
+        ["¿Qué debería incluir un plan de marketing industrial?", "Una web clara con el catálogo bien organizado, SEO, campañas de búsqueda para los productos con más margen, presencia en LinkedIn y un sistema para hacer seguimiento de cada solicitud de oferta."],
+        ["¿El marketing digital sustituye a las ferias?", "No tiene por qué. Se complementan. La web y las campañas captan contactos durante todo el año y ayudan a preparar las visitas y a hacer el seguimiento después de la feria."],
+        ["¿Es mejor una agencia especializada en industria?", "Ayuda, porque entiende antes el producto y el proceso de compra. Si es generalista, comprueba que tenga casos de empresas parecidas y que dedique tiempo a hablar con tu equipo técnico."]
+      ]
+    }
+  },
+  "ecommerce": {
+    nombre: "ecommerce",
+    para: "para ecommerce",
+    trabajan: "que trabajan con tiendas online",
+    especialidad: "que trabaja con tiendas online",
+    consultor: ["/consultor-seo-ecommerce/", "consultor SEO para ecommerce"],
+    elegir: [
+      ["Comprueba que conoce tu plataforma.", "Shopify, PrestaShop, WooCommerce y Magento tienen limitaciones distintas. Pide un caso con la que usas tú."],
+      ["Habla de margen, no solo de facturación.", "Vender más puede salir caro. La agencia debería preguntar por márgenes, devoluciones y recurrencia antes de proponer nada."],
+      ["Pregunta cómo trabaja categorías y fichas.", "Son las páginas que venden. Si la propuesta solo habla de artículos de blog, falta lo principal."],
+      ["Aclara quién toca la web.", "Muchos cambios necesitan desarrollo. Deja por escrito si lo hace la agencia, tu equipo o un tercero."],
+      ["Protege las migraciones.", "Si vas a cambiar de plataforma, exige un plan de redirecciones y de control del tráfico antes de empezar."]
+    ],
+    faq: {
+      "seo": [
+        ["¿Qué trabaja el SEO en una tienda online?", "Sobre todo la arquitectura de categorías, las fichas de producto, el control de filtros y páginas duplicadas, la velocidad y los datos estructurados. El blog suma, pero suele ir después."],
+        ["¿Es mejor invertir en SEO o en Google Ads para un ecommerce?", "Lo habitual es combinarlos. Google Ads da ventas desde el principio y permite saber qué productos funcionan. El SEO tarda más, pero reduce la dependencia de la publicidad."],
+        ["¿Pierdo posiciones si cambio de plataforma?", "Puede ocurrir si no se planifica. Con un mapa de redirecciones, contenidos equivalentes y control del rastreo tras el cambio, el riesgo baja mucho."]
+      ],
+      "marketing-digital": [
+        ["¿Qué servicios necesita un ecommerce?", "Lo básico es una tienda rápida y bien medida, campañas en Google Shopping y redes, SEO de categorías y email marketing para que los clientes repitan. El orden depende de tu margen y de tu fase."],
+        ["¿Cuánto hay que invertir en publicidad?", "No hay una cifra única. Se calcula a partir del margen por pedido y de lo que puedes pagar por conseguir un cliente. Pide que ese cálculo aparezca en la propuesta."],
+        ["¿Qué indicadores debo pedir en los informes?", "Ventas, margen, coste de adquisición, tasa de conversión, valor medio del pedido y porcentaje de clientes que repiten, separados por canal."]
+      ]
+    }
   }
 };
 
 function buildRanking(data, sponsors, h) {
   const S = SERVICIOS[data.servicio];
   if (!S) throw new Error(`servicio desconocido "${data.servicio}". Opciones: ${Object.keys(SERVICIOS).join(", ")}`);
+
+  const X = data.sector ? SECTORES[data.sector] : null;
+  if (data.sector && !X) throw new Error(`sector desconocido "${data.sector}". Opciones: ${Object.keys(SECTORES).join(", ")}`);
 
   const { esc, slugify, SITE } = h;
   const ciudad = data.ciudad;
@@ -137,7 +248,7 @@ function buildRanking(data, sponsors, h) {
 
   const list = [];
   let sponsor = null;
-  const destacada = data.patrocinador === undefined ? DESTACADA : data.patrocinador;
+  const destacada = data.patrocinador === undefined ? S.destacada || DESTACADA : data.patrocinador;
   if (destacada) {
     const sp = sponsors[destacada];
     if (!sp) throw new Error(`el patrocinador "${destacada}" no está en contenido/patrocinadores.json`);
@@ -158,6 +269,8 @@ function buildRanking(data, sponsors, h) {
       servicios: sp.servicios || [],
       descripcion: (sp.descripcion && sp.descripcion[data.servicio]) || "",
       puntos: sp.puntos || [],
+      interno: !!sp.interno,
+      boton: sp.boton || "",
       relacion: sp.relacion || "",
       patrocinado: true
     };
@@ -169,7 +282,19 @@ function buildRanking(data, sponsors, h) {
   }
   const n = list.length;
   // la destacada no tiene oficina en esta ciudad: los textos no pueden decir que todas la tienen
-  const fuera = !!sponsor && !sponsor.conSede;
+  const nacional = !!X || !!S.persona;
+  const fuera = !!sponsor && !sponsor.conSede && !nacional;
+
+  /* ----- textos que cambian según sea un listado por ciudad, por sector o de consultores ----- */
+  const L = S.persona
+    ? { col: "Consultor", badge: "Consultor destacado", mini: "Destacado", para: "Para consultores", pregunta: `¿Eres ${S.agencia} y quieres aparecer en este listado?`, tuNombre: "tu nombre y tu web", campoNombre: "Nombre profesional o marca *", campoWeb: "Tu web *", placeholder: "www.miweb.com", cuenta: "Cuéntame quién eres y te respondo con los pasos.", mensaje: "Servicios, especialidad y lo que quieras añadir" }
+    : { col: "Agencia", badge: "Agencia destacada", mini: "Destacada", para: "Para agencias", pregunta: X ? `¿Tienes una agencia ${X.especialidad} y quieres aparecer en este listado?` : `¿Tienes una agencia en ${ciudad} y quieres aparecer en este listado?`, tuNombre: "el nombre y la web de tu agencia", campoNombre: "Nombre de la agencia *", campoWeb: "Web de la agencia *", placeholder: "www.miagencia.com", cuenta: "Cuéntame qué agencia es y te respondo con los pasos.", mensaje: X ? "Servicios, casos del sector y lo que quieras añadir" : `Servicios, oficina en ${ciudad} y lo que quieras añadir` };
+  const lugar = X ? X.para : `de ${ciudad}`;
+  const listadoDe = X || S.persona ? `${S.agencias} ${lugar}` : ciudad;
+  const conQue = X ? X.trabajan : S.persona ? `de ${ciudad}` : fuera ? `para empresas de ${ciudad}` : `con oficina en ${ciudad}`;
+  const criterios = X ? [`Trabajan en España y su web indica ${X.trabajan}, o tienen casos o servicios para ese sector.`].concat(S.criterios.slice(1)) : S.criterios;
+  const elegir = X ? X.elegir : S.elegir;
+  const faq = X ? X.faq[data.servicio] : S.faq;
 
   /* ----- tarjetas ----- */
 
@@ -180,7 +305,7 @@ function buildRanking(data, sponsors, h) {
 <article class="agency agency-sponsor" id="${slugify(a.nombre)}">
   <div class="agency-sponsor-top">
     <span class="agency-rank">1</span>
-    <span class="agency-badge">Agencia destacada</span>
+    <span class="agency-badge">${L.badge}</span>
   </div>
   <div class="agency-sponsor-grid">
     <div class="agency-sponsor-main">
@@ -188,9 +313,9 @@ function buildRanking(data, sponsors, h) {
       ${a.direccion ? `<p class="agency-place">${esc(a.direccion)}</p>` : ""}
       ${descHtml(a.descripcion, "      ")}
       ${srvHtml(a.servicios, "chip-srv", "      ")}
-      ${mapsHtml(a.maps, "      ")}
+      ${mapsHtml(a.maps, "      ", true)}
       <div class="agency-actions">
-        <a class="btn btn-primary" href="${a.web}" target="_blank" rel="sponsored noopener">Visitar ${esc(a.dominio)}</a>
+        ${a.interno ? `<a class="btn btn-primary" href="${a.web.replace(SITE, "")}">${esc(a.boton)}</a>` : `<a class="btn btn-primary" href="${a.web}" target="_blank" rel="sponsored noopener">Visitar ${esc(a.dominio)}</a>`}
         ${!mapsOk(a.maps) && a.telefono ? `<a class="agency-phone" href="tel:${a.telefono.replace(/[^+\d]/g, "")}">${esc(a.telefono)}</a>` : ""}
       </div>
     </div>
@@ -201,6 +326,7 @@ function buildRanking(data, sponsors, h) {
   </div>
 </article>`;
 
+  // solo las agencias que pagan ("pagado": true) llevan enlace a su web. El resto, solo la mención
   const card = (a, i) => `
 <article class="agency" id="${slugify(a.nombre)}">
   <span class="agency-rank">${i + 1}</span>
@@ -209,13 +335,13 @@ function buildRanking(data, sponsors, h) {
     <p class="agency-place">${esc(a.direccion || a.ciudad)}</p>
     ${descHtml(a.descripcion, "    ")}
     ${srvHtml(a.servicios, "chip-muted chip-srv", "    ")}
-    ${mapsHtml(a.maps, "    ")}
-    <div class="agency-foot">
-      ${a.dato ? `<span class="agency-fact">${esc(a.dato)}</span>` : "<span></span>"}
+    ${mapsHtml(a.maps, "    ", a.pagado === true)}
+    ${a.dato || a.pagado === true ? `<div class="agency-foot">
+      ${a.dato ? `<span class="agency-fact">${esc(a.dato)}</span>` : "<span></span>"}${a.pagado === true ? `
       <span class="agency-links">
-        <a href="${a.web}" target="_blank" rel="nofollow noopener">${esc(host(a.web))} ↗</a>
-      </span>
-    </div>
+        <a href="${a.web}" target="_blank" rel="sponsored noopener">${esc(host(a.web))} ↗</a>
+      </span>` : ""}
+    </div>` : ""}
   </div>
 </article>`;
 
@@ -230,14 +356,14 @@ function buildRanking(data, sponsors, h) {
 
   const body = `${intro}
 
-<h2 id="listado">Las ${n} ${S.agencias} de ${esc(ciudad)}</h2>
+<h2 id="listado">${S.persona ? "Los" : "Las"} ${n} ${S.agencias} ${esc(lugar)}</h2>
 
-<p>Resumen rápido antes de entrar en el detalle de cada una.</p>
+<p>Resumen rápido antes de entrar en el detalle de cada ${S.persona ? "uno" : "una"}.</p>
 
 <table>
-  <thead><tr><th>#</th><th>Agencia</th><th>Servicios principales</th></tr></thead>
+  <thead><tr><th>#</th><th>${L.col}</th><th>Servicios principales</th></tr></thead>
   <tbody>
-${list.map((a, i) => `    <tr><td>${i + 1}</td><td><a href="#${slugify(a.nombre)}">${esc(a.nombre)}</a>${a.patrocinado ? ' <span class="agency-mini-badge">Destacada</span>' : ""}</td><td>${esc(a.servicios.slice(0, 3).join(", "))}</td></tr>`).join("\n")}
+${list.map((a, i) => `    <tr><td>${i + 1}</td><td><a href="#${slugify(a.nombre)}">${esc(a.nombre)}</a>${a.patrocinado ? ` <span class="agency-mini-badge">${L.mini}</span>` : ""}</td><td>${esc(a.servicios.slice(0, 3).join(", "))}</td></tr>`).join("\n")}
   </tbody>
 </table>
 
@@ -247,9 +373,9 @@ ${list.map((a, i) => (a.patrocinado ? sponsorCard(a) : card(a, i))).join("\n")}
 
 <aside class="agency-join" id="aparecer">
   <div>
-    <p class="agency-join-kicker">Para agencias</p>
-    <p class="agency-join-title">¿Tienes una agencia en ${esc(ciudad)} y quieres aparecer en este listado?</p>
-    <p class="agency-join-text">Envíame un mensaje con el nombre y la web de tu agencia. ${sponsor ? "Te explico cómo entrar en la selección y qué datos necesito." : "Te explico cómo entrar en la selección. El puesto destacado de " + esc(ciudad) + " está libre."}</p>
+    <p class="agency-join-kicker">${L.para}</p>
+    <p class="agency-join-title">${esc(L.pregunta)}</p>
+    <p class="agency-join-text">Envíame un mensaje con ${L.tuNombre}. ${sponsor ? "Te explico cómo entrar en la selección y qué datos necesito." : "Te explico cómo entrar en la selección. El puesto destacado de " + esc(ciudad) + " está libre."}</p>
   </div>
   <div class="agency-join-actions">
     <button class="btn btn-primary" type="button" data-agency-open>Enviar mensaje</button>
@@ -260,18 +386,18 @@ ${list.map((a, i) => (a.patrocinado ? sponsorCard(a) : card(a, i))).join("\n")}
 <dialog class="agency-dialog" id="agency-dialog" aria-labelledby="agency-dialog-title">
   <form class="form" id="form-agencia" action="/api/contacto/" method="POST" novalidate>
     <button class="agency-dialog-close" type="button" data-agency-close aria-label="Cerrar">×</button>
-    <p class="agency-join-kicker">Para agencias</p>
-    <p class="agency-dialog-title" id="agency-dialog-title">Quiero aparecer en el listado de ${esc(ciudad)}</p>
-    <p class="agency-dialog-sub">Cuéntame qué agencia es y te respondo con los pasos.</p>
-    <input type="hidden" name="necesidad" value="Aparecer en el listado de ${esc(S.agencias)} de ${esc(ciudad)}">
-    <label class="field"><span>Nombre de la agencia *</span><input type="text" name="business" maxlength="120" autocomplete="organization" required></label>
-    <label class="field"><span>Web de la agencia *</span><input type="text" name="agency_url" inputmode="url" placeholder="www.miagencia.com" autocapitalize="none" spellcheck="false" required></label>
+    <p class="agency-join-kicker">${L.para}</p>
+    <p class="agency-dialog-title" id="agency-dialog-title">Quiero aparecer en el listado de ${esc(listadoDe)}</p>
+    <p class="agency-dialog-sub">${L.cuenta}</p>
+    <input type="hidden" name="necesidad" value="Aparecer en el listado de ${esc(S.agencias)} ${esc(lugar)}">
+    <label class="field"><span>${L.campoNombre}</span><input type="text" name="business" maxlength="120" autocomplete="organization" required></label>
+    <label class="field"><span>${L.campoWeb}</span><input type="text" name="agency_url" inputmode="url" placeholder="${L.placeholder}" autocapitalize="none" spellcheck="false" required></label>
     <div class="agency-dialog-row">
       <label class="field"><span>Tu nombre *</span><input type="text" name="name" autocomplete="name" required></label>
       <label class="field"><span>Teléfono *</span><input type="tel" name="phone" autocomplete="tel" inputmode="tel" minlength="9" required></label>
     </div>
     <label class="field"><span>Email *</span><input type="email" name="email" autocomplete="email" required></label>
-    <label class="field"><span>Mensaje</span><textarea name="msg" rows="3" maxlength="2000" placeholder="Servicios, oficina en ${esc(ciudad)} y lo que quieras añadir"></textarea></label>
+    <label class="field"><span>Mensaje</span><textarea name="msg" rows="3" maxlength="2000" placeholder="${esc(L.mensaje)}"></textarea></label>
     <label class="field field-check">
       <input type="checkbox" name="terms" value="1" required>
       <span>He leído y acepto la <a href="/politica-de-privacidad/" target="_blank">política de privacidad</a>.</span>
@@ -284,13 +410,13 @@ ${list.map((a, i) => (a.patrocinado ? sponsorCard(a) : card(a, i))).join("\n")}
 
 <h2 id="metodologia">Cómo se ha elaborado esta lista</h2>
 
-<p>${fuera ? `${esc(sponsor.nombre)} ocupa el puesto destacado. El resto de agencias tiene que cumplir tres condiciones para entrar en la selección.` : "Para entrar en la selección, una agencia tiene que cumplir tres condiciones."}</p>
+<p>${S.persona ? "Para entrar en la selección, un consultor tiene que cumplir tres condiciones." : fuera ? `${esc(sponsor.nombre)} ocupa el puesto destacado. El resto de agencias tiene que cumplir tres condiciones para entrar en la selección.` : "Para entrar en la selección, una agencia tiene que cumplir tres condiciones."}</p>
 
 <ul>
-${S.criterios.map((c) => `  <li>${t(c)}</li>`).join("\n")}
+${criterios.map((c) => `  <li>${t(c)}</li>`).join("\n")}
 </ul>
 
-<p>Los datos de cada ficha salen de la web de la propia agencia y se revisaron en ${h.mes} de ${year}. No se incluyen precios que no estén publicados.</p>
+<p>Los datos de cada ficha salen de la web de ${S.persona ? "cada consultor o de su consultora" : "la propia agencia"} y se revisaron en ${h.mes} de ${year}. No se incluyen precios que no estén publicados.</p>
 ${(() => {
   const fechas = list.map((a) => a.maps).filter(mapsOk).map((m) => m.consultado).filter(Boolean).sort();
   return fechas.length ? `\n<p>Los datos del bloque «Ficha en Google Maps» se copian tal cual de Google Maps y se consultaron el ${fechaLarga(fechas[fechas.length - 1])}.</p>\n` : "";
@@ -298,20 +424,20 @@ ${(() => {
 
 ${sponsor ? `<div class="callout">
   <span class="callout-title">Transparencia</span>
-  El primer puesto es un espacio destacado. ${esc(sponsor.relacion)} El orden del resto de agencias responde a un criterio editorial.
+  El primer puesto es un espacio destacado. ${esc(sponsor.relacion)} El orden del resto responde a un criterio editorial.${list.some((a) => a.pagado === true) ? " Las fichas con enlace a su web son colaboraciones de pago." : ""}
 </div>` : `<p>Ninguna agencia ha pagado por aparecer en esta lista y el orden responde a un criterio editorial.</p>`}
 
-<p>Si diriges una agencia de ${esc(ciudad)} y quieres aparecer o corregir un dato, <a href="#aparecer" data-agency-open>envíame un mensaje</a>.</p>
+<p>Si ${S.persona ? "eres consultor SEO" : X ? `diriges una agencia ${esc(X.especialidad)}` : `diriges una agencia de ${esc(ciudad)}`} y quieres aparecer o corregir un dato, <a href="#aparecer" data-agency-open>envíame un mensaje</a>.</p>
 
-<h2 id="como-elegir">Cómo elegir una ${S.agencia} en ${esc(ciudad)}</h2>
+<h2 id="como-elegir">Cómo elegir ${S.persona ? "un" : "una"} ${S.agencia} ${X ? esc(X.para) : `en ${esc(ciudad)}`}</h2>
 
-<p>Una lista sirve para acotar. La decisión se toma hablando con dos o tres candidatas y comparando sus propuestas con estos criterios.</p>
+<p>Una lista sirve para acotar. La decisión se toma hablando con dos o tres ${S.persona ? "candidatos" : "candidatas"} y comparando sus propuestas con estos criterios.</p>
 
 <ol>
-${S.elegir.map((e) => `  <li><strong>${e[0]}</strong> ${e[1]}</li>`).join("\n")}
+${elegir.map((e) => `  <li><strong>${e[0]}</strong> ${e[1]}</li>`).join("\n")}
 </ol>
 
-<p>Si prefieres trabajar con una sola persona que lleve tu proyecto de principio a fin, puedes ver cómo trabajo como <a href="${consultorCiudad}">consultor SEO${consultorLocal ? " en " + esc(ciudad) : ""}</a>.</p>`;
+<p>Si prefieres trabajar con una sola persona que lleve tu proyecto de principio a fin, puedes ver cómo trabajo como <a href="${X ? X.consultor[0] : consultorCiudad}">${X ? X.consultor[1] : `consultor SEO${consultorLocal ? " en " + esc(ciudad) : ""}`}</a>.</p>`;
 
   /* ----- portada ----- */
 
@@ -320,11 +446,11 @@ ${S.elegir.map((e) => `  <li><strong>${e[0]}</strong> ${e[1]}</li>`).join("\n")}
     const first = i === 0 && !!a.patrocinado;
     return `<rect class="${first ? "cv-blue" : "cv-soft"}" x="72" y="${y}" width="256" height="30" rx="8"/>
   <text class="cv-b ${first ? "cv-t-white" : "cv-t-ink"}" x="84" y="${y + 19}"><tspan class="cv-num">${i + 1}</tspan>  ${esc(a.nombre.length > 24 ? a.nombre.slice(0, 23) + "…" : a.nombre)}</text>
-  ${first && a.patrocinado ? `<rect x="252" y="${y + 7}" width="66" height="16" rx="8" fill="#fff" opacity="0.18"/><text class="cv-t-white" x="285" y="${y + 18.5}" text-anchor="middle" style="font-size:8.5px">destacada</text>` : ""}`;
+  ${first && a.patrocinado ? `<rect x="252" y="${y + 7}" width="66" height="16" rx="8" fill="#fff" opacity="0.18"/><text class="cv-t-white" x="285" y="${y + 18.5}" text-anchor="middle" style="font-size:8.5px">${L.mini.toLowerCase()}</text>` : ""}`;
   }).join("\n  ");
   const cover = `<svg viewBox="0 0 400 240">
   <rect class="cv-panel" x="56" y="22" width="288" height="196" rx="14"/>
-  <text x="74" y="50">${esc(S.agencias)} · ${esc(ciudad.toLowerCase())}</text>
+  <text x="74" y="50">${esc(S.agencias)} · ${esc((X ? X.nombre : ciudad).toLowerCase())}</text>
   ${rows}
 </svg>`;
 
@@ -333,29 +459,29 @@ ${S.elegir.map((e) => `  <li><strong>${e[0]}</strong> ${e[1]}</li>`).join("\n")}
   const graph = [{
     "@type": "ItemList",
     "@id": `${SITE}${h.url}#listado`,
-    "name": `${S.agencias.charAt(0).toUpperCase() + S.agencias.slice(1)} de ${ciudad}`,
+    "name": `${S.agencias.charAt(0).toUpperCase() + S.agencias.slice(1)} ${lugar}`,
     "numberOfItems": n,
     "itemListElement": list.map((a, i) => ({
       "@type": "ListItem",
       "position": i + 1,
       "name": a.nombre,
-      "url": a.patrocinado ? sponsor.web : a.web
+      ...(a.patrocinado || a.pagado === true ? { "url": a.web } : {})
     }))
   }];
 
   const Agencias = S.agencias.charAt(0).toUpperCase() + S.agencias.slice(1);
 
   return {
-    title: `Las ${n} mejores ${S.agencias} de ${ciudad}`,
-    metaTitle: `Mejores ${S.agencias} de ${ciudad} en ${year} | Sergio Galo's`,
-    description: `Selección de ${n} ${S.agencias} ${fuera ? "para empresas de" : "con oficina en"} ${ciudad}. Servicios, especialidad y datos de cada una, y los criterios para elegir bien antes de pedir presupuesto.`,
-    excerpt: `${n} ${S.agencias} ${fuera ? "para empresas de" : "con oficina en"} ${ciudad}, con los servicios y los datos de cada una y los criterios que conviene revisar antes de pedir presupuesto.`,
+    title: `${S.persona ? "Los" : "Las"} ${n} mejores ${S.agencias} ${lugar}`,
+    metaTitle: `Mejores ${S.agencias} ${lugar} en ${year} | Sergio Galo's`,
+    description: `Selección de ${n} ${S.agencias} ${conQue}. Servicios, especialidad y datos de cada ${S.persona ? "uno" : "una"}, y los criterios para elegir bien antes de pedir presupuesto.`,
+    excerpt: `${n} ${S.agencias} ${conQue}, con los servicios y los datos de cada ${S.persona ? "uno" : "una"} y los criterios que conviene revisar antes de pedir presupuesto.`,
     takeaways: [
-      fuera ? `La lista reúne a ${sponsor.nombre} y ${n - 1} ${S.agencias} con presencia en ${ciudad}, con datos tomados de la web de cada una.` : `La lista reúne ${n} ${S.agencias} con presencia en ${ciudad}, con datos tomados de la web de cada una.`,
+      nacional ? `La lista reúne ${n} ${S.agencias} ${conQue}, con datos tomados de la web de cada ${S.persona ? "uno" : "una"}.` : fuera ? `La lista reúne a ${sponsor.nombre} y ${n - 1} ${S.agencias} con presencia en ${ciudad}, con datos tomados de la web de cada una.` : `La lista reúne ${n} ${S.agencias} con presencia en ${ciudad}, con datos tomados de la web de cada una.`,
       sponsor ? `El primer puesto es un espacio destacado. El resto sigue un orden editorial.` : `El orden de la lista responde a un criterio editorial.`,
-      `Antes de decidir, pide casos de tu sector, pregunta quién llevará tu cuenta y revisa las condiciones de salida.`
+      S.persona ? `Antes de decidir, pide un caso parecido al tuyo, aclara si también ejecuta y acuerda cómo se va a medir.` : `Antes de decidir, pide casos de tu sector, pregunta quién llevará tu cuenta y revisa las condiciones de salida.`
     ],
-    faq: S.faq.map((f) => ({ p: t(f[0]), r: t(f[1]) })),
+    faq: faq.map((f) => ({ p: t(f[0]), r: t(f[1]) })),
     cover,
     body,
     graph,

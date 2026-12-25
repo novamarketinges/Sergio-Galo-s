@@ -1,0 +1,109 @@
+{
+  "servicio": "marketing-digital",
+  "ciudad": "España",
+  "sector": "b2b",
+  "enlace": "Marketing para B2B",
+  "fecha": "2026-12-25",
+  "intro": [
+    "Vender a otras empresas tiene sus propias reglas. Deciden varias personas, el proceso puede durar meses y un solo cliente puede justificar la inversión de todo un año. Por eso no sirve cualquier agencia.",
+    "Esta lista reúne agencias de marketing digital que trabajan con empresas B2B, desde especialistas en inbound y HubSpot hasta equipos que cubren todos los canales. Al final tienes los criterios para compararlas."
+  ],
+  "agencias": [
+    {
+      "nombre": "InboundCycle",
+      "web": "https://www.inboundcycle.com/",
+      "direccion": "Calle de Badajoz, 32 · 08005 Barcelona",
+      "servicios": [
+        "SEO",
+        "GEO e IA",
+        "Inbound y automatización"
+      ],
+      "descripcion": "Agencia centrada en inbound marketing, account based marketing, automatización e implementación de HubSpot. Trabaja con empresas de software y SaaS, servicios profesionales, industria y salud que quieren generar oportunidades comerciales con contenido y CRM. Nació en 2011 y cuenta con más de 50 especialistas en plantilla.",
+      "dato": "HubSpot Diamond Partner, con oficinas en Chile, Brasil y México"
+    },
+    {
+      "nombre": "Connext",
+      "web": "https://www.connext.es/",
+      "direccion": "C/ Andarella, 1 · 46950 Xirivella (Valencia)",
+      "servicios": [
+        "Inbound y automatización",
+        "Contenidos",
+        "Diseño web"
+      ],
+      "descripcion": "Agencia de marketing y ventas B2B que trabaja la visibilidad de la marca, la generación de demanda y las oportunidades de venta. Combina comunicación, inbound y outbound marketing, diseño web, HubSpot y formación para el equipo del cliente. Empieza por un análisis de la empresa y su mercado y fija un plan con objetivos antes de activar herramientas.",
+      "dato": "Más de 10 años de trabajo con empresas B2B"
+    },
+    {
+      "nombre": "mbudo",
+      "web": "https://mbudo.com/",
+      "direccion": "Paseo de la Castellana, 91 · 28046 Madrid",
+      "servicios": [
+        "Inbound y automatización",
+        "Contenidos",
+        "Diseño web"
+      ],
+      "descripcion": "Agencia especializada en HubSpot que define e implanta estrategias de inbound marketing, automatización y CRM en entornos B2B y B2C. Se ocupa de la puesta en marcha de HubSpot, la generación de contactos cualificados, los contenidos y el desarrollo web. Trabaja desde 2017.",
+      "dato": "HubSpot Partner Diamond"
+    },
+    {
+      "nombre": "Movetek Group",
+      "web": "https://movetekgroup.com/",
+      "direccion": "Calle Fuente el Sol, 41 · 47009 Valladolid",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Auditoría SEO",
+        "SEO para ecommerce",
+        "SEO internacional",
+        "Link building",
+        "GEO e IA",
+        "Google Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online",
+        "Email marketing",
+        "Branding"
+      ],
+      "descripcion": "Agencia con equipo propio en Valladolid que se enfoca sobre todo en empresas B2B de sectores como transporte, salud, eventos e industria. Ofrece SEO, publicidad en Google y redes sociales, diseño web, email marketing y branding. Sus informes comparan posiciones, tráfico, contactos y coste por contacto con el mes anterior.",
+      "dato": ""
+    },
+    {
+      "nombre": "TTANDEM",
+      "web": "https://www.ttandem.com/",
+      "direccion": "Calle Madres de la Plaza de Mayo 44, 2º, oficina 2 · 31013 Artica",
+      "servicios": [
+        "SEO",
+        "Contenidos",
+        "Diseño web",
+        "Tiendas online",
+        "Analítica web",
+        "CRO",
+        "Email marketing",
+        "Inbound y automatización"
+      ],
+      "descripcion": "Agencia de marketing digital y diseño web situada junto a Pamplona que trabaja con negocios B2B y B2C. Para empresas B2B ofrece account based marketing, además de inbound, contenidos, automatización, analítica y email marketing. Cada proyecto pasa por cinco fases que se hacen dentro de la propia agencia.",
+      "dato": "Más de 25 años de trayectoria"
+    },
+    {
+      "nombre": "optimoclick",
+      "web": "https://www.optimoclick.com/",
+      "direccion": "Pere IV, 51 · 08018 Barcelona",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Auditoría SEO",
+        "Link building",
+        "GEO e IA",
+        "Google Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Analítica web",
+        "Branding"
+      ],
+      "descripcion": "Agencia de Barcelona que trabaja desde 2008 y tiene una línea específica de captación de contactos B2B. Combina consultoría digital, SEO y GEO, publicidad en Google y redes sociales, branding y desarrollo web. Atiende desde startups hasta multinacionales y ofrece una consultoría inicial sin compromiso.",
+      "dato": ""
+    }
+  ]
+}

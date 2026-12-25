@@ -1,0 +1,115 @@
+{
+  "servicio": "marketing-digital",
+  "ciudad": "España",
+  "sector": "ecommerce",
+  "enlace": "Marketing para ecommerce",
+  "fecha": "2026-12-25",
+  "intro": [
+    "Una tienda online vive de los números. Margen por pedido, coste de adquisición, conversión y clientes que repiten. Una agencia que no hable de esto desde la primera reunión difícilmente hará crecer el negocio.",
+    "Esta lista reúne agencias de marketing digital que trabajan con tiendas online, con las plataformas que dominan y los servicios que ofrecen. Al final tienes los criterios para compararlas."
+  ],
+  "agencias": [
+    {
+      "nombre": "Trilogi",
+      "web": "https://trilogi.com/",
+      "direccion": "España",
+      "servicios": [
+        "Tiendas online",
+        "SEO",
+        "Google Ads",
+        "GEO e IA"
+      ],
+      "descripcion": "Agencia digital de ecommerce B2B y B2C que diseña, desarrolla y hace evolucionar tiendas online en LogiCommerce, Shopify Plus y PrestaShop. Completa el desarrollo con marketing digital, consultoría, software a medida e integraciones con ERP y CRM. Publica casos de moda, hogar, motor e industria.",
+      "dato": "En activo desde 1999"
+    },
+    {
+      "nombre": "Flat 101",
+      "web": "https://www.flat101.es/",
+      "direccion": "Av. María Zambrano, 31, World Trade Center Zaragoza, Torre Oeste, planta 12D · 50018 Zaragoza",
+      "servicios": [
+        "SEO",
+        "GEO e IA",
+        "Google Ads",
+        "Diseño web",
+        "Tiendas online",
+        "Analítica web",
+        "CRO"
+      ],
+      "descripcion": "Consultora de negocio digital que combina datos, diseño, investigación y tecnología para mejorar la conversión y la rentabilidad. Trabaja con empresas de comercio electrónico, viajes, seguros y telecomunicaciones, entre otras. Integra CRO, experimentación, personalización, SEO, publicidad y GEO.",
+      "dato": "Google Partner Premier."
+    },
+    {
+      "nombre": "Blinders Group",
+      "web": "https://blindersgroup.com/",
+      "direccion": "Ctra. Huércal de Almería, 54 · 04009 Almería",
+      "servicios": [
+        "SEO",
+        "SEO técnico",
+        "SEO internacional",
+        "GEO e IA",
+        "Diseño web",
+        "Tiendas online",
+        "CRO",
+        "Branding"
+      ],
+      "descripcion": "Agencia de comercio electrónico con tecnología propia que trabaja sobre PrestaShop, Shopify y WordPress. Sus clientes son sobre todo tiendas online de moda, alimentación, farmacia y deporte. Ofrece SEO, desarrollo web, CRO, paid media y branding, con un portal donde el cliente sigue las tareas.",
+      "dato": "El dominio seoblinders.com redirige a su web actual."
+    },
+    {
+      "nombre": "Alcalink",
+      "web": "https://alcalink.com/",
+      "direccion": "C. Alcalde Pelegrín Rodríguez, 13 · 30800 Lorca (Murcia)",
+      "servicios": [
+        "Tiendas online",
+        "SEO",
+        "Google Ads",
+        "Social Ads",
+        "Email marketing",
+        "CRO"
+      ],
+      "descripcion": "Agencia de marketing digital especializada en PrestaShop, con desarrollo de tiendas, módulos propios, soporte técnico y hosting. En marketing trabaja SEO, Google Shopping, redes sociales, email marketing y optimización de feeds de producto. También conecta la tienda con el ERP, el TPV y el almacén.",
+      "dato": "Desarrolla módulos para PrestaShop"
+    },
+    {
+      "nombre": "Volátika",
+      "web": "https://volatika.com/",
+      "direccion": "Avda. Madrid, 71, local 2 · 18193 Monachil (Granada)",
+      "servicios": [
+        "SEO",
+        "SEO técnico",
+        "Link building",
+        "Contenidos",
+        "GEO e IA",
+        "Google Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online",
+        "Analítica web"
+      ],
+      "descripcion": "Agencia situada junto a Granada con especial dedicación a Shopify y al comercio electrónico. Crea tiendas online y las trabaja con SEO, campañas en Google Ads, Meta y TikTok y redes sociales. Empieza con una auditoría gratuita y trabaja sin permanencia.",
+      "dato": "Muestra los distintivos Google Partner y Shopify Partner."
+    },
+    {
+      "nombre": "VORO Marketing",
+      "web": "https://www.voromarketing.com/",
+      "direccion": "Calle Luna 1, Oficina A3 · Valladolid",
+      "servicios": [
+        "SEO",
+        "SEO técnico",
+        "Auditoría SEO",
+        "Link building",
+        "Google Ads",
+        "Social Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online",
+        "Analítica web",
+        "CRO",
+        "Email marketing",
+        "Amazon y marketplaces"
+      ],
+      "descripcion": "Agencia de Valladolid fundada por un especialista con más de quince años en campañas para comercio electrónico y marcas B2B. Trabaja Google Shopping, redes sociales, SEO, email y marketplaces, y diseña tiendas online con optimización de la conversión. Gestiona también campañas internacionales.",
+      "dato": ""
+    }
+  ]
+}

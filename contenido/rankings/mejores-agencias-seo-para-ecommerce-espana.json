@@ -1,0 +1,132 @@
+{
+  "servicio": "seo",
+  "ciudad": "España",
+  "sector": "ecommerce",
+  "enlace": "SEO para ecommerce",
+  "fecha": "2026-12-25",
+  "intro": [
+    "El SEO de una tienda online se juega en las categorías, las fichas de producto y el control de los filtros. Son miles de páginas que Google tiene que rastrear y entender, y pocas agencias generalistas lo dominan.",
+    "Esta lista reúne agencias SEO que trabajan con tiendas online, varias de ellas especializadas solo en ecommerce o en una plataforma. Al final tienes los criterios que yo usaría para compararlas."
+  ],
+  "agencias": [
+    {
+      "nombre": "USEO",
+      "web": "https://useo.es/",
+      "direccion": "España",
+      "servicios": [
+        "SEO",
+        "SEO para ecommerce",
+        "SEO internacional",
+        "Auditoría SEO"
+      ],
+      "descripcion": "Agencia especializada en SEO internacional y SEO para ecommerce, fundada y dirigida por Juan González Villa. Funciona como consultoría boutique dedicada solo al posicionamiento. Ofrece auditorías con análisis de usabilidad y conversión, estudio de palabras clave, migraciones, recuperación de caídas de tráfico y planes completos para tiendas.",
+      "dato": "Más de 120 clientes, según su web"
+    },
+    {
+      "nombre": "VisibilidadOn",
+      "web": "https://www.visibilidadon.com/",
+      "direccion": "Calle Canet d'Adri, 8 · 17007 Girona",
+      "servicios": [
+        "SEO",
+        "SEO para ecommerce",
+        "GEO e IA",
+        "Google Ads",
+        "Analítica web",
+        "Contenidos",
+        "Link building"
+      ],
+      "descripcion": "Agencia especializada en tiendas online que trabaja SEO, GEO, Google Ads y analítica. Gestiona también contenidos, link building y feeds de producto en Merchant Center. Publica casos de tiendas en Shopify y PrestaShop, incluida la migración de una plataforma a otra.",
+      "dato": "Ofrece una herramienta gratuita de auditoría SEO"
+    },
+    {
+      "nombre": "Agencia SEO Shopify",
+      "web": "https://agenciaseoshopify.es/",
+      "direccion": "Calle Ferrocarril, 2 · 28913 Leganés (Madrid)",
+      "servicios": [
+        "SEO",
+        "SEO para ecommerce",
+        "Auditoría SEO",
+        "SEO internacional"
+      ],
+      "descripcion": "Agencia dedicada solo a tiendas Shopify. Trabaja colecciones, fichas de producto, velocidad y mercados internacionales, y ofrece auditorías con precio cerrado, SEO mensual, migraciones y mantenimiento. Su responsable de SEO, Jose del Nogal, atiende también sesiones de consultoría directa.",
+      "dato": "Atiende Madrid, Valencia y toda España"
+    },
+    {
+      "nombre": "Webpositer",
+      "web": "https://www.webpositer.com/",
+      "direccion": "Ctra. de Ocaña, 44, planta 1 · 03006 Alicante",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO para ecommerce",
+        "SEO internacional",
+        "Link building",
+        "Contenidos",
+        "Diseño web",
+        "Tiendas online",
+        "CRO",
+        "Branding"
+      ],
+      "descripcion": "Agencia de estrategia digital y posicionamiento de Alicante con experiencia en comercio electrónico sobre Shopify, PrestaShop, WordPress y Magento. Trabaja SEO internacional, migraciones, link building y contenidos, y sigue indicadores como el coste de adquisición o el ticket medio.",
+      "dato": "Equipo de más de 40 profesionales."
+    },
+    {
+      "nombre": "Garsen",
+      "web": "https://garsen.es/",
+      "direccion": "Sabadell y Terrassa",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "SEO para ecommerce",
+        "Link building",
+        "GEO e IA",
+        "Google Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online"
+      ],
+      "descripcion": "Agencia SEO con presencia en Sabadell y Terrassa que trabaja tiendas en Shopify, WooCommerce, PrestaShop y Adobe Commerce. Plantea cada proyecto en cinco fases con un plan a 30, 60 y 90 días, y envía informes mensuales con posiciones, tráfico y conversiones. No exige permanencia.",
+      "dato": ""
+    },
+    {
+      "nombre": "ClickAge",
+      "web": "https://clickage.es/",
+      "direccion": "Rúa Uruguay 2, 5º Izq. · 36201 Vigo",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Auditoría SEO",
+        "SEO para ecommerce",
+        "Link building",
+        "GEO e IA",
+        "Google Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Analítica web",
+        "Inbound y automatización"
+      ],
+      "descripcion": "Consultora de marketing digital de Vigo con un servicio específico para ecommerce, centrado en productos y categorías. Incluye auditorías técnicas con plan de acción priorizado, link building y optimización para resultados de IA. Fundada en 2016, coordina un grupo de cuatro empresas especializadas.",
+      "dato": "Google Partner Premier, con un equipo de 17 especialistas."
+    },
+    {
+      "nombre": "Marketing Plus",
+      "web": "https://marketingplusgalicia.com/",
+      "direccion": "Rúa Colón 37, 5B · 36201 Vigo",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Contenidos",
+        "Google Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online",
+        "Branding"
+      ],
+      "descripcion": "Agencia de Vigo que optimiza fichas, categorías y feeds de producto en tiendas hechas con WordPress, PrestaShop, Shopify, WooCommerce o a medida. Empieza con una auditoría gratuita y un plan de seis meses con presupuesto cerrado, y factura el SEO mes a mes.",
+      "dato": ""
+    }
+  ]
+}

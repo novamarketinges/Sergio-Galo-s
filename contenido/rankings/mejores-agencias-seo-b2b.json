@@ -1,0 +1,123 @@
+{
+  "servicio": "seo",
+  "ciudad": "España",
+  "sector": "b2b",
+  "enlace": "SEO para B2B",
+  "fecha": "2026-12-25",
+  "intro": [
+    "En B2B casi nadie busca mucho, pero quien busca suele tener un problema concreto y presupuesto. El SEO consiste en aparecer en esas pocas búsquedas y explicarse bien, no en acumular visitas.",
+    "Esta lista reúne agencias SEO que trabajan con empresas B2B, con los servicios que ofrece cada una y los datos que publican en su propia web. Al final tienes los criterios que yo usaría para compararlas."
+  ],
+  "agencias": [
+    {
+      "nombre": "Human Level",
+      "web": "https://www.humanlevel.com/",
+      "direccion": "C/ Arcadi Blasco, 20 · 03550 Sant Joan d'Alacant",
+      "servicios": [
+        "SEO",
+        "SEO técnico",
+        "Auditoría SEO",
+        "SEO internacional",
+        "GEO e IA",
+        "Analítica web"
+      ],
+      "descripcion": "Consultora especializada en SEO fundada por Fernando Maciá a finales de 2001. Trabaja con empresas B2B, energía, banca, salud y medios, entre otros sectores. Ofrece auditorías SEO y GEO, SEO técnico, contenidos, migraciones, SEO internacional y analítica web, con un equipo de unos treinta consultores.",
+      "dato": "Cuenta con certificaciones ISO 9001 e ISO/IEC 27001."
+    },
+    {
+      "nombre": "Rodanet",
+      "web": "https://www.rodanet.com/",
+      "direccion": "Pg. Maragall, 97 · 08041 Barcelona",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Auditoría SEO",
+        "SEO para ecommerce",
+        "SEO internacional",
+        "Contenidos",
+        "GEO e IA",
+        "Google Ads",
+        "Social Ads",
+        "Redes sociales",
+        "Diseño web",
+        "Tiendas online",
+        "Analítica web",
+        "Reputación online"
+      ],
+      "descripcion": "Agencia de SEO y SEM de Barcelona que orienta los proyectos B2B a la captación de contactos. Hace SEO internacional por país e idioma, auditorías, contenidos y visibilidad en buscadores con IA. El interlocutor es siempre un consultor sénior y trabaja sin permanencia.",
+      "dato": "Equipo de 25 especialistas y Google Partner"
+    },
+    {
+      "nombre": "alGenio",
+      "web": "https://www.algenio.com/",
+      "direccion": "Calle Leonardo da Vinci, 18, planta 3ª, módulo 5 · 41092 Sevilla",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "GEO e IA",
+        "Google Ads",
+        "Social Ads",
+        "Redes sociales",
+        "CRO"
+      ],
+      "descripcion": "Agencia de Sevilla que asigna a cada cuenta un especialista según el modelo de negocio, sea B2B, ecommerce o local. Trabaja SEO, GEO y SEO local junto con campañas en Google, Meta y Microsoft. Mide ventas, coste por cliente y rentabilidad, y no exige permanencia.",
+      "dato": "Google Partner Premier."
+    },
+    {
+      "nombre": "nordic projects",
+      "web": "https://nordicprojects.es/",
+      "direccion": "Carrer Picanyol, 2b · 08208 Sabadell",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Auditoría SEO",
+        "Link building",
+        "Contenidos",
+        "Google Ads",
+        "Diseño web",
+        "Tiendas online"
+      ],
+      "descripcion": "Consultora de Sabadell que trabaja con pymes y empresas B2B del Vallès y con proyectos en remoto del resto de España y Europa. Une SEO, diseño web y Google Ads para captar clientes y automatiza con IA tareas como la clasificación de contactos. La dirige Xavi García Gómez.",
+      "dato": "En activo desde 2010"
+    },
+    {
+      "nombre": "Adrenalina",
+      "web": "https://www.adrenalina.es/",
+      "direccion": "Carrer de Muntaner, 231 · 08036 Barcelona",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "Auditoría SEO",
+        "Link building",
+        "Contenidos",
+        "Google Ads",
+        "Diseño web",
+        "CRO"
+      ],
+      "descripcion": "Agencia de SEO y marketing online de Barcelona que trabaja con empresas B2B, negocios de servicios y tiendas online de España y Latinoamérica. Ofrece auditorías, link building, contenidos, SEM y CRO, con una persona dedicada solo a la conversión. La dirige Jorge González Bastero.",
+      "dato": "Creada en 2012"
+    },
+    {
+      "nombre": "SEOinnova",
+      "web": "https://www.seoinnova.es/",
+      "direccion": "C/ Pintor Lorenzo Casanova, 3 · 03003 Alicante",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Auditoría SEO",
+        "SEO para ecommerce",
+        "Link building",
+        "GEO e IA",
+        "Diseño web",
+        "Analítica web",
+        "CRO"
+      ],
+      "descripcion": "Agencia SEO de Alicante que trabaja con empresas B2B, tiendas online y servicios profesionales. Ofrece auditorías, migraciones, recuperación de penalizaciones, link building y captación de contactos. Cada proyecto lo coordina un consultor dedicado y sigue una hoja de ruta ordenada por impacto.",
+      "dato": "Fundada en 2013, con un equipo de 12 profesionales y una segunda oficina en Mutxamel."
+    }
+  ]
+}

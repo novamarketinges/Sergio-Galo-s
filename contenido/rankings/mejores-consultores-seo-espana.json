@@ -1,0 +1,126 @@
+{
+  "servicio": "consultor-seo",
+  "ciudad": "España",
+  "enlace": "Consultores SEO de España",
+  "fecha": "2026-12-25",
+  "intro": [
+    "En España hay consultores SEO de mucho nivel, y no todos hacen lo mismo. Unos resuelven problemas técnicos en webs enormes, otros trabajan con medios de comunicación, otros dirigen su propia consultora y otros llevamos en persona proyectos de pymes.",
+    "Esta lista reúne a consultores con trayectoria pública y comprobable, con la especialidad de cada uno. Me incluyo en primer lugar porque es mi web, y te lo digo desde el principio. Al final tienes los criterios para elegir a quien encaje contigo."
+  ],
+  "agencias": [
+    {
+      "nombre": "Natzir Turrado",
+      "web": "https://natzir.com/",
+      "direccion": "Consultor internacional",
+      "servicios": [
+        "SEO",
+        "SEO técnico",
+        "CRO"
+      ],
+      "descripcion": "Consultor SEO y CRO freelance que trabaja con grandes marcas a nivel internacional. Combina SEO técnico, experiencia de usuario y ciencia de datos, y se ocupa de proyectos con caídas de tráfico orgánico. Formó parte del equipo de un proyecto premiado en los Global Search Awards 2021.",
+      "dato": "16 años de experiencia, según su web"
+    },
+    {
+      "nombre": "Aleyda Solís",
+      "web": "https://www.aleydasolis.com/",
+      "direccion": "C/ Orfila, 5 · 28010 Madrid",
+      "servicios": [
+        "SEO",
+        "SEO internacional",
+        "SEO para ecommerce",
+        "GEO e IA"
+      ],
+      "descripcion": "Consultora SEO y de búsqueda con IA especializada en proyectos internacionales, ecommerce y SaaS. Trabaja a través de Orainti, su consultoría boutique. Es autora del libro «SEO. Las claves esenciales», publica la newsletter SEOFOMO y ha dado más de 200 conferencias en 30 países.",
+      "dato": "Personalidad del año en los European Search Awards 2018"
+    },
+    {
+      "nombre": "MJ Cachón",
+      "web": "https://www.mjcachon.com/",
+      "direccion": "C. de Torrelaguna, 16, local 8 · 28027 Madrid",
+      "servicios": [
+        "SEO",
+        "SEO técnico",
+        "SEO internacional",
+        "SEO para ecommerce",
+        "GEO e IA"
+      ],
+      "descripcion": "Consultora SEO y GEO desde 2008 y CEO de Laika, agencia de SEO técnico de Madrid. Está especializada en SEO técnico y ecommerce, incluidas tiendas en Salesforce Commerce Cloud, además de migraciones y visibilidad en motores de IA. Ofrece una segunda opinión con plan priorizado y formación privada.",
+      "dato": "Impulsa la comunidad Mujeres en SEO"
+    },
+    {
+      "nombre": "Lino Uruñuela",
+      "web": "https://www.mecagoenlos.com/",
+      "direccion": "San Sebastián",
+      "servicios": [
+        "SEO",
+        "SEO técnico",
+        "Analítica web"
+      ],
+      "descripcion": "Consultor SEO independiente y analista web, conocido como Errioxa. Trabaja SEO técnico, análisis de logs, monitorización de posiciones y automatización con software propio. Ha trabajado para empresas como Zara, InfoJobs, PcComponentes o Vocento, y creó la herramienta gratuita MyDomain.dev.",
+      "dato": "Experto de Producto de Google y bloguero de SEO desde 2006"
+    },
+    {
+      "nombre": "Clara Soteras",
+      "web": "https://clarasoteras.com/",
+      "direccion": "Trabaja en España, Europa y América",
+      "servicios": [
+        "SEO",
+        "Contenidos",
+        "GEO e IA"
+      ],
+      "descripcion": "Consultora de SEO y GEO para medios de comunicación, marcas y creadores. Trabaja audiencia, Google Discover y visibilidad en buscadores con IA, y forma a redacciones. Fue directora de SEO y producto en El Nacional y ha escrito un manual de SEO para medios.",
+      "dato": "Profesora asociada en la Universitat Autònoma de Barcelona"
+    },
+    {
+      "nombre": "Carlos Sánchez Donate",
+      "web": "https://sanchezdonate.net/",
+      "direccion": "Cartagena (Murcia)",
+      "servicios": [
+        "SEO",
+        "SEO técnico",
+        "Auditoría SEO",
+        "GEO e IA"
+      ],
+      "descripcion": "Consultor freelance especializado en SEO técnico, con formación de programador. Trabaja velocidad, rastreo, renderizado y servidores, y puede implementar él mismo los cambios que recomienda. Ofrece auditorías, consultoría por sesiones, migraciones, servicio mensual y formación a medida.",
+      "dato": "En SEO desde 2016"
+    },
+    {
+      "nombre": "Fernando Maciá",
+      "web": "https://www.fernandomacia.com/",
+      "direccion": "Sant Joan d'Alacant (Alicante)",
+      "servicios": [
+        "SEO",
+        "SEO técnico",
+        "SEO internacional"
+      ],
+      "descripcion": "Fundador y director de Human Level, consultora especializada en SEO que puso en marcha en 2001. Ha dirigido proyectos para Banco Santander, Iberia, PRISA o Turismo de España. Es autor de varios libros de posicionamiento, entre ellos «SEO avanzado», y formador en universidades y escuelas de negocio.",
+      "dato": "Más de 450 seminarios y cursos impartidos, según su web"
+    },
+    {
+      "nombre": "Luis M. Villanueva",
+      "web": "https://luismvillanueva.com/",
+      "direccion": "Alicante",
+      "servicios": [
+        "SEO",
+        "SEO para ecommerce",
+        "Contenidos"
+      ],
+      "descripcion": "CEO de Webpositer, grupo con agencia y escuela de marketing digital y más de 40 profesionales. Une la parte técnica del SEO con la estrategia de marca y de negocio, en proyectos locales, nacionales e internacionales. En su web publica cursos gratuitos de SEO, un blog y un pódcast.",
+      "dato": "Más de 10 años dedicado al marketing digital"
+    },
+    {
+      "nombre": "Iván Torrente",
+      "web": "https://www.ivantorrente.com/",
+      "direccion": "Alicante",
+      "servicios": [
+        "SEO",
+        "Auditoría SEO",
+        "Link building",
+        "Google Ads",
+        "Diseño web"
+      ],
+      "descripcion": "Consultor de marketing online de Alicante que trabaja SEO, Google Ads, Facebook Ads y desarrollo web en WordPress y PrestaShop. En SEO ofrece auditorías, asesoría mensual, consultoría puntual y estrategias de enlaces. Es también formador para empresas, universidades y escuelas.",
+      "dato": "Más de 250 proyectos, según su web"
+    }
+  ]
+}

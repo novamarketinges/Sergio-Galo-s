@@ -151,8 +151,8 @@ function readRanking(file, sponsors) {
     metaTitle: r.metaTitle,
     description: r.description,
     excerpt: r.excerpt,
-    tema: "Agencias",
-    temaSlug: "agencias",
+    tema: data.servicio.startsWith("consultor") ? "Consultores" : "Agencias",
+    temaSlug: data.servicio.startsWith("consultor") ? "consultores" : "agencias",
     date: data.fecha,
     updated: data.actualizado || data.fecha,
     featured: false,
@@ -164,7 +164,7 @@ function readRanking(file, sponsors) {
     words: done.words,
     minutes: Math.max(1, Math.round(done.words / 200)),
     extraGraph: r.graph,
-    ranking: { servicio: data.servicio, ciudad: data.ciudad, zona: data.consultor || slugify(data.ciudad) }
+    ranking: { servicio: data.servicio, ciudad: data.ciudad, zona: data.consultor || slugify(data.ciudad), sector: data.sector || "", enlace: data.enlace || "" }
   };
 }
 
@@ -727,7 +727,9 @@ function rankingLinks(p, all) {
   const top = PRINCIPALES.map(de).filter(Boolean);
   const ccaa = Object.keys(CCAA).find((k) => CCAA[k].includes(p.ranking.zona));
   const cerca = ccaa ? CCAA[ccaa].filter((z) => !PRINCIPALES.includes(z)).map(de).filter(Boolean) : [];
-  if (!top.length && !cerca.length) return "";
+  // listados por sector y de consultores: se enlazan entre ellos
+  const sector = p.ranking.enlace ? all.filter((x) => x.ranking && x.ranking.enlace && x.slug !== p.slug) : [];
+  if (!top.length && !cerca.length && !sector.length) return "";
   const nombre = p.ranking.servicio === "seo" ? "Agencias SEO" : "Agencias de marketing digital";
   const bloque = (titulo, items) => items.length ? `              <p class="post-links-title">${esc(titulo)}</p>
               <ul>
@@ -735,7 +737,11 @@ ${items.map(li).join("\n")}
               </ul>
 ` : "";
   return `            <nav class="post-links" aria-label="Otros listados de agencias">
-${bloque(nombre + " por ciudad", top)}${bloque("Más en " + ccaa, cerca)}            </nav>
+${sector.length ? `              <p class="post-links-title">Otros listados</p>
+              <ul>
+${sector.map((x) => `                  <li><a href="${x.url}">${esc(x.ranking.enlace)}</a></li>`).join("\n")}
+              </ul>
+` : ""}${bloque(nombre + " por ciudad", top)}${bloque("Más en " + ccaa, cerca)}            </nav>
 `;
 }
 

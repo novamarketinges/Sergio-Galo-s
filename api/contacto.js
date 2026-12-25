@@ -59,7 +59,7 @@ function buildAdminMail(body, headers) {
   const noWeb = truthy(body.no_web);
   let url = clean(body.url, 300);
   if (url && !/^https?:\/\//i.test(url)) url = "https://" + url;
-  const necesidad = NECESIDADES[clean(body.necesidad, 60)] || clean(body.necesidad, 60) || "";
+  const necesidad = NECESIDADES[clean(body.necesidad, 60)] || clean(body.necesidad, 120) || "";
   const empresa = clean(body.empresa, 160);
 
   let leadChannel = "Origen desconocido";
