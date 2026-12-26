@@ -154,6 +154,7 @@
         aStatus.textContent = "Mensaje enviado. Te respondo en menos de 24 horas laborables.";
         aStatus.classList.add("is-ok");
         if (window.dataLayer) window.dataLayer.push({ event: "form_agencia_enviado", form_page: location.pathname });
+        location.href = "/gracias/?tipo=listado";
       }).catch(function (err) {
         aStatus.textContent = (err && err.message) || "No se ha podido enviar. Inténtalo de nuevo en unos minutos.";
         aStatus.classList.add("is-err");

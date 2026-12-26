@@ -148,6 +148,30 @@
     </section>
 
   </main>
+  <script>
+    // Solicitudes para entrar en un listado (blog/blog.js): mismos bloques, textos de verificación
+    if (/[?&]tipo=listado(&|$)/.test(location.search)) (function () {
+      var q = function (s) { return document.querySelector(s); };
+      var todos = function (s, textos) {
+        document.querySelectorAll(s).forEach(function (el, i) { if (textos[i]) el.textContent = textos[i]; });
+      };
+      q(".thanks-title").innerHTML = "Gracias, ya tengo tu solicitud. <em>Ahora toca verificarla.</em>";
+      q(".hero-thanks .hero-sub").textContent = "Voy a revisar tus datos y tu web personalmente. En menos de 24 horas laborables te escribo con los siguientes pasos para aparecer en el listado.";
+      var wa = q('.hero-ctas a[href*="wa.me"]');
+      wa.href = "https://wa.me/34644738270?text=" + encodeURIComponent("Hola Sergio, acabo de enviarte la solicitud para aparecer en un listado");
+      var ver = q(".hero-ctas .btn-ghost");
+      ver.href = "/blog/";
+      ver.textContent = "Volver al blog";
+      todos(".thanks-card .check-row span:first-child", ["Solicitud recibida", "Verificación de tus datos y tu web", "Te escribo con los siguientes pasos"]);
+      var filas = document.querySelectorAll(".thanks-card .check-row");
+      if (filas[3]) filas[3].remove();
+      q("#ahora .section-head p:last-child").textContent = "Reviso cada solicitud a mano con los mismos criterios que se explican en el listado.";
+      todos("#ahora .principle h3", ["Reviso tu solicitud", "Te escribo", "Preparo tu ficha"]);
+      todos("#ahora .principle p", ["Compruebo tu web, tus servicios y la zona en la que trabajas. Si me falta algún dato, te lo pido.", "Te digo si cumples los criterios del listado y qué opciones hay para aparecer.", "Redacto la ficha con la información de tu web y te aviso cuando esté publicada."]);
+      todos("#ahora .principle-tag", ["Hoy · 01", "< 24 h · 02", "Si se aprueba · 03"]);
+      q("#servicios").remove();
+    })();
+  </script>
 
   <footer class="container footer">
     <div class="footer-cols">
