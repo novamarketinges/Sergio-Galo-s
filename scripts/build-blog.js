@@ -319,6 +319,33 @@ function cta(title, text) {
 `;
 }
 
+/* En los listados no se ofrece la auditoría: el CTA invita a pedir un sitio en la lista
+   y abre el formulario de rankings.js (data-agency-open). */
+function ctaListado(p) {
+  const persona = p.ranking.servicio.startsWith("consultor");
+  return {
+    titulo: persona ? "¿Deberías estar en esta lista?" : "¿Tu agencia debería estar en esta lista?",
+    texto: `${persona ? "Todos los consultores" : "Todas las agencias"} deben pasar un <a href="#metodologia">proceso de verificación</a> para aparecer.`,
+    boton: `<a class="btn btn-primary" href="#aparecer" data-agency-open>Solicitar verificación</a>`
+  };
+}
+
+function ctaFinalListado(p) {
+  const c = ctaListado(p);
+  return `
+    <!-- ================= CTA ================= -->
+    <section class="section" id="contacto">
+      <div class="container">
+        <div class="cta-final cta-listado reveal">
+          <h2>${c.titulo}</h2>
+          <p>${c.texto}</p>
+          ${c.boton}
+        </div>
+      </div>
+    </section>
+`;
+}
+
 function footer(blogJsV) {
   const attribution = fs.readFileSync(path.join(ROOT, "lib", "attribution.inline.js"), "utf8").trim();
   return `
@@ -643,9 +670,11 @@ ${toc.map((t) => `                  <li><a href="#${t.id}">${esc(t.text)}</a></l
               </nav>
             </details>` : ""}
 ${rankingLinks(p, posts)}            <div class="post-aside-cta">
-              <strong>¿Quieres saber cómo está tu web?</strong>
+${p.ranking ? `              <strong>${ctaListado(p).titulo}</strong>
+              <p>${ctaListado(p).texto}</p>
+              ${ctaListado(p).boton.replace("btn-primary", "btn-primary btn-sm")}` : `              <strong>¿Quieres saber cómo está tu web?</strong>
               <p>Te envío un diagnóstico con las tres acciones con más impacto para tu caso. Gratis y sin compromiso.</p>
-              <a class="btn btn-primary btn-sm" href="#contacto">Pedir auditoría gratuita</a>
+              <a class="btn btn-primary btn-sm" href="#contacto">Pedir auditoría gratuita</a>`}
             </div>
           </aside>
 
@@ -704,7 +733,7 @@ ${related.length ? `
         </div>
       </div>
     </section>
-` : ""}${cta("¿Lo aplicamos a tu web?", "Cuéntame tu caso y pásame tu web. Te diré qué está frenando tu posicionamiento y qué haría primero. La primera auditoría es gratuita.")}
+` : ""}${p.ranking ? ctaFinalListado(p) : cta("¿Lo aplicamos a tu web?", "Cuéntame tu caso y pásame tu web. Te diré qué está frenando tu posicionamiento y qué haría primero. La primera auditoría es gratuita.")}
   </main>
 ` + footer(v.js);
 }

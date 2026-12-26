@@ -1240,3 +1240,7 @@
 .prose .agency-sponsor ul.agency-maps-rows svg { fill: #8fa3ff; }
 .prose .agency-sponsor ul.agency-maps-rows a { text-decoration-color: rgba(255, 255, 255, 0.3); }
 .prose .agency-sponsor .agency-maps-link { color: #fff; }
+
+/* ---------- CTA de los listados ---------- */
+.post-aside-cta p a,
+.cta-listado p a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
