@@ -1,0 +1,119 @@
+{
+  "servicio": "consultor-seo",
+  "ciudad": "Sevilla",
+  "enlace": "Consultores SEO de Sevilla",
+  "fecha": "2026-12-26",
+  "intro": [
+    "Sevilla tiene un buen grupo de consultores SEO independientes, muchos de ellos con base en el Aljarafe. Predominan los que trabajan con negocios locales, clínicas y tiendas online, y casi todos ofrecen trato directo.",
+    "Esta lista reúne a consultores que trabajan en Sevilla y en su área, con la especialidad de cada uno. Me incluyo en primer lugar porque es mi web. Trabajo desde Sabadell y llevo en remoto los proyectos de Sevilla."
+  ],
+  "agencias": [
+    {
+      "nombre": "Carlos González",
+      "web": "https://soycarlosgonzalez.com/",
+      "direccion": "Sevilla",
+      "servicios": [
+        "SEO",
+        "SEO técnico",
+        "SEO para ecommerce",
+        "SEO local",
+        "Auditoría SEO",
+        "GEO e IA"
+      ],
+      "descripcion": "Consultor SEO freelance que trabaja el posicionamiento en Google y la visibilidad en asistentes de IA. Ha llevado proyectos de multinacionales y de clínicas de una sola ciudad, desarrolla su propia herramienta, Clicandseo, y automatiza procesos con n8n.",
+      "dato": "Más de 8 años de experiencia, según su web"
+    },
+    {
+      "nombre": "Inmaculada Plata",
+      "web": "https://inmaculadaplata.es/",
+      "direccion": "Mairena del Aljarafe (Sevilla)",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO para ecommerce",
+        "Auditoría SEO",
+        "Google Ads"
+      ],
+      "descripcion": "Consultora SEO freelance y especialista en Google Ads para tiendas online, clínicas, empresas B2B y negocios locales. Ha participado en proyectos para marcas como Decathlon y Volkswagen, y limita su cartera para dedicar tiempo a cada cliente.",
+      "dato": "Más de 10 años en SEO y 5 proyectos como máximo, según su web"
+    },
+    {
+      "nombre": "Isa Fuentes",
+      "web": "https://isafuentes.com/",
+      "direccion": "Sevilla",
+      "servicios": [
+        "SEO",
+        "SEO para ecommerce",
+        "Auditoría SEO",
+        "Diseño web",
+        "GEO e IA"
+      ],
+      "descripcion": "Consultora SEO que trabaja con tiendas online, webs de servicios, directorios y negocios locales. Prepara la estrategia y la ejecuta ella misma, o guía al cliente si prefiere hacerlo por su cuenta. También adapta contenidos para las respuestas de la IA.",
+      "dato": "Primera consultoría gratuita"
+    },
+    {
+      "nombre": "Rafa Ramos",
+      "web": "https://soyrafaramos.com/",
+      "direccion": "Mairena del Aljarafe (Sevilla)",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Auditoría SEO",
+        "Contenidos",
+        "Link building"
+      ],
+      "descripcion": "Consultor SEO freelance centrado en negocios locales y empresas de Sevilla. Empieza con una auditoría y un estudio de palabras clave, y después trabaja la arquitectura de la web, los contenidos y la autoridad, sin intermediarios.",
+      "dato": "14 años de experiencia como freelance, según su web"
+    },
+    {
+      "nombre": "Roger Montero",
+      "web": "https://rogermontero.com/",
+      "direccion": "Sevilla",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO para ecommerce",
+        "Auditoría SEO"
+      ],
+      "descripcion": "Consultor SEO freelance para pymes y tiendas online con WordPress y WooCommerce de Sevilla y Andalucía. Publica sus tarifas, trabaja sin permanencia y explica en su web para qué negocios encaja su servicio y para cuáles no.",
+      "dato": "Más de 10 años en marketing digital, según su web"
+    },
+    {
+      "nombre": "Lola Martín",
+      "web": "https://consultorseosevilla.es/",
+      "direccion": "Mairena del Aljarafe (Sevilla)",
+      "servicios": [
+        "SEO",
+        "SEO local"
+      ],
+      "descripcion": "Consultora SEO freelance especializada en salud. Ayuda a psicólogos, fisioterapeutas, nutricionistas y clínicas de Sevilla y del Aljarafe a conseguir pacientes, con trabajo sobre la ficha de Google, la web y las reseñas.",
+      "dato": "Especializada en clínicas y consultas de salud"
+    },
+    {
+      "nombre": "Alba Rueda",
+      "web": "https://albarueda.es/",
+      "direccion": "Sevilla",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "Contenidos",
+        "Diseño web"
+      ],
+      "descripcion": "Consultora SEO y fundadora de Cometa Web, con formación en Comunicación Audiovisual y un máster en posicionamiento. Une análisis técnico y contenidos para hoteles, industria, ecommerce, clínicas y empresas de telecomunicaciones.",
+      "dato": "Más de 7 años de experiencia, según su web"
+    },
+    {
+      "nombre": "Antonio Fernández Alonso",
+      "web": "https://www.afernandezalonso.com/",
+      "direccion": "Sevilla",
+      "servicios": [
+        "SEO",
+        "Auditoría SEO",
+        "Analítica web"
+      ],
+      "descripcion": "Consultor SEO freelance que trabaja desde Sevilla para autónomos y pymes de toda España. Ofrece auditorías, analítica web y posicionamiento en buscadores, con un plan que parte de los objetivos del negocio.",
+      "dato": "Más de 20 años en proyectos de internet, según su web"
+    }
+  ]
+}

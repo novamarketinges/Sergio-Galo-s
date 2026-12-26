@@ -1,0 +1,124 @@
+{
+  "servicio": "consultor-seo",
+  "ciudad": "Valencia",
+  "enlace": "Consultores SEO de Valencia",
+  "fecha": "2026-12-26",
+  "intro": [
+    "En Valencia hay muchos consultores SEO que trabajan por cuenta propia, tanto en la capital como en municipios de alrededor como Torrent, Mislata o Alfafar. Varios vienen del desarrollo web o de departamentos SEO de empresas, así que conviene mirar la especialidad de cada uno.",
+    "Esta lista reúne a consultores que trabajan en Valencia y en su área, con lo que mejor hace cada uno. Me incluyo en primer lugar porque es mi web. Trabajo desde Sabadell y llevo en remoto los proyectos de Valencia."
+  ],
+  "agencias": [
+    {
+      "nombre": "Rafa Villaplana",
+      "web": "https://rafavillaplana.com/",
+      "direccion": "San Antonio de Benagéber (Valencia)",
+      "servicios": [
+        "SEO",
+        "Auditoría SEO",
+        "Link building",
+        "GEO e IA"
+      ],
+      "descripcion": "Consultor SEO y de búsqueda con IA que ha dirigido equipos SEO en empresas de captación de contactos, seguros y software, entre ellas Sesame HR. Hoy lleva su propia consultora, Linking & Growing, donde une SEO, enlaces y relaciones públicas digitales.",
+      "dato": "15 años de experiencia, según su web"
+    },
+    {
+      "nombre": "Eric Seguí (Queseo)",
+      "web": "https://queseo.es/",
+      "direccion": "Valencia",
+      "servicios": [
+        "SEO",
+        "SEO técnico",
+        "SEO local",
+        "Auditoría SEO",
+        "SEO internacional",
+        "Link building"
+      ],
+      "descripcion": "Consultor SEO freelance especializado en la parte técnica, con auditorías, migraciones y proyectos en varios idiomas. Pasó casi ocho años en una agencia antes de trabajar por su cuenta. Fue ponente en la WordCamp Valencia de 2023 y organizador en la de 2025.",
+      "dato": "Más de 16 años de experiencia, según su web"
+    },
+    {
+      "nombre": "Rocío Santamaría",
+      "web": "https://rociosantamaria.com/",
+      "direccion": "Valencia",
+      "servicios": [
+        "SEO",
+        "GEO e IA"
+      ],
+      "descripcion": "Consultora SEO freelance que trabaja la visibilidad en Google y en los buscadores con IA. Prepara un plan de acción según la situación de partida y los objetivos de cada negocio, sin paquetes cerrados. Entre sus clientes hay clínicas de fisioterapia y tiendas online.",
+      "dato": "En SEO desde 2017 y más de 70 clientes, según su web"
+    },
+    {
+      "nombre": "David Calabuig",
+      "web": "https://www.davidcalabuig.com/",
+      "direccion": "Alfafar (Valencia)",
+      "servicios": [
+        "SEO",
+        "SEO para ecommerce",
+        "Tiendas online",
+        "Google Ads",
+        "CRO",
+        "Analítica web"
+      ],
+      "descripcion": "Consultor SEO e ingeniero informático especializado en tiendas online, sobre todo con PrestaShop y también con Shopify y WooCommerce. Se ocupa tanto del posicionamiento como del desarrollo, el mantenimiento y la analítica de la tienda.",
+      "dato": "Más de 15 años de experiencia, según su web"
+    },
+    {
+      "nombre": "Paul Cris",
+      "web": "https://paulcris.com/",
+      "direccion": "Valencia",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Contenidos",
+        "Diseño web",
+        "CRO"
+      ],
+      "descripcion": "Consultor SEO freelance que pone el foco en que la web consiga contactos y no solo visitas. Combina SEO, contenidos, diseño y conversión, y también da una segunda opinión a empresas que ya tienen equipo o agencia. Publica sus precios en la web.",
+      "dato": "Precios publicados en su web"
+    },
+    {
+      "nombre": "Miguel Valero",
+      "web": "https://www.miguel-valero.es/",
+      "direccion": "Mislata (Valencia)",
+      "servicios": [
+        "SEO",
+        "Auditoría SEO",
+        "SEO internacional",
+        "Diseño web",
+        "Google Ads"
+      ],
+      "descripcion": "Consultor SEO y desarrollador web que hace auditorías y planes a medida para empresas de Valencia y de fuera. Como también programa, puede encargarse de los cambios en la web, de su mantenimiento y del alojamiento.",
+      "dato": "Más de 17 años en SEO, según su web"
+    },
+    {
+      "nombre": "Rubén Boj",
+      "web": "https://rubenbojmartin.com/",
+      "direccion": "Torrent (Valencia)",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "Contenidos",
+        "Diseño web",
+        "Analítica web",
+        "CRO"
+      ],
+      "descripcion": "Consultor SEO freelance y diseñador de webs en WordPress para pymes y autónomos. Tiene experiencia en el sector sanitario, con clínicas dentales y de medicina capilar, y mide cuántas visitas acaban en consulta.",
+      "dato": "Servicio específico para clínicas"
+    },
+    {
+      "nombre": "José Manuel Sánchez",
+      "web": "https://consultorseoenvalencia.es/",
+      "direccion": "Massamagrell (Valencia)",
+      "servicios": [
+        "SEO",
+        "SEO local",
+        "SEO técnico",
+        "Google Ads",
+        "Diseño web"
+      ],
+      "descripcion": "Consultor de marketing online que trabaja el SEO, la ficha de Google y las campañas de Google Ads para empresas e instituciones públicas. También desarrolla webs con WordPress y PrestaShop. Se formó en buscadores en la Universitat Pompeu Fabra.",
+      "dato": "Cerca de 20 años de trayectoria, según su web"
+    }
+  ]
+}
