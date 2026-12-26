@@ -47,6 +47,42 @@ function paginasDe(sp, zona, root) {
   return out;
 }
 
+/* ----- datos estructurados de cada ficha ----- */
+
+/* "Calle X, 1 · 28001 Alcorcón (Madrid)" -> PostalAddress. Devuelve null si no es una dirección concreta. */
+function direccionLd(txt) {
+  const partes = String(txt || "").split(" · ");
+  const m = /^(?:(\d{5}) )?([^(,\d]+?)(?:(?: \(|, )([^)]+)\)?)?$/.exec(partes.pop().trim());
+  if (!m || / y |^España$|^Trabaja|^Consultor/.test(m[2])) return null;
+  return {
+    "@type": "PostalAddress",
+    ...(partes.length ? { "streetAddress": partes.join(", ") } : {}),
+    ...(m[1] ? { "postalCode": m[1] } : {}),
+    "addressLocality": m[2],
+    ...(m[3] ? { "addressRegion": m[3] } : {}),
+    "addressCountry": "ES"
+  };
+}
+
+/* Persona u organización de la ficha, solo con datos que se ven en la página.
+   La URL de su web solo sale si paga (igual que el enlace). Sergio Galo's apunta a la entidad del sitio. */
+function entidad(a, id, persona, SITE) {
+  if (a.interno) return { "@type": "ProfessionalService", "@id": `${SITE}/#negocio`, "name": "Sergio Galo's, Consultor SEO", "url": `${SITE}/` };
+  const dir = direccionLd(a.direccion);
+  const alias = persona && /^(.+?) \((.+)\)$/.exec(a.nombre);
+  return {
+    "@type": persona ? "Person" : "Organization",
+    "@id": id,
+    "name": alias ? alias[1] : a.nombre,
+    ...(alias ? { "alternateName": alias[2] } : {}),
+    ...(persona ? { "jobTitle": /^\S*ora\b/.test(a.descripcion) ? "Consultora SEO" : "Consultor SEO" } : {}),
+    "description": a.descripcion,
+    ...(a.patrocinado || a.pagado === true ? { "url": a.web } : {}),
+    ...(dir ? { "address": dir } : {}),
+    ...(a.servicios.length ? { "knowsAbout": a.servicios } : {})
+  };
+}
+
 /* Datos de la ficha de Google Maps (los guarda scripts/google-maps.js en el campo "maps"). */
 const MESES_LARGOS = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
 function fechaLarga(iso) {
@@ -481,7 +517,8 @@ ${elegir.map((e) => `  <li><strong>${e[0]}</strong> ${e[1]}</li>`).join("\n")}
       "@type": "ListItem",
       "position": i + 1,
       "name": a.nombre,
-      ...(a.patrocinado || a.pagado === true ? { "url": a.web } : {})
+      "url": `${SITE}${h.url}#${slugify(a.nombre)}`,
+      "item": entidad(a, `${SITE}${h.url}#${slugify(a.nombre)}`, !!S.persona, SITE)
     }))
   }];
 
