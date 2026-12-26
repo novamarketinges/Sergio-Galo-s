@@ -24,10 +24,11 @@ function srvSlug(nombre) {
   const s = String(nombre).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
   return `mejores-agencias-${s}-espana`;
 }
-/* Con "paginas" (servicio -> URL propia) la píldora enlaza a la página del servicio, no al listado. */
-function srvHtml(list, cls, pad, paginas = {}) {
+/* Con "paginas" (servicio -> URL propia) la píldora enlaza a la página del servicio, no al listado.
+   Con listado = false (fichas de consultores) la píldora nunca enlaza a un listado de agencias. */
+function srvHtml(list, cls, pad, paginas = {}, listado = true) {
   if (!list || !list.length) return "";
-  const items = list.map((x) => paginas[x] ? `${pad}    <li><a class="chip ${cls}" href="${escHtml(paginas[x])}">${escHtml(x)}</a></li>` : `${pad}    <li><span class="chip ${cls}" data-srv="${srvSlug(x)}">${escHtml(x)}</span></li>`).join("\n");
+  const items = list.map((x) => paginas[x] ? `${pad}    <li><a class="chip ${cls}" href="${escHtml(paginas[x])}">${escHtml(x)}</a></li>` : `${pad}    <li><span class="chip ${cls}"${listado ? ` data-srv="${srvSlug(x)}"` : ""}>${escHtml(x)}</span></li>`).join("\n");
   return `<div class="agency-services">
 ${pad}  <p class="agency-services-title">Servicios</p>
 ${pad}  <ul class="agency-tags">
@@ -327,7 +328,7 @@ function buildRanking(data, sponsors, h) {
       <h3><span class="agency-brand">${esc(a.marca)}</span>${esc(a.nombre)}</h3>
       ${a.direccion ? `<p class="agency-place">${esc(a.direccion)}</p>` : ""}
       ${descHtml(a.descripcion, "      ")}
-      ${srvHtml(a.servicios, "chip-srv", "      ", a.paginas)}
+      ${srvHtml(a.servicios, "chip-srv", "      ", a.paginas, !S.persona)}
       ${mapsHtml(a.maps, "      ", true)}
       <div class="agency-actions">
         ${a.interno ? `<a class="btn btn-primary" href="${a.web.replace(SITE, "")}">${esc(a.boton)}</a>` : `<a class="btn btn-primary" href="${a.web}" target="_blank" rel="sponsored noopener">Visitar ${esc(a.dominio)}</a>`}
@@ -349,7 +350,7 @@ function buildRanking(data, sponsors, h) {
     <h3>${esc(a.nombre)}</h3>
     <p class="agency-place">${esc(a.direccion || a.ciudad)}</p>
     ${descHtml(a.descripcion, "    ")}
-    ${srvHtml(a.servicios, "chip-muted chip-srv", "    ")}
+    ${srvHtml(a.servicios, "chip-muted chip-srv", "    ", {}, !S.persona)}
     ${mapsHtml(a.maps, "    ", a.pagado === true)}
     ${a.dato || a.pagado === true ? `<div class="agency-foot">
       ${a.dato ? `<span class="agency-fact">${esc(a.dato)}</span>` : "<span></span>"}${a.pagado === true ? `
