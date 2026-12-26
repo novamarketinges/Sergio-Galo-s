@@ -72,6 +72,14 @@
       "consultor-seo": "https://sergiogalos.es/sobre-mi/"
     },
     "interno": true,
+    "paginas": {
+      "SEO": "/",
+      "SEO local": "/consultor-seo-local/",
+      "SEO técnico": "/consultor-seo-tecnico/",
+      "Auditoría SEO": "/consultor-seo-tecnico/",
+      "SEO para ecommerce": "/consultor-seo-ecommerce/",
+      "GEO e IA": "/consultor-geo-ia/"
+    },
     "boton": "Ver cómo trabajo",
     "telefono": "644 73 82 70",
     "servicios": [

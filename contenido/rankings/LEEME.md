@@ -82,3 +82,5 @@ El bloque «Ficha en Google Maps» muestra nombre, dirección, teléfono y web t
 ## Llamada a la acción
 
 Los listados no ofrecen la auditoría gratuita. El lateral y el bloque final muestran «¿Tu agencia debería estar en esta lista?» (o «¿Deberías estar en esta lista?» en los de consultores) y el botón abre el formulario para solicitar la verificación. El texto está en `ctaListado()` de `scripts/build-blog.js` y «proceso de verificación» enlaza al apartado «Cómo se ha elaborado esta lista».
+
+En la ficha de Sergio Galo's las píldoras no van a listados, sino a sus páginas de servicio. Se definen en `paginas` dentro de `contenido/patrocinadores.json`; «SEO» usa la página de la ciudad del listado si existe.

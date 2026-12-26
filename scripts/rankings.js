@@ -24,15 +24,26 @@ function srvSlug(nombre) {
   const s = String(nombre).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
   return `mejores-agencias-${s}-espana`;
 }
-function srvHtml(list, cls, pad) {
+/* Con "paginas" (servicio -> URL propia) la píldora enlaza a la página del servicio, no al listado. */
+function srvHtml(list, cls, pad, paginas = {}) {
   if (!list || !list.length) return "";
-  const items = list.map((x) => `${pad}    <li><span class="chip ${cls}" data-srv="${srvSlug(x)}">${escHtml(x)}</span></li>`).join("\n");
+  const items = list.map((x) => paginas[x] ? `${pad}    <li><a class="chip ${cls}" href="${escHtml(paginas[x])}">${escHtml(x)}</a></li>` : `${pad}    <li><span class="chip ${cls}" data-srv="${srvSlug(x)}">${escHtml(x)}</span></li>`).join("\n");
   return `<div class="agency-services">
 ${pad}  <p class="agency-services-title">Servicios</p>
 ${pad}  <ul class="agency-tags">
 ${items}
 ${pad}  </ul>
 ${pad}</div>`;
+}
+
+/* Páginas de servicio del destacado. "SEO" va a la página de la ciudad del listado si existe. */
+function paginasDe(sp, zona, root) {
+  const out = Object.assign({}, sp.paginas);
+  for (const [srv, url] of Object.entries(out)) {
+    if (!fs.existsSync(path.join(root, url, "index.html"))) throw new Error(`la página ${url} del servicio "${srv}" no existe`);
+  }
+  if (out.SEO && fs.existsSync(path.join(root, "consultor-seo", zona, "index.html"))) out.SEO = `/consultor-seo/${zona}/`;
+  return out;
 }
 
 /* Datos de la ficha de Google Maps (los guarda scripts/google-maps.js en el campo "maps"). */
@@ -269,6 +280,7 @@ function buildRanking(data, sponsors, h) {
         : sede.resenas || "",
       maps: sede.maps || null,
       servicios: sp.servicios || [],
+      paginas: paginasDe(sp, data.consultor || ciudadSlug, h.ROOT),
       descripcion: (sp.descripcion && sp.descripcion[data.servicio]) || "",
       puntos: sp.puntos || [],
       interno: !!sp.interno,
@@ -315,7 +327,7 @@ function buildRanking(data, sponsors, h) {
       <h3><span class="agency-brand">${esc(a.marca)}</span>${esc(a.nombre)}</h3>
       ${a.direccion ? `<p class="agency-place">${esc(a.direccion)}</p>` : ""}
       ${descHtml(a.descripcion, "      ")}
-      ${srvHtml(a.servicios, "chip-srv", "      ")}
+      ${srvHtml(a.servicios, "chip-srv", "      ", a.paginas)}
       ${mapsHtml(a.maps, "      ", true)}
       <div class="agency-actions">
         ${a.interno ? `<a class="btn btn-primary" href="${a.web.replace(SITE, "")}">${esc(a.boton)}</a>` : `<a class="btn btn-primary" href="${a.web}" target="_blank" rel="sponsored noopener">Visitar ${esc(a.dominio)}</a>`}
