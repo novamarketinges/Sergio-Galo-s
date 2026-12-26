@@ -753,9 +753,22 @@ const CCAA = {
 };
 const PRINCIPALES = ["barcelona", "madrid", "vizcaya", "valencia", "sevilla"];
 
+/* Ordena las pastillas para que quepan dos por fila siempre que se pueda (ancho en caracteres) */
+function porFilas(items, texto, max = 34) {
+  const quedan = items.slice().sort((a, b) => texto(b).length - texto(a).length);
+  const out = [];
+  while (quedan.length) {
+    const a = quedan.shift();
+    out.push(a);
+    const i = quedan.findIndex((b) => texto(a).length + texto(b).length <= max);
+    if (i >= 0) out.push(quedan.splice(i, 1)[0]);
+  }
+  return out;
+}
+
 function rankingLinks(p, all) {
   if (!p.ranking) return "";
-  const mismos = all.filter((x) => x.ranking && x.ranking.servicio === p.ranking.servicio && x.slug !== p.slug);
+  const mismos = all.filter((x) => x.ranking && x.ranking.servicio === p.ranking.servicio && !x.ranking.enlace && x.slug !== p.slug);
   const de = (zona) => mismos.find((x) => x.ranking.zona === zona);
   const li = (x) => `                  <li><a href="${x.url}">${esc(x.ranking.ciudad)}</a></li>`;
   const top = PRINCIPALES.map(de).filter(Boolean);
@@ -773,7 +786,7 @@ ${items.map(li).join("\n")}
   return `            <nav class="post-links" aria-label="Otros listados de agencias">
 ${sector.length ? `              <p class="post-links-title">Otros listados</p>
               <ul>
-${sector.map((x) => `                  <li><a href="${x.url}">${esc(x.ranking.enlace)}</a></li>`).join("\n")}
+${porFilas(sector, (x) => x.ranking.enlace).map((x) => `                  <li><a href="${x.url}">${esc(x.ranking.enlace)}</a></li>`).join("\n")}
               </ul>
 ` : ""}${bloque(nombre + " por ciudad", top)}${bloque("Más en " + ccaa, cerca)}            </nav>
 `;

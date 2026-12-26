@@ -58,6 +58,17 @@
     });
   }
 
+  // Lateral más alto que la pantalla: avanza con la página y se fija cuando se ve entero su final
+  var aside = document.querySelector(".post-aside");
+  if (aside) {
+    var fixAside = function () {
+      aside.style.setProperty("--aside-top", Math.min(96, window.innerHeight - aside.offsetHeight - 24) + "px");
+    };
+    fixAside();
+    window.addEventListener("resize", fixAside);
+    if (window.ResizeObserver) new ResizeObserver(fixAside).observe(aside);
+  }
+
   // Sección activa en el índice
   var links = toc ? toc.querySelectorAll("a") : [];
   var heads = [];

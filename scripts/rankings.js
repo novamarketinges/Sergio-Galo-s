@@ -295,7 +295,7 @@ function buildRanking(data, sponsors, h) {
   const lugar = X ? X.para : `de ${ciudad}`;
   const listadoDe = X || S.persona ? `${S.agencias} ${lugar}` : ciudad;
   const conQue = X ? X.trabajan : S.persona ? (enCiudad ? `para negocios de ${ciudad}` : `de ${ciudad}`) : fuera ? `para empresas de ${ciudad}` : `con oficina en ${ciudad}`;
-  const criterios = X ? [`Trabajan en España y su web indica ${X.trabajan}, o tienen casos o servicios para ese sector.`].concat(S.criterios.slice(1)) : enCiudad ? ["Tienen su base en {ciudad} o en su área, o atienden en remoto a negocios de la zona."].concat(S.criterios.slice(1)) : S.criterios;
+  const criterios = X ? [`Trabajan en España y su web indica ${X.trabajan}, o tienen casos o servicios para ese sector.`].concat(S.criterios.slice(1)) : enCiudad ? ["Tienen su base en {ciudad} o en su área, o atienden en remoto a negocios de la zona."].concat(S.criterios.slice(1)) : fuera ? ["Tienen oficina en {ciudad} o en su área, o trabajan para empresas de la zona."].concat(S.criterios.slice(1)) : S.criterios;
   const elegir = X ? X.elegir : S.elegir;
   const faq = X ? X.faq[data.servicio] : S.faq;
 
@@ -413,7 +413,7 @@ ${list.map((a, i) => (a.patrocinado ? sponsorCard(a) : card(a, i))).join("\n")}
 
 <h2 id="metodologia">Cómo se ha elaborado esta lista</h2>
 
-<p>${S.persona ? "Para entrar en la selección, un consultor tiene que cumplir tres condiciones." : fuera ? `${esc(sponsor.nombre)} ocupa el puesto destacado. El resto de agencias tiene que cumplir tres condiciones para entrar en la selección.` : "Para entrar en la selección, una agencia tiene que cumplir tres condiciones."}</p>
+<p>${S.persona ? "Para entrar en la selección, un consultor tiene que cumplir tres condiciones." : "Para entrar en la selección, una agencia tiene que cumplir tres condiciones."}</p>
 
 <ul>
 ${criterios.map((c) => `  <li>${t(c)}</li>`).join("\n")}

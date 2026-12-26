@@ -355,12 +355,10 @@
   grid-column: 2;
   grid-row: 1;
   position: sticky;
-  top: 96px;
+  /* sin scroll propio: si es más alto que la pantalla, blog.js ajusta --aside-top para que se fije por abajo */
+  top: var(--aside-top, 96px);
   display: grid;
   gap: 20px;
-  max-height: calc(100vh - 120px);
-  overflow-y: auto;
-  scrollbar-width: thin;
 }
 
 /* Índice */
@@ -440,7 +438,7 @@
 @media (max-width: 1000px) {
   .post-layout { grid-template-columns: minmax(0, 1fr); gap: 28px; }
   .post-content, .post-aside { grid-column: 1; grid-row: auto; }
-  .post-aside { position: static; max-height: none; overflow: visible; }
+  .post-aside { position: static; }
   .post-aside-cta { display: none; }
   .post-toc summary { cursor: pointer; }
   .post-toc summary::after {
@@ -1120,7 +1118,7 @@
   background: #fff;
   border: 1px solid var(--niebla);
   border-radius: var(--radius);
-  padding: 20px 22px;
+  padding: 18px 16px;
 }
 .post-links-title {
   font-family: var(--font-mono);
@@ -1135,10 +1133,11 @@
 .post-links ul { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; }
 .post-links a {
   display: block;
-  padding: 5px 11px;
+  padding: 4px 9px;
   border: 1px solid var(--niebla);
   border-radius: 999px;
-  font-size: 0.86rem;
+  font-size: 0.8rem;
+  white-space: nowrap;
   line-height: 1.3;
   color: var(--tinta);
   background: var(--papel);
