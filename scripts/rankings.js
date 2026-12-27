@@ -67,7 +67,9 @@ function direccionLd(txt) {
 /* Persona u organización de la ficha, solo con datos que se ven en la página.
    La URL de su web solo sale si paga (igual que el enlace). Sergio Galo's apunta a la entidad del sitio. */
 function entidad(a, id, persona, SITE) {
-  if (a.interno) return { "@type": "ProfessionalService", "@id": `${SITE}/#negocio`, "name": "Sergio Galo's, Consultor SEO", "url": `${SITE}/` };
+  if (a.interno) return { "@type": "ProfessionalService", "@id": `${SITE}/#negocio`, "name": "Sergio Galo's, Consultor SEO", "url": `${SITE}/`,
+    "image": `${SITE}/images/consultor-seo.png`, "telephone": "+34644738270", "priceRange": "€€",
+    "address": { "@type": "PostalAddress", "addressLocality": "Sabadell", "addressRegion": "Barcelona", "addressCountry": "ES" } };
   const dir = direccionLd(a.direccion);
   const alias = persona && /^(.+?) \((.+)\)$/.exec(a.nombre);
   return {

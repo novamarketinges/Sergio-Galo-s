@@ -44,7 +44,7 @@
       ]
     },
     {
-      "source": "/(styles\\.css|script\\.js)",
+      "source": "/(styles\\.css|script\\.js|styles\\.min\\.css|script\\.min\\.js|blog/blog\\.min\\.css|blog/blog\\.min\\.js)",
       "headers": [
         {
           "key": "Cache-Control",

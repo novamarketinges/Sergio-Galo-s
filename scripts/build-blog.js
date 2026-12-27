@@ -21,8 +21,10 @@ const SRC = path.join(ROOT, "contenido", "blog");
 const OUT = path.join(ROOT, "blog");
 const SITE = "https://sergiogalos.es";
 const MARK = "<!-- generado por scripts/build-blog.js · no editar a mano -->";
-// misma versión de styles.css y script.js que usa la portada
-const MAIN_ASSETS_V = (/styles\.css\?v=([\w.-]+)/.exec(fs.readFileSync(path.join(ROOT, "index.html"), "utf8")) || [])[1] || "1";
+const hashDe = (f) => crypto.createHash("md5").update(fs.readFileSync(path.join(ROOT, f))).digest("hex").slice(0, 8);
+// versiones minificadas (scripts/minify.js)
+const CSS_V = hashDe("styles.min.css");
+const JS_V = hashDe("script.min.js");
 
 const AUTHOR = {
   name: "Sergio García",
@@ -50,6 +52,11 @@ const MESES_CORTOS = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "s
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const stripTags = (s) => s.replace(/<[^>]+>/g, " ").replace(/&[a-z#0-9]+;/gi, " ").replace(/\s+/g, " ").trim();
 const slugify = (s) => stripTags(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+/* <title> de 70 caracteres como máximo: si no cabe, primero cae la marca y después el "en" del año */
+const tituloCorto = (t) => {
+  const base = t.replace(" | Sergio Galo's", "");
+  return [`${base} | Sergio Galo's`, base, base.replace(/ en (20\d\d)$/, " $1")].find((x) => x.length <= 70) || base;
+};
 const jsonLd = (o) => JSON.stringify(o, null, 2).replace(/</g, "\\u003c");
 const hash = (file) => crypto.createHash("md5").update(fs.readFileSync(file)).digest("hex").slice(0, 8);
 
@@ -94,7 +101,7 @@ function readPost(file) {
     slug,
     url: `/blog/${slug}/`,
     title: data.titulo,
-    metaTitle: data.metaTitulo || `${data.titulo} | Sergio Galo's`,
+    metaTitle: data.metaTitulo || tituloCorto(data.titulo),
     description: data.descripcion,
     excerpt: data.extracto,
     tema: data.tema,
@@ -148,7 +155,7 @@ function readRanking(file, sponsors) {
     slug,
     url: `/blog/${slug}/`,
     title: r.title,
-    metaTitle: r.metaTitle,
+    metaTitle: tituloCorto(r.metaTitle),
     description: r.description,
     excerpt: r.excerpt,
     tema: data.servicio.startsWith("consultor") ? "Consultores" : "Agencias",
@@ -200,8 +207,8 @@ function head({ title, description, canonical, ogType, ogTitle, ogDescription, e
   <link rel="preload" href="/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 
-  <link rel="stylesheet" href="/styles.css?v=${MAIN_ASSETS_V}">
-  <link rel="stylesheet" href="/blog/blog.css?v=${blogCssV}">
+  <link rel="stylesheet" href="/styles.min.css?v=${CSS_V}">
+  <link rel="stylesheet" href="/blog/blog.min.css?v=${blogCssV}">
 
   <script type="application/ld+json">
 ${jsonLd(schema)}
@@ -397,8 +404,8 @@ function footer(blogJsV) {
   <script>
 ${attribution}
   </script>
-  <script src="/script.js?v=${MAIN_ASSETS_V}" defer></script>
-  <script src="/blog/blog.js?v=${blogJsV}" defer></script>
+  <script src="/script.min.js?v=${JS_V}" defer></script>
+  <script src="/blog/blog.min.js?v=${blogJsV}" defer></script>
 </body>
 </html>
 `;
@@ -866,7 +873,7 @@ function intercalar(lista) {
 }
 posts = intercalar(posts);
 
-const v = { css: hash(path.join(OUT, "blog.css")), js: hash(path.join(OUT, "blog.js")) };
+const v = { css: hash(path.join(OUT, "blog.min.css")), js: hash(path.join(OUT, "blog.min.js")) };
 
 // se borran las carpetas de artículos generados que ya no tienen fuente
 for (const d of fs.readdirSync(OUT, { withFileTypes: true })) {
