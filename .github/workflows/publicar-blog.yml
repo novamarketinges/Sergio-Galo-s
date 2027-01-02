@@ -27,7 +27,7 @@ jobs:
         run: node scripts/build-blog.js
       - name: Subir cambios
         run: |
-          git add blog sitemap.xml
+          git add blog sitemap.xml llms.txt
           if git diff --cached --quiet; then
             echo "Hoy no hay nada nuevo que publicar."
             exit 0

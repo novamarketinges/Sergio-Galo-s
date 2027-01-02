@@ -185,7 +185,7 @@ function head({ title, description, canonical, ogType, ogTitle, ogDescription, e
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   ${MARK}
   <!-- Consentimiento de cookies (Consent Mode v2): sin aceptar el aviso, Google Analytics no guarda cookies. Sin elección guardada, la página se desenfoca hasta elegir (salvo en las páginas legales) -->
-  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)};(function(){var v=null;try{var c=JSON.parse(localStorage.getItem('sg_consent'));if(c&&Date.now()-c.ts<31536000000)v=c.v}catch(e){}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:v==='granted'?'granted':'denied'});if(v!=='granted'&&v!=='denied'&&location.pathname.indexOf('/politica-de-')!==0){var h=document.documentElement;h.classList.add('sg-aviso');addEventListener('load',function(){setTimeout(function(){if(!document.querySelector('.cookie-aviso'))h.classList.remove('sg-aviso')},3000)})}})();</script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)};(function(){var v=null;try{var c=JSON.parse(localStorage.getItem('sg_consent'));if(c&&Date.now()-c.ts<31536000000)v=c.v}catch(e){}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:v==='granted'?'granted':'denied'});if(v!=='granted'&&v!=='denied'&&!/^.politica-de-/.test(location.pathname)){var h=document.documentElement;h.classList.add('sg-aviso');addEventListener('load',function(){setTimeout(function(){if(!document.querySelector('.cookie-aviso'))h.classList.remove('sg-aviso')},3000)})}})();</script>
   <!-- Google Tag Manager: se carga al terminar de cargar la página y después del primer pintado con contenido (FCP), o antes si hay interacción -->
   <script>window.dataLayer=window.dataLayer||[];(function(w,d){var ok=0,ev=['scroll','pointerdown','keydown','touchstart','mousemove'];function gtm(){if(ok)return;ok=1;ev.forEach(function(e){w.removeEventListener(e,gtm)});w.dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});var j=d.createElement('script');j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id=GTM-5MJK9HXR';d.head.appendChild(j)}ev.forEach(function(e){w.addEventListener(e,gtm,{passive:true})});w.addEventListener('load',function(){var P=w.PerformanceObserver;if(P&&P.supportedEntryTypes&&P.supportedEntryTypes.indexOf('paint')>-1){new P(function(l,o){if(l.getEntriesByName('first-contentful-paint').length){o.disconnect();setTimeout(gtm,0)}}).observe({type:'paint',buffered:true})}else{gtm()}})})(window,document);</script>
   <!-- End Google Tag Manager -->
@@ -820,6 +820,52 @@ function updateSitemap(posts) {
 const files = fs.readdirSync(SRC).filter((f) => f.endsWith(".html")).sort();
 if (!files.length) fail("contenido/blog", "no hay artículos");
 
+/* ---------- llms.txt: resumen de la web con sus páginas principales, en Markdown ---------- */
+function updateLlms(posts) {
+  const texto = (s) => s.replace(/&#x27;|&#39;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
+  // enlace a una página propia, con el título sin la marca y su meta descripción
+  const pagina = (url, nombre) => {
+    const html = fs.readFileSync(path.join(ROOT, url, "index.html"), "utf8");
+    const titulo = nombre || texto(/<title>([^<]*)/.exec(html)[1]).split(" | ")[0];
+    return `- [${titulo}](${SITE}${url}): ${texto(/name="description" content="([^"]*)/.exec(html)[1])}`;
+  };
+  const servicios = fs.readdirSync(ROOT).filter((d) => /^consultor-/.test(d) && d !== "consultor-seo").sort();
+  const ciudades = PRINCIPALES.filter((z) => fs.existsSync(path.join(ROOT, "consultor-seo", z, "index.html")));
+  const deBlog = (p) => `- [${p.title}](${SITE}${p.url}): ${p.description}`;
+  const md = `# Sergio Galo's, consultor SEO
+
+> ${AUTHOR.bio.replace("Trabajo con", "Trabaja con")} Tiene la base en Sabadell (Barcelona) y atiende en remoto a toda España.
+
+Sergio Galo's es la marca de Sergio García, que también dirige la agencia Nova Marketing. La consultoría mensual parte de 300 € al mes, sin permanencia, y la auditoría SEO completa de 900 €. Teléfono: 644 738 270.
+
+## Servicios
+
+${servicios.map((d) => pagina(`/${d}/`)).join("\n")}
+
+## Sobre Sergio y contacto
+
+${pagina("/", "Inicio")}
+${pagina("/sobre-mi/", "Sobre mí")}
+${pagina("/casos-de-exito/", "Casos de éxito")}
+${pagina("/contacto/", "Contacto")}
+
+## Guías de SEO
+
+${posts.filter((p) => !p.ranking).map(deBlog).join("\n")}
+
+## Optional
+
+Consultor SEO por ciudad:
+
+${ciudades.map((z) => pagina(`/consultor-seo/${z}/`)).join("\n")}
+
+Listados de agencias y consultores. El primer puesto es un espacio destacado, que ocupan Nova Marketing o Sergio Galo's:
+
+${posts.filter((p) => p.ranking).map(deBlog).join("\n")}
+`;
+  fs.writeFileSync(path.join(ROOT, "llms.txt"), md);
+}
+
 let posts = files.map((f) => readPost(path.join(SRC, f)));
 
 const RANK = path.join(ROOT, "contenido", "rankings");
@@ -892,5 +938,6 @@ for (const p of posts) {
   console.log(`✓ ${p.url}  ${p.words} palabras · ${p.minutes} min · ${p.tema}`);
 }
 updateSitemap(posts);
-console.log(`\n${posts.length} artículos generados en /blog/ y sitemap.xml actualizado.`);
+updateLlms(posts);
+console.log(`\n${posts.length} artículos generados en /blog/. sitemap.xml y llms.txt actualizados.`);
 if (programados.length) console.log(`${programados.length} programados. Próximo: ${programados[0].url} el ${programados[0].date}`);

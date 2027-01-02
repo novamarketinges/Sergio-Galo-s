@@ -40,7 +40,7 @@ const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matc
   };
 
   // En las páginas legales el aviso no bloquea nada: tienen que poder leerse antes de elegir
-  const legal = location.pathname.indexOf("/politica-de-") === 0;
+  const legal = /^.politica-de-/.test(location.pathname);
   const raiz = document.documentElement;
   let modalAbierto = false;
 
